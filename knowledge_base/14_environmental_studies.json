@@ -1,0 +1,513 @@
+{
+  "subnet": {
+    "name": "Environmental Studies",
+    "description": "This subnet supports environmental research and studies, providing access to data collection tools, GIS software, and collaboration platforms.",
+    "administrated_by": "Dorothy Bates",
+    "devices": [
+      {
+        "id": 14300,
+        "ip": "10.0.24.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 14200,
+            "name": "GIS Analysis Client",
+            "description": "Client software for geospatial analysis and mapping.",
+            "protocol": "tcp",
+            "port": 5601
+          }
+        ],
+        "domains": [],
+        "owner": "Leonard Rivera"
+      },
+      {
+        "id": 14301,
+        "ip": "10.0.24.11",
+        "type": "Server",
+        "services": [
+          {
+            "id": 14201,
+            "name": "Environmental Research Database",
+            "description": "Central database for storing and querying collected environmental data.",
+            "protocol": "tcp",
+            "port": 5432
+          }
+        ],
+        "domains": [
+          "envdb.envstudies.university.edu"
+        ],
+        "owner": "Dorothy Bates"
+      },
+      {
+        "id": 14302,
+        "ip": "10.0.24.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Robert Davidson"
+      },
+      {
+        "id": 14303,
+        "ip": "10.0.24.13",
+        "type": "PC",
+        "services": [
+          {
+            "id": 14202,
+            "name": "Remote Sensing Analysis Tool",
+            "description": "Runs scripts and tools for remote sensing data analysis.",
+            "protocol": "tcp",
+            "port": 6001
+          }
+        ],
+        "domains": [],
+        "owner": "Ida Ford"
+      },
+      {
+        "id": 14304,
+        "ip": "10.0.24.14",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Rose Valdez"
+      },
+      {
+        "id": 14305,
+        "ip": "10.0.24.15",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 14203,
+            "name": "Weather Sensor Station",
+            "description": "Sensor node collecting local temperature, humidity, and air quality data.",
+            "protocol": "udp",
+            "port": 15600
+          }
+        ],
+        "domains": [
+          "weather1.envstudies.university.edu"
+        ],
+        "owner": "Judy Cohen"
+      },
+      {
+        "id": 14306,
+        "ip": "10.0.24.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Antonia Vasquez"
+      },
+      {
+        "id": 14307,
+        "ip": "10.0.24.17",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 14204,
+            "name": "Air Quality Node",
+            "description": "IoT device capturing air pollutant measurements.",
+            "protocol": "udp",
+            "port": 15601
+          }
+        ],
+        "domains": [
+          "airquality1.envstudies.university.edu"
+        ],
+        "owner": "Erin Gordon"
+      },
+      {
+        "id": 14308,
+        "ip": "10.0.24.18",
+        "type": "PC",
+        "services": [
+          {
+            "id": 14205,
+            "name": "Statistical Computing Service",
+            "description": "Provides statistical modeling and computation services.",
+            "protocol": "tcp",
+            "port": 7070
+          }
+        ],
+        "domains": [],
+        "owner": "Linda Brown"
+      },
+      {
+        "id": 14309,
+        "ip": "10.0.24.19",
+        "type": "Server",
+        "services": [
+          {
+            "id": 14206,
+            "name": "Collaboration Platform",
+            "description": "Team collaboration and document sharing for research projects.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "collab.envstudies.university.edu"
+        ],
+        "owner": "Gareth Nichols"
+      },
+      {
+        "id": 14310,
+        "ip": "10.0.24.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Sharon Kim"
+      },
+      {
+        "id": 14311,
+        "ip": "10.0.24.21",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 14207,
+            "name": "Water Quality Sensor",
+            "description": "IoT device measuring water pH, turbidity, and dissolved oxygen.",
+            "protocol": "udp",
+            "port": 15602
+          }
+        ],
+        "domains": [
+          "waterquality1.envstudies.university.edu"
+        ],
+        "owner": "Jesse Ferguson"
+      },
+      {
+        "id": 14312,
+        "ip": "10.0.24.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Kim Foster"
+      },
+      {
+        "id": 14313,
+        "ip": "10.0.24.23",
+        "type": "Server",
+        "services": [
+          {
+            "id": 14208,
+            "name": "GIS Server",
+            "description": "Provides centralized mapping and geospatial layers.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "gis.envstudies.university.edu"
+        ],
+        "owner": "Christian Hale"
+      },
+      {
+        "id": 14314,
+        "ip": "10.0.24.24",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 14209,
+            "name": "Soil Moisture Probe",
+            "description": "Monitors soil moisture and reports data to research servers.",
+            "protocol": "udp",
+            "port": 15603
+          }
+        ],
+        "domains": [
+          "soilmoisture1.envstudies.university.edu"
+        ],
+        "owner": "Jeanette Contreras"
+      },
+      {
+        "id": 14315,
+        "ip": "10.0.24.25",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Maxine Hoffman"
+      },
+      {
+        "id": 14316,
+        "ip": "10.0.24.26",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 14210,
+            "name": "Solar Radiation Meter",
+            "description": "Measures solar insolation for green energy studies.",
+            "protocol": "udp",
+            "port": 15604
+          }
+        ],
+        "domains": [
+          "solarrad1.envstudies.university.edu"
+        ],
+        "owner": "Lauren Butler"
+      },
+      {
+        "id": 14317,
+        "ip": "10.0.24.27",
+        "type": "Server",
+        "services": [
+          {
+            "id": 14211,
+            "name": "Field Data Collection Server",
+            "description": "Server hosting mobile data collection forms and sensors.",
+            "protocol": "https",
+            "port": 9443
+          }
+        ],
+        "domains": [
+          "fielddata.envstudies.university.edu"
+        ],
+        "owner": "Josiah Mitchell"
+      },
+      {
+        "id": 14318,
+        "ip": "10.0.24.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Leonard Acosta"
+      },
+      {
+        "id": 14319,
+        "ip": "10.0.24.29",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Bailey Griffin"
+      },
+      {
+        "id": 14320,
+        "ip": "10.0.24.30",
+        "type": "Server",
+        "services": [
+          {
+            "id": 14212,
+            "name": "Environmental Web Portal",
+            "description": "Main web portal for project coordination, schedule, and announcements.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "portal.envstudies.university.edu"
+        ],
+        "owner": "Dorothy Bates"
+      }
+    ],
+    "network_prefix": "10.0.24.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 14100,
+      "name": "Leonard Rivera",
+      "roles": [
+        {
+          "name": "GIS Analyst",
+          "description": "Performs geospatial analysis for environmental research."
+        }
+      ]
+    },
+    {
+      "id": 14101,
+      "name": "Dorothy Bates",
+      "roles": [
+        {
+          "name": "Network Administrator",
+          "description": "Leads administration of the Environmental Studies subnet and manages user access."
+        },
+        {
+          "name": "Database Lead",
+          "description": "Manages the central environmental research database."
+        },
+        {
+          "name": "Web Portal Manager",
+          "description": "Maintains the Environmental Studies web portal."
+        }
+      ]
+    },
+    {
+      "id": 14102,
+      "name": "Robert Davidson",
+      "roles": [
+        {
+          "name": "Graduate Student",
+          "description": "Engaged in field research for environmental studies."
+        }
+      ]
+    },
+    {
+      "id": 14103,
+      "name": "Ida Ford",
+      "roles": [
+        {
+          "name": "Remote Sensing Specialist",
+          "description": "Processes satellite and drone imagery for environmental monitoring."
+        }
+      ]
+    },
+    {
+      "id": 14104,
+      "name": "Rose Valdez",
+      "roles": [
+        {
+          "name": "Research Assistant",
+          "description": "Assists with field studies and lab work."
+        }
+      ]
+    },
+    {
+      "id": 14105,
+      "name": "Judy Cohen",
+      "roles": [
+        {
+          "name": "Weather Station Operator",
+          "description": "Maintains campus weather monitoring devices."
+        }
+      ]
+    },
+    {
+      "id": 14106,
+      "name": "Antonia Vasquez",
+      "roles": [
+        {
+          "name": "Data Analyst",
+          "description": "Analyzes gathered data for environmental modeling projects."
+        }
+      ]
+    },
+    {
+      "id": 14107,
+      "name": "Erin Gordon",
+      "roles": [
+        {
+          "name": "Air Quality Tech",
+          "description": "Responsible for maintenance and calibration of air quality IoT devices."
+        }
+      ]
+    },
+    {
+      "id": 14108,
+      "name": "Linda Brown",
+      "roles": [
+        {
+          "name": "Statistical Modeler",
+          "description": "Builds and evaluates predictive models using collected data."
+        }
+      ]
+    },
+    {
+      "id": 14109,
+      "name": "Gareth Nichols",
+      "roles": [
+        {
+          "name": "Collaboration Services Lead",
+          "description": "Manages collaborative digital platforms for department projects."
+        }
+      ]
+    },
+    {
+      "id": 14110,
+      "name": "Sharon Kim",
+      "roles": [
+        {
+          "name": "Environmental Studies Instructor",
+          "description": "Teaches undergraduate and graduate courses in the department."
+        }
+      ]
+    },
+    {
+      "id": 14111,
+      "name": "Jesse Ferguson",
+      "roles": [
+        {
+          "name": "Water Quality Technician",
+          "description": "Operates devices monitoring local rivers and lakes."
+        }
+      ]
+    },
+    {
+      "id": 14112,
+      "name": "Kim Foster",
+      "roles": [
+        {
+          "name": "Lab Coordinator",
+          "description": "Oversees the operation and safety of the department laboratories."
+        }
+      ]
+    },
+    {
+      "id": 14113,
+      "name": "Christian Hale",
+      "roles": [
+        {
+          "name": "GIS Server Administrator",
+          "description": "Responsible for maintenance and backup of GIS services."
+        }
+      ]
+    },
+    {
+      "id": 14114,
+      "name": "Jeanette Contreras",
+      "roles": [
+        {
+          "name": "Soil Scientist",
+          "description": "Monitors and analyzes soil health and composition."
+        }
+      ]
+    },
+    {
+      "id": 14115,
+      "name": "Maxine Hoffman",
+      "roles": [
+        {
+          "name": "PhD Candidate",
+          "description": "Conducts advanced dissertation research in wetland restoration."
+        }
+      ]
+    },
+    {
+      "id": 14116,
+      "name": "Lauren Butler",
+      "roles": [
+        {
+          "name": "Solar Research Assistant",
+          "description": "Collects and analyzes solar data for energy conservation projects."
+        }
+      ]
+    },
+    {
+      "id": 14117,
+      "name": "Josiah Mitchell",
+      "roles": [
+        {
+          "name": "Field Data Manager",
+          "description": "Coordinates mobile data acquisition for environmental studies."
+        }
+      ]
+    },
+    {
+      "id": 14118,
+      "name": "Leonard Acosta",
+      "roles": [
+        {
+          "name": "Policy Analyst",
+          "description": "Studies environmental policy impacts and supports policy publications."
+        }
+      ]
+    },
+    {
+      "id": 14119,
+      "name": "Bailey Griffin",
+      "roles": [
+        {
+          "name": "Ecosystem Modeler",
+          "description": "Develops simulation models of local ecosystems."
+        }
+      ]
+    }
+  ]
+}

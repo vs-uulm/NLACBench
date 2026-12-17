@@ -1,0 +1,507 @@
+{
+  "subnet": {
+    "name": "Sustainable Agriculture",
+    "description": "A subnet dedicated to sustainable agriculture research and education, offering access to precision farming technologies, data analytics tools, and collaboration resources.",
+    "administrated_by": "Lindsay Walsh",
+    "devices": [
+      {
+        "id": 42300,
+        "ip": "10.0.52.10",
+        "type": "Server",
+        "services": [
+          {
+            "id": 42200,
+            "name": "AgriNet Dashboard",
+            "description": "Web portal for monitoring field sensor data, resource scheduling, and research collaboration.",
+            "protocol": "tcp",
+            "port": 8080
+          }
+        ],
+        "domains": [
+          "dashboard.sustagri.university.com"
+        ],
+        "owner": "Lindsay Walsh"
+      },
+      {
+        "id": 42301,
+        "ip": "10.0.52.11",
+        "type": "PC",
+        "services": [
+          {
+            "id": 42201,
+            "name": "SSH",
+            "description": "Secure Shell for remote data analysis and software deployment.",
+            "protocol": "ssh",
+            "port": 22
+          }
+        ],
+        "domains": [],
+        "owner": "Sidney Castillo"
+      },
+      {
+        "id": 42302,
+        "ip": "10.0.52.12",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 42202,
+            "name": "Soil Moisture Monitoring",
+            "description": "Service for real-time soil moisture data collection.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Dawn Rose"
+      },
+      {
+        "id": 42303,
+        "ip": "10.0.52.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Deborah Wright"
+      },
+      {
+        "id": 42304,
+        "ip": "10.0.52.14",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 42203,
+            "name": "Weather Station Service",
+            "description": "Streams field weather conditions to AgriNet dashboard.",
+            "protocol": "http",
+            "port": 8000
+          }
+        ],
+        "domains": [],
+        "owner": "Oliver Hicks"
+      },
+      {
+        "id": 42305,
+        "ip": "10.0.52.15",
+        "type": "Server",
+        "services": [
+          {
+            "id": 42204,
+            "name": "Agriculture Data Analytics",
+            "description": "Platform for analyzing crop data and generating sustainability reports.",
+            "protocol": "tcp",
+            "port": 8500
+          }
+        ],
+        "domains": [
+          "analytics.sustagri.university.com"
+        ],
+        "owner": "Patrick Hopkins"
+      },
+      {
+        "id": 42306,
+        "ip": "10.0.52.16",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 42205,
+            "name": "Drone Communication Node",
+            "description": "Handles data transmission from field drones to the cloud server.",
+            "protocol": "udp",
+            "port": 3070
+          }
+        ],
+        "domains": [],
+        "owner": "Lena Reed"
+      },
+      {
+        "id": 42307,
+        "ip": "10.0.52.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "John Robinson"
+      },
+      {
+        "id": 42308,
+        "ip": "10.0.52.18",
+        "type": "Server",
+        "services": [
+          {
+            "id": 42206,
+            "name": "Research Collaboration Platform",
+            "description": "Facilitates document sharing, video conferences, and project management for research teams.",
+            "protocol": "tcp",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "collab.sustagri.university.com"
+        ],
+        "owner": "India Acosta"
+      },
+      {
+        "id": 42309,
+        "ip": "10.0.52.19",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 42207,
+            "name": "Precision Irrigation Controller",
+            "description": "Automates irrigation based on real-time environmental data.",
+            "protocol": "http",
+            "port": 9090
+          }
+        ],
+        "domains": [],
+        "owner": "Victor Henderson"
+      },
+      {
+        "id": 42310,
+        "ip": "10.0.52.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "William Hall"
+      },
+      {
+        "id": 42311,
+        "ip": "10.0.52.21",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 42208,
+            "name": "Crop Disease Detection Camera",
+            "description": "Uses AI to detect crop health via visual analysis.",
+            "protocol": "http",
+            "port": 8020
+          }
+        ],
+        "domains": [],
+        "owner": "Logan Leonard"
+      },
+      {
+        "id": 42312,
+        "ip": "10.0.52.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lonnie Harper"
+      },
+      {
+        "id": 42313,
+        "ip": "10.0.52.23",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 42209,
+            "name": "Automated Compost Monitor",
+            "description": "Monitors and controls conditions for optimal composting.",
+            "protocol": "http",
+            "port": 7800
+          }
+        ],
+        "domains": [],
+        "owner": "Steve Morrison"
+      },
+      {
+        "id": 42314,
+        "ip": "10.0.52.24",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Wanda Montgomery"
+      },
+      {
+        "id": 42315,
+        "ip": "10.0.52.25",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 42210,
+            "name": "Field Nutrient Sensor",
+            "description": "Detects and reports field soil nutrient levels.",
+            "protocol": "mqtt",
+            "port": 1884
+          }
+        ],
+        "domains": [],
+        "owner": "Louise Duncan"
+      },
+      {
+        "id": 42316,
+        "ip": "10.0.52.26",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Maya Thomas"
+      },
+      {
+        "id": 42317,
+        "ip": "10.0.52.27",
+        "type": "Server",
+        "services": [
+          {
+            "id": 42211,
+            "name": "Drone Operations Management",
+            "description": "Schedules, tracks, and collects data from agricultural drones.",
+            "protocol": "tcp",
+            "port": 8600
+          }
+        ],
+        "domains": [
+          "drones.sustagri.university.com"
+        ],
+        "owner": "Maria Walsh"
+      },
+      {
+        "id": 42318,
+        "ip": "10.0.52.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Aldrich Douglas"
+      },
+      {
+        "id": 42319,
+        "ip": "10.0.52.29",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 42212,
+            "name": "Livestock Tracker",
+            "description": "Tracks location and vitals of animal herds with GPS tags.",
+            "protocol": "http",
+            "port": 9010
+          }
+        ],
+        "domains": [],
+        "owner": "Roland Stanley"
+      },
+      {
+        "id": 42320,
+        "ip": "10.0.52.30",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Judy Howell"
+      }
+    ],
+    "network_prefix": "10.0.52.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 42100,
+      "name": "Lindsay Walsh",
+      "roles": [
+        {
+          "name": "Subnet Administrator",
+          "description": "Oversees subnet management, maintains secure access & updates, and ensures uptime for research devices."
+        },
+        {
+          "name": "Senior Systems Engineer",
+          "description": "Leads deployment of IT infrastructure for sustainable agriculture projects."
+        }
+      ]
+    },
+    {
+      "id": 42101,
+      "name": "Sidney Castillo",
+      "roles": [
+        {
+          "name": "Data Scientist",
+          "description": "Analyzes agricultural datasets to provide insight on sustainability trends and predictive outcomes."
+        }
+      ]
+    },
+    {
+      "id": 42102,
+      "name": "Dawn Rose",
+      "roles": [
+        {
+          "name": "Soil Technician",
+          "description": "Operates field sensors, collects and interprets soil data for ongoing crop trials."
+        }
+      ]
+    },
+    {
+      "id": 42103,
+      "name": "Deborah Wright",
+      "roles": [
+        {
+          "name": "Graduate Researcher",
+          "description": "Leads student-led research into regenerative farming methods."
+        }
+      ]
+    },
+    {
+      "id": 42104,
+      "name": "Oliver Hicks",
+      "roles": [
+        {
+          "name": "Meteorology Intern",
+          "description": "Maintains and calibrates field weather stations to support climate-adaptive crops."
+        }
+      ]
+    },
+    {
+      "id": 42105,
+      "name": "Patrick Hopkins",
+      "roles": [
+        {
+          "name": "Data Analytics Lead",
+          "description": "Supervises the development of agricultural analytics pipelines and dashboard tools."
+        }
+      ]
+    },
+    {
+      "id": 42106,
+      "name": "Lena Reed",
+      "roles": [
+        {
+          "name": "Drone Specialist",
+          "description": "Designs flight paths and ensures data relay from field drones for crop monitoring."
+        }
+      ]
+    },
+    {
+      "id": 42107,
+      "name": "John Robinson",
+      "roles": [
+        {
+          "name": "Undergraduate Student",
+          "description": "Contributes to sensor calibration and preliminary data collection."
+        }
+      ]
+    },
+    {
+      "id": 42108,
+      "name": "India Acosta",
+      "roles": [
+        {
+          "name": "Collaboration Coordinator",
+          "description": "Manages interdisciplinary collaboration using digital platforms for joint research projects."
+        }
+      ]
+    },
+    {
+      "id": 42109,
+      "name": "Victor Henderson",
+      "roles": [
+        {
+          "name": "Irrigation Engineer",
+          "description": "Implements and maintains automated irrigation solutions based on precision data."
+        }
+      ]
+    },
+    {
+      "id": 42110,
+      "name": "William Hall",
+      "roles": [
+        {
+          "name": "Intern - Farm Operations",
+          "description": "Assists in practical fieldwork and farm data logging."
+        }
+      ]
+    },
+    {
+      "id": 42111,
+      "name": "Logan Leonard",
+      "roles": [
+        {
+          "name": "AI Vision Technician",
+          "description": "Develops and deploys machine vision systems for crop health analysis."
+        }
+      ]
+    },
+    {
+      "id": 42112,
+      "name": "Lonnie Harper",
+      "roles": [
+        {
+          "name": "Environmental Science Student",
+          "description": "Participates in environmental impact studies of sustainable farming."
+        }
+      ]
+    },
+    {
+      "id": 42113,
+      "name": "Steve Morrison",
+      "roles": [
+        {
+          "name": "Composting Operations Manager",
+          "description": "Supervises automated composting processes and sustainability benchmarks."
+        }
+      ]
+    },
+    {
+      "id": 42114,
+      "name": "Wanda Montgomery",
+      "roles": [
+        {
+          "name": "Research Assistant",
+          "description": "Supports faculty with analysis and experiment setup."
+        }
+      ]
+    },
+    {
+      "id": 42115,
+      "name": "Louise Duncan",
+      "roles": [
+        {
+          "name": "Soil Scientist",
+          "description": "Designs experiments to test soil enrichment techniques leveraging remote sensors."
+        }
+      ]
+    },
+    {
+      "id": 42116,
+      "name": "Maya Thomas",
+      "roles": [
+        {
+          "name": "Educational Program Lead",
+          "description": "Develops and delivers curriculum on sustainable agriculture technologies."
+        }
+      ]
+    },
+    {
+      "id": 42117,
+      "name": "Maria Walsh",
+      "roles": [
+        {
+          "name": "Drone Operations Manager",
+          "description": "Manages drone applications for crop surveillance and resource mapping."
+        }
+      ]
+    },
+    {
+      "id": 42118,
+      "name": "Aldrich Douglas",
+      "roles": [
+        {
+          "name": "Extension Service Coordinator",
+          "description": "Liaises with local communities to apply research in real-world farming."
+        }
+      ]
+    },
+    {
+      "id": 42119,
+      "name": "Roland Stanley",
+      "roles": [
+        {
+          "name": "Livestock Technologist",
+          "description": "Coordinates IoT-based livestock tracking and animal welfare projects."
+        }
+      ]
+    },
+    {
+      "id": 42120,
+      "name": "Judy Howell",
+      "roles": [
+        {
+          "name": "Graduate Student - Data Modeling",
+          "description": "Works with system data for model development and real-time prediction."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,475 @@
+{
+  "subnet": {
+    "name": "Cybersecurity Research",
+    "description": "A subnet dedicated to cybersecurity research, providing secure environments for testing, analysis, and collaboration on security projects.",
+    "administrated_by": "Guinevere Rodriguez",
+    "devices": [
+      {
+        "id": 27300,
+        "ip": "10.0.37.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 27200,
+            "name": "Wireshark Remote Capture",
+            "description": "Remote traffic capturing service for network analysis.",
+            "protocol": "tcp",
+            "port": 20022
+          }
+        ],
+        "domains": [],
+        "owner": "Cameron Espinoza"
+      },
+      {
+        "id": 27301,
+        "ip": "10.0.37.11",
+        "type": "Server",
+        "services": [
+          {
+            "id": 27201,
+            "name": "Central Threat Intelligence",
+            "description": "Aggregates and disseminates threat intelligence data from multiple sources.",
+            "protocol": "https",
+            "port": 4431
+          }
+        ],
+        "domains": [
+          "ti.cybersec.university.com"
+        ],
+        "owner": "Guinevere Rodriguez"
+      },
+      {
+        "id": 27302,
+        "ip": "10.0.37.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Edith Nguyen"
+      },
+      {
+        "id": 27303,
+        "ip": "10.0.37.13",
+        "type": "PC",
+        "services": [
+          {
+            "id": 27202,
+            "name": "Malware Sandbox Agent",
+            "description": "Service for submitting and analyzing malware samples.",
+            "protocol": "http",
+            "port": 8081
+          }
+        ],
+        "domains": [],
+        "owner": "Darren White"
+      },
+      {
+        "id": 27304,
+        "ip": "10.0.37.14",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Tara Moran"
+      },
+      {
+        "id": 27305,
+        "ip": "10.0.37.15",
+        "type": "Server",
+        "services": [
+          {
+            "id": 27203,
+            "name": "Vulnerability Scanner",
+            "description": "Performs network wide vulnerability scans on demand.",
+            "protocol": "tcp",
+            "port": 9390
+          }
+        ],
+        "domains": [
+          "vulnscan.cybersec.university.com"
+        ],
+        "owner": "Hilda Owens"
+      },
+      {
+        "id": 27306,
+        "ip": "10.0.37.16",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 27204,
+            "name": "Honeypot-Proxy",
+            "description": "Monitors for malicious activity using decoy IoT device.",
+            "protocol": "tcp",
+            "port": 2223
+          }
+        ],
+        "domains": [],
+        "owner": "Hattie Kelly"
+      },
+      {
+        "id": 27307,
+        "ip": "10.0.37.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Victoria Ross"
+      },
+      {
+        "id": 27308,
+        "ip": "10.0.37.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Vicky Jimenez"
+      },
+      {
+        "id": 27309,
+        "ip": "10.0.37.19",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 27205,
+            "name": "Network Traffic Generator",
+            "description": "Automated device for generating network traffic for stress-testing firewalls.",
+            "protocol": "udp",
+            "port": 9001
+          }
+        ],
+        "domains": [],
+        "owner": "Katie Snyder"
+      },
+      {
+        "id": 27310,
+        "ip": "10.0.37.20",
+        "type": "Server",
+        "services": [
+          {
+            "id": 27206,
+            "name": "SIEM Server",
+            "description": "Centralized security incident event management platform.",
+            "protocol": "udp",
+            "port": 514
+          }
+        ],
+        "domains": [
+          "siem.cybersec.university.com"
+        ],
+        "owner": "Candace Walsh"
+      },
+      {
+        "id": 27311,
+        "ip": "10.0.37.21",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Faye Young"
+      },
+      {
+        "id": 27312,
+        "ip": "10.0.37.22",
+        "type": "Server",
+        "services": [
+          {
+            "id": 27207,
+            "name": "Reverse Engineering Lab",
+            "description": "Service providing remote disassembly and binary analysis.",
+            "protocol": "tcp",
+            "port": 7000
+          }
+        ],
+        "domains": [
+          "relab.cybersec.university.com"
+        ],
+        "owner": "Ishmael Matthews"
+      },
+      {
+        "id": 27313,
+        "ip": "10.0.37.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Christian Collins"
+      },
+      {
+        "id": 27314,
+        "ip": "10.0.37.24",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 27208,
+            "name": "IDS Sensor Node",
+            "description": "Performs decentralized intrusion detection in physical network points.",
+            "protocol": "tcp",
+            "port": 1024
+          }
+        ],
+        "domains": [],
+        "owner": "Robin Rios"
+      },
+      {
+        "id": 27315,
+        "ip": "10.0.37.25",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Shane Morris"
+      },
+      {
+        "id": 27316,
+        "ip": "10.0.37.26",
+        "type": "Server",
+        "services": [
+          {
+            "id": 27209,
+            "name": "Capture The Flag Platform",
+            "description": "Environment for running live security challenges.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "ctf.cybersec.university.com"
+        ],
+        "owner": "Albert Hawkins"
+      },
+      {
+        "id": 27317,
+        "ip": "10.0.37.27",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Gretchen Kelly"
+      },
+      {
+        "id": 27318,
+        "ip": "10.0.37.28",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 27210,
+            "name": "Automated Forensics Camera",
+            "description": "Secured lab camera for incident digital evidence collection.",
+            "protocol": "http",
+            "port": 8082
+          }
+        ],
+        "domains": [],
+        "owner": "Doris Santos"
+      },
+      {
+        "id": 27319,
+        "ip": "10.0.37.29",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Edmund Roberts"
+      }
+    ],
+    "network_prefix": "10.0.37.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 27100,
+      "name": "Cameron Espinoza",
+      "roles": [
+        {
+          "name": "Network Traffic Analyst",
+          "description": "Specialist in analyzing live and recorded network traffic for anomaly detection."
+        }
+      ]
+    },
+    {
+      "id": 27101,
+      "name": "Guinevere Rodriguez",
+      "roles": [
+        {
+          "name": "Subnet Administrator",
+          "description": "Responsible for the overall administration, security policies, and maintenance of the subnet."
+        },
+        {
+          "name": "Senior Security Researcher",
+          "description": "Leads critical research projects on emerging cyber threats."
+        }
+      ]
+    },
+    {
+      "id": 27102,
+      "name": "Edith Nguyen",
+      "roles": [
+        {
+          "name": "Graduate Student - Malware Research",
+          "description": "Focuses on malware analysis and detection techniques."
+        }
+      ]
+    },
+    {
+      "id": 27103,
+      "name": "Darren White",
+      "roles": [
+        {
+          "name": "Malware Analyst",
+          "description": "Conducts dynamic and static malware analysis in lab environments."
+        }
+      ]
+    },
+    {
+      "id": 27104,
+      "name": "Tara Moran",
+      "roles": [
+        {
+          "name": "Penetration Tester",
+          "description": "Performs simulated attacks on systems to assess vulnerabilities."
+        }
+      ]
+    },
+    {
+      "id": 27105,
+      "name": "Hilda Owens",
+      "roles": [
+        {
+          "name": "Vulnerability Assessment Lead",
+          "description": "Coordinates vulnerability assessments and scanning operations."
+        }
+      ]
+    },
+    {
+      "id": 27106,
+      "name": "Hattie Kelly",
+      "roles": [
+        {
+          "name": "IoT Cybersecurity Specialist",
+          "description": "Focuses on security of embedded and IoT devices."
+        }
+      ]
+    },
+    {
+      "id": 27107,
+      "name": "Victoria Ross",
+      "roles": [
+        {
+          "name": "Threat Hunter",
+          "description": "Tasked with proactive search for hidden threats and adversaries in the network."
+        }
+      ]
+    },
+    {
+      "id": 27108,
+      "name": "Vicky Jimenez",
+      "roles": [
+        {
+          "name": "Incident Response Team Member",
+          "description": "Responds to and mitigates ongoing security incidents."
+        }
+      ]
+    },
+    {
+      "id": 27109,
+      "name": "Katie Snyder",
+      "roles": [
+        {
+          "name": "Network Simulation Engineer",
+          "description": "Develops and runs simulated network traffic for research and stress-testing."
+        }
+      ]
+    },
+    {
+      "id": 27110,
+      "name": "Candace Walsh",
+      "roles": [
+        {
+          "name": "SIEM Administrator",
+          "description": "Administers the centralized log and event management systems."
+        }
+      ]
+    },
+    {
+      "id": 27111,
+      "name": "Faye Young",
+      "roles": [
+        {
+          "name": "Digital Forensics Specialist",
+          "description": "Conducts forensic analysis of systems and evidence in incident cases."
+        }
+      ]
+    },
+    {
+      "id": 27112,
+      "name": "Ishmael Matthews",
+      "roles": [
+        {
+          "name": "Reverse Engineering Developer",
+          "description": "Develops tools and workflows for reverse engineering."
+        }
+      ]
+    },
+    {
+      "id": 27113,
+      "name": "Christian Collins",
+      "roles": [
+        {
+          "name": "Cyber Operations Analyst",
+          "description": "Monitors and manages real-time security operations."
+        }
+      ]
+    },
+    {
+      "id": 27114,
+      "name": "Robin Rios",
+      "roles": [
+        {
+          "name": "Intrusion Detection Engineer",
+          "description": "Specializes in detection of intrusions using network sensors and analytical tools."
+        }
+      ]
+    },
+    {
+      "id": 27115,
+      "name": "Shane Morris",
+      "roles": [
+        {
+          "name": "Security Research Intern",
+          "description": "Supports senior staff with diverse research tasks and documentation."
+        }
+      ]
+    },
+    {
+      "id": 27116,
+      "name": "Albert Hawkins",
+      "roles": [
+        {
+          "name": "CTF Coordinator",
+          "description": "Organizes cyber challenge events and manages the CTF platform."
+        }
+      ]
+    },
+    {
+      "id": 27117,
+      "name": "Gretchen Kelly",
+      "roles": [
+        {
+          "name": "PhD Candidate - Cyber Threats",
+          "description": "Researches novel attack vectors for dissertation work."
+        }
+      ]
+    },
+    {
+      "id": 27118,
+      "name": "Doris Santos",
+      "roles": [
+        {
+          "name": "Lab Automation Specialist",
+          "description": "Automates research and response tasks in lab environments, especially with IoT."
+        }
+      ]
+    },
+    {
+      "id": 27119,
+      "name": "Edmund Roberts",
+      "roles": [
+        {
+          "name": "Junior Pentester",
+          "description": "Assists in security testing and documentation."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "subnet": {
+    "name": "Cultural Exchange",
+    "description": "A subnet that facilitates cultural exchange programs, providing communication tools and resources for international students and partnerships.",
+    "administrated_by": "Esme Marquez",
+    "devices": [
+      {
+        "id": 17300,
+        "ip": "10.0.27.4",
+        "type": "PC",
+        "services": [
+          {
+            "id": 17200,
+            "name": "Translation Assistant",
+            "description": "A software tool assisting with document and chat translations between students.",
+            "protocol": "tcp",
+            "port": 9000
+          }
+        ],
+        "domains": [],
+        "owner": "Jeffery Nguyen"
+      },
+      {
+        "id": 17301,
+        "ip": "10.0.27.5",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Brian Jennings"
+      },
+      {
+        "id": 17302,
+        "ip": "10.0.27.6",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Owen Acosta"
+      },
+      {
+        "id": 17303,
+        "ip": "10.0.27.7",
+        "type": "PC",
+        "services": [
+          {
+            "id": 17201,
+            "name": "Remote Symposium Viewer",
+            "description": "Streams live cultural exchange symposium events.",
+            "protocol": "tcp",
+            "port": 8050
+          }
+        ],
+        "domains": [],
+        "owner": "Harrison West"
+      },
+      {
+        "id": 17304,
+        "ip": "10.0.27.8",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Kay Gilbert"
+      },
+      {
+        "id": 17305,
+        "ip": "10.0.27.9",
+        "type": "PC",
+        "services": [
+          {
+            "id": 17202,
+            "name": "Event Registration Service",
+            "description": "Event registration and management for cultural events.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "events.cultural-exchange.university.edu"
+        ],
+        "owner": "Joan Turner"
+      },
+      {
+        "id": 17306,
+        "ip": "10.0.27.10",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Anthony Sims"
+      },
+      {
+        "id": 17307,
+        "ip": "10.0.27.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Quinn Harris"
+      },
+      {
+        "id": 17308,
+        "ip": "10.0.27.12",
+        "type": "Server",
+        "services": [
+          {
+            "id": 17203,
+            "name": "International Student Portal",
+            "description": "A web portal providing resources and guidance for international students.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "portal.cultural-exchange.university.edu"
+        ],
+        "owner": "Esme Marquez"
+      },
+      {
+        "id": 17309,
+        "ip": "10.0.27.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Christian Schmidt"
+      },
+      {
+        "id": 17310,
+        "ip": "10.0.27.14",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jenifer Cook"
+      },
+      {
+        "id": 17311,
+        "ip": "10.0.27.15",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 17204,
+            "name": "Digital Notice Board",
+            "description": "Displays announcements for incoming and outgoing exchange students.",
+            "protocol": "http",
+            "port": 8081
+          }
+        ],
+        "domains": [],
+        "owner": "Morris Miles"
+      },
+      {
+        "id": 17312,
+        "ip": "10.0.27.16",
+        "type": "PC",
+        "services": [
+          {
+            "id": 17205,
+            "name": "Mentorship Program Matcher",
+            "description": "Service for matching incoming exchange students with mentors.",
+            "protocol": "tcp",
+            "port": 9100
+          }
+        ],
+        "domains": [],
+        "owner": "Hyacinth Price"
+      },
+      {
+        "id": 17313,
+        "ip": "10.0.27.17",
+        "type": "Server",
+        "services": [
+          {
+            "id": 17206,
+            "name": "Cultural Programs Database",
+            "description": "Database of active and previous cultural programs for research and analytics.",
+            "protocol": "postgres",
+            "port": 5432
+          }
+        ],
+        "domains": [],
+        "owner": "Priscilla Flores"
+      },
+      {
+        "id": 17314,
+        "ip": "10.0.27.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Annabell Hunter"
+      },
+      {
+        "id": 17315,
+        "ip": "10.0.27.19",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 17207,
+            "name": "Automated Room Scheduler",
+            "description": "IoT device that displays and controls seminar and meeting room availability.",
+            "protocol": "http",
+            "port": 8082
+          }
+        ],
+        "domains": [],
+        "owner": "Anthony Williamson"
+      },
+      {
+        "id": 17316,
+        "ip": "10.0.27.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Nolan Snyder"
+      },
+      {
+        "id": 17317,
+        "ip": "10.0.27.21",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 17208,
+            "name": "Cultural Lounge Smart Assistant",
+            "description": "Smart speaker providing quick info, guidance, and language aid in the student lounge.",
+            "protocol": "udp",
+            "port": 5050
+          }
+        ],
+        "domains": [],
+        "owner": "Paige Hansen"
+      },
+      {
+        "id": 17318,
+        "ip": "10.0.27.22",
+        "type": "Server",
+        "services": [
+          {
+            "id": 17209,
+            "name": "Video Call Gateway",
+            "description": "VoIP/video call relay for international students connecting with family and foreign partners.",
+            "protocol": "tcp",
+            "port": 5060
+          }
+        ],
+        "domains": [
+          "calls.cultural-exchange.university.edu"
+        ],
+        "owner": "Olga Hicks"
+      },
+      {
+        "id": 17319,
+        "ip": "10.0.27.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Antonia Rose"
+      }
+    ],
+    "network_prefix": "10.0.27.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 17100,
+      "name": "Jeffery Nguyen",
+      "roles": [
+        {
+          "name": "Peer Support Lead",
+          "description": "Coordinates peer-to-peer support among cultural exchange participants."
+        }
+      ]
+    },
+    {
+      "id": 17101,
+      "name": "Brian Jennings",
+      "roles": [
+        {
+          "name": "International Club Ambassador",
+          "description": "Represents student interests and helps plan intercultural events."
+        }
+      ]
+    },
+    {
+      "id": 17102,
+      "name": "Owen Acosta",
+      "roles": [
+        {
+          "name": "Foreign Language Tutor",
+          "description": "Assists with language transition and tutoring for exchange students."
+        }
+      ]
+    },
+    {
+      "id": 17103,
+      "name": "Harrison West",
+      "roles": [
+        {
+          "name": "Virtual Event Technician",
+          "description": "Operates tech for hybrid and remote cultural events."
+        }
+      ]
+    },
+    {
+      "id": 17104,
+      "name": "Kay Gilbert",
+      "roles": [
+        {
+          "name": "Customs & Orientation Facilitator",
+          "description": "Guides exchange students through boarding and local customs."
+        }
+      ]
+    },
+    {
+      "id": 17105,
+      "name": "Joan Turner",
+      "roles": [
+        {
+          "name": "Event Coordinator",
+          "description": "Plans and manages logistics for cultural programs."
+        }
+      ]
+    },
+    {
+      "id": 17106,
+      "name": "Anthony Sims",
+      "roles": [
+        {
+          "name": "Buddy Program Volunteer",
+          "description": "Partners with exchange students for campus integration."
+        }
+      ]
+    },
+    {
+      "id": 17107,
+      "name": "Quinn Harris",
+      "roles": [
+        {
+          "name": "Study Abroad Alumni",
+          "description": "Provides post-program support and guidance."
+        }
+      ]
+    },
+    {
+      "id": 17108,
+      "name": "Esme Marquez",
+      "roles": [
+        {
+          "name": "Network Administrator",
+          "description": "Manages IT infrastructure and digital services for the subnet."
+        },
+        {
+          "name": "International Student Advisor",
+          "description": "Advises students on cross-cultural resources and integration."
+        }
+      ]
+    },
+    {
+      "id": 17109,
+      "name": "Christian Schmidt",
+      "roles": [
+        {
+          "name": "Exchange Counselor",
+          "description": "Provides personal and professional guidance for incoming students."
+        }
+      ]
+    },
+    {
+      "id": 17110,
+      "name": "Jenifer Cook",
+      "roles": [
+        {
+          "name": "Social Outreach Coordinator",
+          "description": "Creates opportunities for students to mingle and collaborate."
+        }
+      ]
+    },
+    {
+      "id": 17111,
+      "name": "Morris Miles",
+      "roles": [
+        {
+          "name": "Digital Signage Supervisor",
+          "description": "Oversees informational display systems for announcements."
+        }
+      ]
+    },
+    {
+      "id": 17112,
+      "name": "Hyacinth Price",
+      "roles": [
+        {
+          "name": "Mentorship Program Lead",
+          "description": "Leads initiative matching mentors to exchange program participants."
+        }
+      ]
+    },
+    {
+      "id": 17113,
+      "name": "Priscilla Flores",
+      "roles": [
+        {
+          "name": "Cultural Programs Analyst",
+          "description": "Analyzes and reports on program success and trends."
+        }
+      ]
+    },
+    {
+      "id": 17114,
+      "name": "Annabell Hunter",
+      "roles": [
+        {
+          "name": "Cultural Outreach Assistant",
+          "description": "Assists in the distribution of cultural resources and materials."
+        }
+      ]
+    },
+    {
+      "id": 17115,
+      "name": "Anthony Williamson",
+      "roles": [
+        {
+          "name": "Facilities Automation Monitor",
+          "description": "Monitors and maintains smart campus facilities within the subnet."
+        }
+      ]
+    },
+    {
+      "id": 17116,
+      "name": "Nolan Snyder",
+      "roles": [
+        {
+          "name": "Resource Center Intern",
+          "description": "Supports day-to-day tasks at the cultural resource center."
+        }
+      ]
+    },
+    {
+      "id": 17117,
+      "name": "Paige Hansen",
+      "roles": [
+        {
+          "name": "Student Lounge Assistant",
+          "description": "Maintains comfort and access to resources in student meeting areas."
+        }
+      ]
+    },
+    {
+      "id": 17118,
+      "name": "Olga Hicks",
+      "roles": [
+        {
+          "name": "Communications Gateway Manager",
+          "description": "Maintains international call and connection relay services."
+        }
+      ]
+    },
+    {
+      "id": 17119,
+      "name": "Antonia Rose",
+      "roles": [
+        {
+          "name": "Fieldtrip Logistics Coordinator",
+          "description": "Organizes excursions and field activities for exchange participants."
+        }
+      ]
+    }
+  ]
+}

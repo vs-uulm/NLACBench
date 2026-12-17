@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use NLACBench, please cite the paper."
+title: "NLACBench"
+type: dataset
+version: v0
+license: CC-BY-4.0
+repository-code: "https://github.com/vs-uulm/NLACBench"
+authors:
+  - given-names: "Jonas"
+    family-names: "Wessner"
+  - given-names: "Tobias"
+    family-names: "Meuser"
+  - given-names: "Janek"
+    family-names: "Schoffit"
+  - given-names: "Dennis"
+    family-names: "Eisermann"
+  - given-names: "Johannes"
+    family-names: "Deger"
+  - given-names: "Björn"
+    family-names: "Scheuermann"
+  - given-names: "Frank"
+    family-names: "Kargl"
+preferred-citation:
+  type: article
+  title: "Natural Language Access Control (NLAC): From Help Desk Requests to Structured Policies"
+  authors:
+    - given-names: "Jonas"
+      family-names: "Wessner"
+    - given-names: "Tobias"
+      family-names: "Meuser"
+    - given-names: "Janek"
+      family-names: "Schoffit"
+    - given-names: "Dennis"
+      family-names: "Eisermann"
+    - given-names: "Johannes"
+      family-names: "Deger"
+    - given-names: "Björn"
+      family-names: "Scheuermann"
+    - given-names: "Frank"
+      family-names: "Kargl"
+  year: 2026
+  journal: "arXiv preprint arXiv:2606.06726"
+  url: "https://arxiv.org/abs/2606.06726"

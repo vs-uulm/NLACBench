@@ -1,0 +1,451 @@
+{
+  "subnet": {
+    "name": "Psychology Lab",
+    "description": "A subnet for psychology research, offering access to experimental software, data collection tools, and collaboration platforms.",
+    "administrated_by": "Sophie Mcdaniel",
+    "devices": [
+      {
+        "id": 20300,
+        "ip": "10.0.30.4",
+        "type": "PC",
+        "services": [
+          {
+            "id": 20200,
+            "name": "Statistical Analysis Software",
+            "description": "Workstation running advanced statistics tools (SPSS, R Studio) for analyzing experimental data.",
+            "protocol": "tcp",
+            "port": 8787
+          }
+        ],
+        "domains": [],
+        "owner": "Elisa Mccoy"
+      },
+      {
+        "id": 20301,
+        "ip": "10.0.30.5",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ida Hicks"
+      },
+      {
+        "id": 20302,
+        "ip": "10.0.30.6",
+        "type": "PC",
+        "services": [
+          {
+            "id": 20201,
+            "name": "Eye Tracking Control Software",
+            "description": "Local application for controlling and recording eye-tracking data during experiments.",
+            "protocol": "tcp",
+            "port": 8901
+          }
+        ],
+        "domains": [],
+        "owner": "Ralph Watson"
+      },
+      {
+        "id": 20303,
+        "ip": "10.0.30.7",
+        "type": "PC",
+        "services": [
+          {
+            "id": 20202,
+            "name": "Behavioral Experiment Launcher",
+            "description": "Launcher for E-Prime experimental tasks.",
+            "protocol": "tcp",
+            "port": 9000
+          }
+        ],
+        "domains": [],
+        "owner": "Tommy Miranda"
+      },
+      {
+        "id": 20304,
+        "ip": "10.0.30.8",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lindsay Williams"
+      },
+      {
+        "id": 20305,
+        "ip": "10.0.30.9",
+        "type": "Server",
+        "services": [
+          {
+            "id": 20203,
+            "name": "Research Data Repository",
+            "description": "Secure storage for experiment data and participant information.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "repo.psychlab.university.edu"
+        ],
+        "owner": "Lorraine Contreras"
+      },
+      {
+        "id": 20306,
+        "ip": "10.0.30.10",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Derek Nelson"
+      },
+      {
+        "id": 20307,
+        "ip": "10.0.30.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Sabrina Lynch"
+      },
+      {
+        "id": 20308,
+        "ip": "10.0.30.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Julia Graham"
+      },
+      {
+        "id": 20309,
+        "ip": "10.0.30.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Priscilla Carroll"
+      },
+      {
+        "id": 20310,
+        "ip": "10.0.30.14",
+        "type": "Server",
+        "services": [
+          {
+            "id": 20204,
+            "name": "PsyLab Collaboration Platform",
+            "description": "Web platform for lab communications, project management, and shared calendars.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "collab.psychlab.university.edu"
+        ],
+        "owner": "Sophie Mcdaniel"
+      },
+      {
+        "id": 20311,
+        "ip": "10.0.30.15",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 20205,
+            "name": "Smart Lighting Controller",
+            "description": "Adjusts lighting conditions for controlled experiments.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Isla Deleon"
+      },
+      {
+        "id": 20312,
+        "ip": "10.0.30.16",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 20206,
+            "name": "Environmental Sensor",
+            "description": "Monitors temperature and humidity in testing rooms.",
+            "protocol": "http",
+            "port": 8081
+          }
+        ],
+        "domains": [],
+        "owner": "Lily Singh"
+      },
+      {
+        "id": 20313,
+        "ip": "10.0.30.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Homer Becker"
+      },
+      {
+        "id": 20314,
+        "ip": "10.0.30.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Hope Nunez"
+      },
+      {
+        "id": 20315,
+        "ip": "10.0.30.19",
+        "type": "Server",
+        "services": [
+          {
+            "id": 20207,
+            "name": "Survey Hosting Service",
+            "description": "Hosts online surveys for experimental data collection.",
+            "protocol": "https",
+            "port": 8444
+          }
+        ],
+        "domains": [
+          "survey.psychlab.university.edu"
+        ],
+        "owner": "Kimberley Hoffman"
+      },
+      {
+        "id": 20316,
+        "ip": "10.0.30.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Teresa Carter"
+      },
+      {
+        "id": 20317,
+        "ip": "10.0.30.21",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 20208,
+            "name": "Biometric Wristband Hub",
+            "description": "Receives live physiological data (heart rate, EDA) from participant wristbands.",
+            "protocol": "tcp",
+            "port": 9123
+          }
+        ],
+        "domains": [],
+        "owner": "Kyle Wagner"
+      },
+      {
+        "id": 20318,
+        "ip": "10.0.30.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Morgan Weber"
+      },
+      {
+        "id": 20319,
+        "ip": "10.0.30.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Theodore Snyder"
+      }
+    ],
+    "network_prefix": "10.0.30.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 20100,
+      "name": "Elisa Mccoy",
+      "roles": [
+        {
+          "name": "Senior Researcher",
+          "description": "Leads experimental projects and performs advanced data analysis in psychology."
+        }
+      ]
+    },
+    {
+      "id": 20101,
+      "name": "Ida Hicks",
+      "roles": [
+        {
+          "name": "Lab Technician",
+          "description": "Maintains equipment and helps set up experiments."
+        }
+      ]
+    },
+    {
+      "id": 20102,
+      "name": "Ralph Watson",
+      "roles": [
+        {
+          "name": "Visual Experiment Specialist",
+          "description": "Runs and manages experiments involving eye tracking and visual stimuli."
+        }
+      ]
+    },
+    {
+      "id": 20103,
+      "name": "Tommy Miranda",
+      "roles": [
+        {
+          "name": "Behavioral Test Developer",
+          "description": "Designs and executes behavioral experiments using E-Prime and other software."
+        }
+      ]
+    },
+    {
+      "id": 20104,
+      "name": "Lindsay Williams",
+      "roles": [
+        {
+          "name": "Graduate Student",
+          "description": "Conducts research projects and assists with experiment administration."
+        }
+      ]
+    },
+    {
+      "id": 20105,
+      "name": "Lorraine Contreras",
+      "roles": [
+        {
+          "name": "Data Manager",
+          "description": "Administers the secure research data repository."
+        }
+      ]
+    },
+    {
+      "id": 20106,
+      "name": "Derek Nelson",
+      "roles": [
+        {
+          "name": "Cognitive Psychology Intern",
+          "description": "Supports research in cognitive psychology experiments."
+        }
+      ]
+    },
+    {
+      "id": 20107,
+      "name": "Sabrina Lynch",
+      "roles": [
+        {
+          "name": "Experiment Volunteer Coordinator",
+          "description": "Arranges participant schedules and manages volunteer recruitment."
+        }
+      ]
+    },
+    {
+      "id": 20108,
+      "name": "Julia Graham",
+      "roles": [
+        {
+          "name": "Neuropsychology Research Assistant",
+          "description": "Assists with data collection and processing in neuropsychological studies."
+        }
+      ]
+    },
+    {
+      "id": 20109,
+      "name": "Priscilla Carroll",
+      "roles": [
+        {
+          "name": "Data Coding Specialist",
+          "description": "Responsible for coding behavioral experiment data."
+        }
+      ]
+    },
+    {
+      "id": 20110,
+      "name": "Sophie Mcdaniel",
+      "roles": [
+        {
+          "name": "Lab Administrator",
+          "description": "Oversees the Psychology Lab network, device security, and manages collaboration services."
+        }
+      ]
+    },
+    {
+      "id": 20111,
+      "name": "Isla Deleon",
+      "roles": [
+        {
+          "name": "Lighting Systems Operator",
+          "description": "Controls and schedules lighting for experimental rooms using smart IoT devices."
+        }
+      ]
+    },
+    {
+      "id": 20112,
+      "name": "Lily Singh",
+      "roles": [
+        {
+          "name": "Environmental Monitoring Specialist",
+          "description": "Ensures that environmental conditions are optimal and records data during experiments."
+        }
+      ]
+    },
+    {
+      "id": 20113,
+      "name": "Homer Becker",
+      "roles": [
+        {
+          "name": "Master's Student",
+          "description": "Engaged in thesis research, utilizing lab PCs for data analysis."
+        }
+      ]
+    },
+    {
+      "id": 20114,
+      "name": "Hope Nunez",
+      "roles": [
+        {
+          "name": "Participant Intake Coordinator",
+          "description": "Manages participant intake and consent documentation."
+        }
+      ]
+    },
+    {
+      "id": 20115,
+      "name": "Kimberley Hoffman",
+      "roles": [
+        {
+          "name": "Online Survey Manager",
+          "description": "Runs and maintains survey hosting services for data collection."
+        }
+      ]
+    },
+    {
+      "id": 20116,
+      "name": "Teresa Carter",
+      "roles": [
+        {
+          "name": "Undergraduate Research Assistant",
+          "description": "Assists with experiment execution and data entry."
+        }
+      ]
+    },
+    {
+      "id": 20117,
+      "name": "Kyle Wagner",
+      "roles": [
+        {
+          "name": "Biometrics Coordinator",
+          "description": "Supervises use and maintenance of physiological monitoring devices."
+        }
+      ]
+    },
+    {
+      "id": 20118,
+      "name": "Morgan Weber",
+      "roles": [
+        {
+          "name": "Lab IT Support",
+          "description": "Provides assistance with computer and network troubleshooting in the lab."
+        }
+      ]
+    },
+    {
+      "id": 20119,
+      "name": "Theodore Snyder",
+      "roles": [
+        {
+          "name": "Experimental Methods Instructor",
+          "description": "Guides students in use of experimental PCs and data collection tools."
+        }
+      ]
+    }
+  ]
+}

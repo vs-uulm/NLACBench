@@ -1,0 +1,475 @@
+{
+  "subnet": {
+    "name": "Global Studies",
+    "description": "A subnet that supports global studies programs, providing access to resources for international research, collaboration tools, and communication platforms.",
+    "administrated_by": "Ingrid Gomez",
+    "devices": [
+      {
+        "id": 37300,
+        "ip": "10.0.47.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 37200,
+            "name": "Research Data Sync Agent",
+            "description": "Automatically synchronizes international research data folders between project team members.",
+            "protocol": "tcp",
+            "port": 4500
+          }
+        ],
+        "domains": [],
+        "owner": "Jerry Taylor"
+      },
+      {
+        "id": 37301,
+        "ip": "10.0.47.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Rick Fernandez"
+      },
+      {
+        "id": 37302,
+        "ip": "10.0.47.12",
+        "type": "PC",
+        "services": [
+          {
+            "id": 37201,
+            "name": "Language Translation Tool",
+            "description": "A local interface to advanced translation resources for multilingual global studies.",
+            "protocol": "tcp",
+            "port": 4122
+          }
+        ],
+        "domains": [],
+        "owner": "Luther Perry"
+      },
+      {
+        "id": 37303,
+        "ip": "10.0.47.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Rebecca Kelley"
+      },
+      {
+        "id": 37304,
+        "ip": "10.0.47.14",
+        "type": "PC",
+        "services": [
+          {
+            "id": 37202,
+            "name": "Fieldwork Scheduler",
+            "description": "Service to organize and coordinate international field research projects.",
+            "protocol": "http",
+            "port": 1080
+          }
+        ],
+        "domains": [],
+        "owner": "Elliott Fields"
+      },
+      {
+        "id": 37305,
+        "ip": "10.0.47.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Julian Hunter"
+      },
+      {
+        "id": 37306,
+        "ip": "10.0.47.16",
+        "type": "Server",
+        "services": [
+          {
+            "id": 37203,
+            "name": "Collaboration Platform",
+            "description": "Shared workspace with integrated video calls and document editing for international projects.",
+            "protocol": "https",
+            "port": 443
+          },
+          {
+            "id": 37204,
+            "name": "Mail Relay",
+            "description": "Handles secure academic and project e-mail exchanges.",
+            "protocol": "smtp",
+            "port": 25
+          }
+        ],
+        "domains": [
+          "collab.globalstudies.university.edu",
+          "mail.globalstudies.university.edu"
+        ],
+        "owner": "Ingrid Gomez"
+      },
+      {
+        "id": 37307,
+        "ip": "10.0.47.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Priscilla Wood"
+      },
+      {
+        "id": 37308,
+        "ip": "10.0.47.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Vicky Bennett"
+      },
+      {
+        "id": 37309,
+        "ip": "10.0.47.19",
+        "type": "PC",
+        "services": [
+          {
+            "id": 37205,
+            "name": "Virtual Exchange Server",
+            "description": "Manages semester abroad forms, virtual exchange records, and student placement data.",
+            "protocol": "https",
+            "port": 9443
+          }
+        ],
+        "domains": [
+          "exchange.globalstudies.university.edu"
+        ],
+        "owner": "Veronica Weber"
+      },
+      {
+        "id": 37310,
+        "ip": "10.0.47.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Summer Wilson"
+      },
+      {
+        "id": 37311,
+        "ip": "10.0.47.21",
+        "type": "Server",
+        "services": [
+          {
+            "id": 37206,
+            "name": "Resource Library",
+            "description": "Digital library hosting global case studies, policy documents, and archived field reports.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "library.globalstudies.university.edu"
+        ],
+        "owner": "Sandra Lopez"
+      },
+      {
+        "id": 37312,
+        "ip": "10.0.47.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Zachary Black"
+      },
+      {
+        "id": 37313,
+        "ip": "10.0.47.23",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 37207,
+            "name": "Global News Wall",
+            "description": "Smart display providing up-to-date global news streams in the research lounge.",
+            "protocol": "http",
+            "port": 6060
+          }
+        ],
+        "domains": [],
+        "owner": "Homer Munoz"
+      },
+      {
+        "id": 37314,
+        "ip": "10.0.47.24",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Elliott Pena"
+      },
+      {
+        "id": 37315,
+        "ip": "10.0.47.25",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 37208,
+            "name": "Conference Room Scheduler",
+            "description": "Touchscreen device allowing booking and management of meeting spaces.",
+            "protocol": "tcp",
+            "port": 2121
+          }
+        ],
+        "domains": [],
+        "owner": "Emmett Alvarez"
+      },
+      {
+        "id": 37316,
+        "ip": "10.0.47.26",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jeffery Frazier"
+      },
+      {
+        "id": 37317,
+        "ip": "10.0.47.27",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Greta Bennett"
+      },
+      {
+        "id": 37318,
+        "ip": "10.0.47.28",
+        "type": "Server",
+        "services": [
+          {
+            "id": 37209,
+            "name": "International Survey Platform",
+            "description": "Platform for distributing and collecting surveys in multiple languages.",
+            "protocol": "https",
+            "port": 5050
+          }
+        ],
+        "domains": [
+          "survey.globalstudies.university.edu"
+        ],
+        "owner": "Heidi Clark"
+      },
+      {
+        "id": 37319,
+        "ip": "10.0.47.29",
+        "type": "PC",
+        "services": [
+          {
+            "id": 37210,
+            "name": "Secure VPN Gateway",
+            "description": "Establishes secure access for remote international research partners.",
+            "protocol": "udp",
+            "port": 1194
+          }
+        ],
+        "domains": [
+          "vpn.globalstudies.university.edu"
+        ],
+        "owner": "Emmett Miles"
+      }
+    ],
+    "network_prefix": "10.0.47.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 37100,
+      "name": "Jerry Taylor",
+      "roles": [
+        {
+          "name": "International Researcher",
+          "description": "Coordinates collaborative research across several countries and manages project datasets."
+        }
+      ]
+    },
+    {
+      "id": 37101,
+      "name": "Rick Fernandez",
+      "roles": [
+        {
+          "name": "Graduate Research Assistant",
+          "description": "Supports senior researchers by handling data curation and preliminary analysis."
+        }
+      ]
+    },
+    {
+      "id": 37102,
+      "name": "Luther Perry",
+      "roles": [
+        {
+          "name": "Language Specialist",
+          "description": "Translates reports and provides expertise on cross-cultural communication."
+        }
+      ]
+    },
+    {
+      "id": 37103,
+      "name": "Rebecca Kelley",
+      "roles": [
+        {
+          "name": "Program Coordinator",
+          "description": "Manages academic schedules, student exchanges, and faculty trips."
+        }
+      ]
+    },
+    {
+      "id": 37104,
+      "name": "Elliott Fields",
+      "roles": [
+        {
+          "name": "Fieldwork Coordinator",
+          "description": "Organizes and supervises global research trips and projects."
+        }
+      ]
+    },
+    {
+      "id": 37105,
+      "name": "Julian Hunter",
+      "roles": [
+        {
+          "name": "Visiting Scholar",
+          "description": "An invited international academic collaborating on policy research."
+        }
+      ]
+    },
+    {
+      "id": 37106,
+      "name": "Ingrid Gomez",
+      "roles": [
+        {
+          "name": "IT Systems Administrator",
+          "description": "Leads network and service administration for Global Studies subnet."
+        },
+        {
+          "name": "Collaboration Tools Manager",
+          "description": "Facilitates maintenance and feature updates of the global academic workspace."
+        }
+      ]
+    },
+    {
+      "id": 37107,
+      "name": "Priscilla Wood",
+      "roles": [
+        {
+          "name": "International Exchange Advisor",
+          "description": "Guides students and staff on overseas study opportunities and placement."
+        }
+      ]
+    },
+    {
+      "id": 37108,
+      "name": "Vicky Bennett",
+      "roles": [
+        {
+          "name": "Student Intern",
+          "description": "Supports event planning and assists in managing digital communication."
+        }
+      ]
+    },
+    {
+      "id": 37109,
+      "name": "Veronica Weber",
+      "roles": [
+        {
+          "name": "Global Mobility Officer",
+          "description": "Oversees all student and staff exchanges and related documentation."
+        }
+      ]
+    },
+    {
+      "id": 37110,
+      "name": "Summer Wilson",
+      "roles": [
+        {
+          "name": "Doctoral Candidate",
+          "description": "Conducts research on international partnerships in education."
+        }
+      ]
+    },
+    {
+      "id": 37111,
+      "name": "Sandra Lopez",
+      "roles": [
+        {
+          "name": "Library and Archive Specialist",
+          "description": "Maintains digital collections and ensures global document availability."
+        }
+      ]
+    },
+    {
+      "id": 37112,
+      "name": "Zachary Black",
+      "roles": [
+        {
+          "name": "Technical Assistant",
+          "description": "Handles troubleshooting and physical setup of IoT devices and PCs."
+        }
+      ]
+    },
+    {
+      "id": 37113,
+      "name": "Homer Munoz",
+      "roles": [
+        {
+          "name": "Lounge Resource Manager",
+          "description": "Curates interactive news and educational displays."
+        }
+      ]
+    },
+    {
+      "id": 37114,
+      "name": "Elliott Pena",
+      "roles": [
+        {
+          "name": "Student Ambassador",
+          "description": "Represents the department at international forums and events."
+        }
+      ]
+    },
+    {
+      "id": 37115,
+      "name": "Emmett Alvarez",
+      "roles": [
+        {
+          "name": "Facilities Coordinator",
+          "description": "Oversees room bookings and conference space IoT devices."
+        }
+      ]
+    },
+    {
+      "id": 37116,
+      "name": "Jeffery Frazier",
+      "roles": [
+        {
+          "name": "Content Editor",
+          "description": "Edits case studies and collaborates on global publication projects."
+        }
+      ]
+    },
+    {
+      "id": 37117,
+      "name": "Greta Bennett",
+      "roles": [
+        {
+          "name": "Student Volunteer",
+          "description": "Assists with global studies events and manages digital bulletin boards."
+        }
+      ]
+    },
+    {
+      "id": 37118,
+      "name": "Heidi Clark",
+      "roles": [
+        {
+          "name": "Survey Analyst",
+          "description": "Designs and monitors international survey distributions."
+        }
+      ]
+    },
+    {
+      "id": 37119,
+      "name": "Emmett Miles",
+      "roles": [
+        {
+          "name": "Network Security Liaison",
+          "description": "Monitors remote access requirements and secures collaborations with international partners."
+        }
+      ]
+    }
+  ]
+}

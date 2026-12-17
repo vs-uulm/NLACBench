@@ -1,0 +1,491 @@
+{
+  "subnet": {
+    "name": "Campus Security",
+    "description": "A dedicated subnet for campus security systems, including surveillance cameras, emergency communication systems, and access control systems.",
+    "administrated_by": "Karla Robertson",
+    "devices": [
+      {
+        "id": 5300,
+        "ip": "10.0.15.4",
+        "type": "Server",
+        "services": [
+          {
+            "id": 5200,
+            "name": "Central Security Management",
+            "description": "Web dashboard for monitoring real-time campus security device status and incidents.",
+            "protocol": "tcp",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "security.campus.university.edu"
+        ],
+        "owner": "Karla Robertson"
+      },
+      {
+        "id": 5301,
+        "ip": "10.0.15.5",
+        "type": "PC",
+        "services": [
+          {
+            "id": 5201,
+            "name": "Incident Reporting Service",
+            "description": "Service for logging campus security incidents and viewing pending cases.",
+            "protocol": "tcp",
+            "port": 8082
+          }
+        ],
+        "domains": [],
+        "owner": "Esther Le"
+      },
+      {
+        "id": 5302,
+        "ip": "10.0.15.6",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Benedict Jacobs"
+      },
+      {
+        "id": 5303,
+        "ip": "10.0.15.7",
+        "type": "Server",
+        "services": [
+          {
+            "id": 5202,
+            "name": "Security Camera Archive",
+            "description": "Archival storage and retrieval of camera footage.",
+            "protocol": "tcp",
+            "port": 9000
+          }
+        ],
+        "domains": [
+          "archive.cameras.campus.university.edu"
+        ],
+        "owner": "Todd Mitchell"
+      },
+      {
+        "id": 5304,
+        "ip": "10.0.15.8",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 5203,
+            "name": "Main Entrance Camera Feed",
+            "description": "Real-time video streaming from main campus entrance camera.",
+            "protocol": "rtsp",
+            "port": 554
+          }
+        ],
+        "domains": [],
+        "owner": "Jeffrey Fisher"
+      },
+      {
+        "id": 5305,
+        "ip": "10.0.15.9",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 5204,
+            "name": "Emergency Phone Status Service",
+            "description": "Status monitor for blue-light emergency phones on campus.",
+            "protocol": "tcp",
+            "port": 7070
+          }
+        ],
+        "domains": [],
+        "owner": "Tommy Johnson"
+      },
+      {
+        "id": 5306,
+        "ip": "10.0.15.10",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Elliott Morgan"
+      },
+      {
+        "id": 5307,
+        "ip": "10.0.15.11",
+        "type": "Server",
+        "services": [
+          {
+            "id": 5205,
+            "name": "Access Control System",
+            "description": "Authenticates ID cards for building and room access.",
+            "protocol": "tcp",
+            "port": 8888
+          }
+        ],
+        "domains": [
+          "accesscontrol.campus.university.edu"
+        ],
+        "owner": "Leonard Washington"
+      },
+      {
+        "id": 5308,
+        "ip": "10.0.15.12",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 5206,
+            "name": "Parking Lot Camera Feed",
+            "description": "Surveillance camera stream for the largest campus parking lot.",
+            "protocol": "rtsp",
+            "port": 555
+          }
+        ],
+        "domains": [],
+        "owner": "Lynda Lawrence"
+      },
+      {
+        "id": 5309,
+        "ip": "10.0.15.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Sabrina Vaughn"
+      },
+      {
+        "id": 5310,
+        "ip": "10.0.15.14",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 5207,
+            "name": "Building Door Controller",
+            "description": "Smart lock access and monitoring for Engineering building main doors.",
+            "protocol": "tcp",
+            "port": 6006
+          }
+        ],
+        "domains": [],
+        "owner": "Elisa Dixon"
+      },
+      {
+        "id": 5311,
+        "ip": "10.0.15.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jonathan Bennett"
+      },
+      {
+        "id": 5312,
+        "ip": "10.0.15.16",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 5208,
+            "name": "Lab Panic Button Service",
+            "description": "Monitors panic button triggers in university laboratories.",
+            "protocol": "tcp",
+            "port": 9090
+          }
+        ],
+        "domains": [],
+        "owner": "Kaitlyn Kennedy"
+      },
+      {
+        "id": 5313,
+        "ip": "10.0.15.17",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 5209,
+            "name": "Fire Alarm Integration Node",
+            "description": "Event relay between fire alarm sensors and central monitoring.",
+            "protocol": "tcp",
+            "port": 451
+          }
+        ],
+        "domains": [],
+        "owner": "Sydney Gregory"
+      },
+      {
+        "id": 5314,
+        "ip": "10.0.15.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Juan Reynolds"
+      },
+      {
+        "id": 5315,
+        "ip": "10.0.15.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jesus Thomas"
+      },
+      {
+        "id": 5316,
+        "ip": "10.0.15.20",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 5210,
+            "name": "Emergency Notification Broadcast",
+            "description": "Broadcast system for sending campus-wide audio alarms and instructions.",
+            "protocol": "udp",
+            "port": 15000
+          }
+        ],
+        "domains": [],
+        "owner": "Regina Leonard"
+      },
+      {
+        "id": 5317,
+        "ip": "10.0.15.21",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 5211,
+            "name": "Gym Access Gate",
+            "description": "Badge-based electronic access system for the campus gymnasium.",
+            "protocol": "tcp",
+            "port": 6060
+          }
+        ],
+        "domains": [],
+        "owner": "Leonard Hamilton"
+      },
+      {
+        "id": 5318,
+        "ip": "10.0.15.22",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 5212,
+            "name": "Bike Rack CCTV Node",
+            "description": "Dedicated surveillance feed for campus bike rack area.",
+            "protocol": "rtsp",
+            "port": 556
+          }
+        ],
+        "domains": [],
+        "owner": "Ferdinand Ward"
+      },
+      {
+        "id": 5319,
+        "ip": "10.0.15.23",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 5213,
+            "name": "Visitor Intercom Station",
+            "description": "Secure audio/video intercom for building visitor access.",
+            "protocol": "tcp",
+            "port": 3333
+          }
+        ],
+        "domains": [],
+        "owner": "Nathaniel Rice"
+      }
+    ],
+    "network_prefix": "10.0.15.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 5100,
+      "name": "Esther Le",
+      "roles": [
+        {
+          "name": "Security Incident Analyst",
+          "description": "Monitors and investigates reported security incidents throughout campus."
+        }
+      ]
+    },
+    {
+      "id": 5101,
+      "name": "Karla Robertson",
+      "roles": [
+        {
+          "name": "Security Network Administrator",
+          "description": "Responsible for network maintenance, server management, and overall security system integrity."
+        }
+      ]
+    },
+    {
+      "id": 5102,
+      "name": "Benedict Jacobs",
+      "roles": [
+        {
+          "name": "Surveillance Technician",
+          "description": "Maintains and troubleshoots video surveillance and recording equipment."
+        }
+      ]
+    },
+    {
+      "id": 5103,
+      "name": "Todd Mitchell",
+      "roles": [
+        {
+          "name": "Footage Archivist",
+          "description": "Manages archived surveillance videos and assists with evidence retrieval."
+        }
+      ]
+    },
+    {
+      "id": 5104,
+      "name": "Jeffrey Fisher",
+      "roles": [
+        {
+          "name": "Entrance Security Supervisor",
+          "description": "Oversees cameras and access protocols at main campus entry points."
+        }
+      ]
+    },
+    {
+      "id": 5105,
+      "name": "Tommy Johnson",
+      "roles": [
+        {
+          "name": "Emergency Systems Coordinator",
+          "description": "Ensures all emergency phones and notification systems function properly."
+        }
+      ]
+    },
+    {
+      "id": 5106,
+      "name": "Elliott Morgan",
+      "roles": [
+        {
+          "name": "Patrol Officer",
+          "description": "Conducts security patrols and uses a PC for digital reporting."
+        }
+      ]
+    },
+    {
+      "id": 5107,
+      "name": "Leonard Washington",
+      "roles": [
+        {
+          "name": "Access Control Manager",
+          "description": "Manages and audits ID card access permissions for all buildings."
+        }
+      ]
+    },
+    {
+      "id": 5108,
+      "name": "Lynda Lawrence",
+      "roles": [
+        {
+          "name": "Parking & Transport Security Officer",
+          "description": "Monitors parking lot cameras and enforces lot safety policies."
+        }
+      ]
+    },
+    {
+      "id": 5109,
+      "name": "Sabrina Vaughn",
+      "roles": [
+        {
+          "name": "Security Dispatcher",
+          "description": "Coordinates security team responses to ongoing incidents and alarms."
+        }
+      ]
+    },
+    {
+      "id": 5110,
+      "name": "Elisa Dixon",
+      "roles": [
+        {
+          "name": "Building Security Specialist",
+          "description": "Oversees electronic access and smart door controller systems."
+        }
+      ]
+    },
+    {
+      "id": 5111,
+      "name": "Jonathan Bennett",
+      "roles": [
+        {
+          "name": "Surveillance Data Analyst",
+          "description": "Analyzes surveillance data trends and system performance statistics."
+        }
+      ]
+    },
+    {
+      "id": 5112,
+      "name": "Kaitlyn Kennedy",
+      "roles": [
+        {
+          "name": "Lab Safety Coordinator",
+          "description": "Ensures lab panic buttons and emergency readiness systems are operational."
+        }
+      ]
+    },
+    {
+      "id": 5113,
+      "name": "Sydney Gregory",
+      "roles": [
+        {
+          "name": "Fire Safety Technician",
+          "description": "Maintains integration between fire alarm hardware and monitoring software."
+        }
+      ]
+    },
+    {
+      "id": 5114,
+      "name": "Juan Reynolds",
+      "roles": [
+        {
+          "name": "Mobile Patrol Officer",
+          "description": "Active field agent using mobile workstations for real-time communications."
+        }
+      ]
+    },
+    {
+      "id": 5115,
+      "name": "Jesus Thomas",
+      "roles": [
+        {
+          "name": "Evidence Custodian",
+          "description": "Manages system-based check-in/check-out for security evidence."
+        }
+      ]
+    },
+    {
+      "id": 5116,
+      "name": "Regina Leonard",
+      "roles": [
+        {
+          "name": "Emergency Communications Lead",
+          "description": "Operates public notification and broadcast alarm systems."
+        }
+      ]
+    },
+    {
+      "id": 5117,
+      "name": "Leonard Hamilton",
+      "roles": [
+        {
+          "name": "Athletic Facility Security Officer",
+          "description": "Monitors gym access systems and responds to facility alarms."
+        }
+      ]
+    },
+    {
+      "id": 5118,
+      "name": "Ferdinand Ward",
+      "roles": [
+        {
+          "name": "Bicycle Security Monitor",
+          "description": "Oversees dedicated CCTV at bike racks and responds to suspicious activity."
+        }
+      ]
+    },
+    {
+      "id": 5119,
+      "name": "Nathaniel Rice",
+      "roles": [
+        {
+          "name": "Visitor Access Assistant",
+          "description": "Manages building visitor intercoms and authorizes visitor entry."
+        }
+      ]
+    }
+  ]
+}

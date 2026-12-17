@@ -1,0 +1,467 @@
+{
+  "subnet": {
+    "name": "Social Sciences Research",
+    "description": "This subnet supports social sciences research, providing access to survey tools, statistical software, and collaboration resources.",
+    "administrated_by": "Florence Alvarado",
+    "devices": [
+      {
+        "id": 9300,
+        "ip": "10.0.19.4",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Randy Ross"
+      },
+      {
+        "id": 9301,
+        "ip": "10.0.19.5",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Harvey Oliver"
+      },
+      {
+        "id": 9302,
+        "ip": "10.0.19.6",
+        "type": "PC",
+        "services": [
+          {
+            "id": 9200,
+            "name": "Qualitative Data Coding Service",
+            "description": "Supports collaborative qualitative data analysis and coding.",
+            "protocol": "tcp",
+            "port": 8140
+          }
+        ],
+        "domains": [
+          "qdc.socialres.university.edu"
+        ],
+        "owner": "Freya Parks"
+      },
+      {
+        "id": 9303,
+        "ip": "10.0.19.7",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Andrew Sullivan"
+      },
+      {
+        "id": 9304,
+        "ip": "10.0.19.8",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ignatius Hale"
+      },
+      {
+        "id": 9305,
+        "ip": "10.0.19.9",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Summer Duncan"
+      },
+      {
+        "id": 9306,
+        "ip": "10.0.19.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 9201,
+            "name": "Remote Desktop Gateway",
+            "description": "Allows secure access to internal resources for researchers working remotely.",
+            "protocol": "tcp",
+            "port": 3389
+          }
+        ],
+        "domains": [
+          "rdg.socialres.university.edu"
+        ],
+        "owner": "Nolan Lynch"
+      },
+      {
+        "id": 9307,
+        "ip": "10.0.19.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Wilson Peterson"
+      },
+      {
+        "id": 9308,
+        "ip": "10.0.19.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Marilyn Montgomery"
+      },
+      {
+        "id": 9309,
+        "ip": "10.0.19.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Dylan Montgomery"
+      },
+      {
+        "id": 9310,
+        "ip": "10.0.19.14",
+        "type": "Server",
+        "services": [
+          {
+            "id": 9202,
+            "name": "SPSS License Server",
+            "description": "Manages SPSS licenses for department researchers.",
+            "protocol": "tcp",
+            "port": 5093
+          },
+          {
+            "id": 9203,
+            "name": "Dataset Repository",
+            "description": "Storage and management of raw and processed datasets.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "spss.socialres.university.edu",
+          "data.socialres.university.edu"
+        ],
+        "owner": "Florence Alvarado"
+      },
+      {
+        "id": 9311,
+        "ip": "10.0.19.15",
+        "type": "Server",
+        "services": [
+          {
+            "id": 9204,
+            "name": "Online Survey Platform",
+            "description": "Enables creation, distribution, and collection of survey data.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "surveys.socialres.university.edu"
+        ],
+        "owner": "Johnathan Garrett"
+      },
+      {
+        "id": 9312,
+        "ip": "10.0.19.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Katelyn Young"
+      },
+      {
+        "id": 9313,
+        "ip": "10.0.19.17",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 9205,
+            "name": "Smart Meeting Room Sensor",
+            "description": "Monitors occupancy and books collaborative meeting rooms.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Lester Lynch"
+      },
+      {
+        "id": 9314,
+        "ip": "10.0.19.18",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 9206,
+            "name": "Digital Whiteboard Sharing",
+            "description": "Streams whiteboards for remote collaboration in research meetings.",
+            "protocol": "https",
+            "port": 6443
+          }
+        ],
+        "domains": [
+          "whiteboard.socialres.university.edu"
+        ],
+        "owner": "Arnold Mills"
+      },
+      {
+        "id": 9315,
+        "ip": "10.0.19.19",
+        "type": "Server",
+        "services": [
+          {
+            "id": 9207,
+            "name": "Team File Collaboration Server",
+            "description": "Supports collaborative drafting and commenting of research documents.",
+            "protocol": "https",
+            "port": 9443
+          }
+        ],
+        "domains": [
+          "teamdocs.socialres.university.edu"
+        ],
+        "owner": "Miriam Terry"
+      },
+      {
+        "id": 9316,
+        "ip": "10.0.19.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Nicholas Jensen"
+      },
+      {
+        "id": 9317,
+        "ip": "10.0.19.21",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Gilbert Lynch"
+      },
+      {
+        "id": 9318,
+        "ip": "10.0.19.22",
+        "type": "Server",
+        "services": [
+          {
+            "id": 9208,
+            "name": "Research Calendar Server",
+            "description": "Central calendar for collaborative studies, deadlines, and events.",
+            "protocol": "https",
+            "port": 8081
+          }
+        ],
+        "domains": [
+          "calendar.socialres.university.edu"
+        ],
+        "owner": "Harvey Patterson"
+      },
+      {
+        "id": 9319,
+        "ip": "10.0.19.23",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 9209,
+            "name": "Environmental Sensor Node",
+            "description": "Monitors indoor environmental data for experimental setups.",
+            "protocol": "http",
+            "port": 8000
+          }
+        ],
+        "domains": [],
+        "owner": "Diane Newman"
+      }
+    ],
+    "network_prefix": "10.0.19.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 9100,
+      "name": "Randy Ross",
+      "roles": [
+        {
+          "name": "Quantitative Methods Graduate Student",
+          "description": "Focuses on applying quantitative analysis in social sciences research projects."
+        }
+      ]
+    },
+    {
+      "id": 9101,
+      "name": "Harvey Oliver",
+      "roles": [
+        {
+          "name": "Ethics Board Member",
+          "description": "Oversees the ethical conduct and approval of social sciences research studies."
+        }
+      ]
+    },
+    {
+      "id": 9102,
+      "name": "Freya Parks",
+      "roles": [
+        {
+          "name": "Qualitative Methods Research Lead",
+          "description": "Specialist in qualitative research and manages the qualitative coding service."
+        }
+      ]
+    },
+    {
+      "id": 9103,
+      "name": "Andrew Sullivan",
+      "roles": [
+        {
+          "name": "Survey Design Specialist",
+          "description": "Expert in designing robust and valid surveys for research projects."
+        }
+      ]
+    },
+    {
+      "id": 9104,
+      "name": "Ignatius Hale",
+      "roles": [
+        {
+          "name": "Postdoctoral Researcher",
+          "description": "Works on interdisciplinary research across multiple social sciences topics."
+        }
+      ]
+    },
+    {
+      "id": 9105,
+      "name": "Summer Duncan",
+      "roles": [
+        {
+          "name": "Administrative Coordinator",
+          "description": "Handles communications, schedules, and documentation for the department."
+        }
+      ]
+    },
+    {
+      "id": 9106,
+      "name": "Nolan Lynch",
+      "roles": [
+        {
+          "name": "Remote Collaboration Facilitator",
+          "description": "Manages remote desktop services for group projects and off-site researchers."
+        }
+      ]
+    },
+    {
+      "id": 9107,
+      "name": "Wilson Peterson",
+      "roles": [
+        {
+          "name": "Graduate Student",
+          "description": "Works on survey-based studies within the research group."
+        }
+      ]
+    },
+    {
+      "id": 9108,
+      "name": "Marilyn Montgomery",
+      "roles": [
+        {
+          "name": "Research Methods Instructor",
+          "description": "Teaches research methodology and data analysis to students."
+        }
+      ]
+    },
+    {
+      "id": 9109,
+      "name": "Dylan Montgomery",
+      "roles": [
+        {
+          "name": "Junior Research Assistant",
+          "description": "Assists lead researchers in managing data and running experiments."
+        }
+      ]
+    },
+    {
+      "id": 9110,
+      "name": "Florence Alvarado",
+      "roles": [
+        {
+          "name": "Department IT Administrator",
+          "description": "Administrates social sciences research subnet and critical servers."
+        }
+      ]
+    },
+    {
+      "id": 9111,
+      "name": "Johnathan Garrett",
+      "roles": [
+        {
+          "name": "Survey Platform Manager",
+          "description": "Runs the online survey infrastructure for departmental studies."
+        }
+      ]
+    },
+    {
+      "id": 9112,
+      "name": "Katelyn Young",
+      "roles": [
+        {
+          "name": "Data Analyst",
+          "description": "Specializes in cleaning, processing, and analyzing data for research output."
+        }
+      ]
+    },
+    {
+      "id": 9113,
+      "name": "Lester Lynch",
+      "roles": [
+        {
+          "name": "Facilities Technology Coordinator",
+          "description": "Manages smart meeting rooms and facility IoT devices for collaboration."
+        }
+      ]
+    },
+    {
+      "id": 9114,
+      "name": "Arnold Mills",
+      "roles": [
+        {
+          "name": "Digital Learning Technologist",
+          "description": "Oversees digital whiteboards and collaboration technology integration."
+        }
+      ]
+    },
+    {
+      "id": 9115,
+      "name": "Miriam Terry",
+      "roles": [
+        {
+          "name": "Team Collaboration Lead",
+          "description": "Coordinates collaborative writing and research documentation."
+        }
+      ]
+    },
+    {
+      "id": 9116,
+      "name": "Nicholas Jensen",
+      "roles": [
+        {
+          "name": "Undergraduate Research Intern",
+          "description": "Assists with data entry and basic analysis in ongoing projects."
+        }
+      ]
+    },
+    {
+      "id": 9117,
+      "name": "Gilbert Lynch",
+      "roles": [
+        {
+          "name": "Field Research Specialist",
+          "description": "Conducts interviews and manages data collected during fieldwork."
+        }
+      ]
+    },
+    {
+      "id": 9118,
+      "name": "Harvey Patterson",
+      "roles": [
+        {
+          "name": "Research Calendar Coordinator",
+          "description": "Manages shared calendar services for coordinating project timelines."
+        }
+      ]
+    },
+    {
+      "id": 9119,
+      "name": "Diane Newman",
+      "roles": [
+        {
+          "name": "Lab Technology Specialist",
+          "description": "Maintains lab IoT devices and environmental sensors for experiments."
+        }
+      ]
+    }
+  ]
+}

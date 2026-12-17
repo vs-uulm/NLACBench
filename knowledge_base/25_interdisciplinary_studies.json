@@ -1,0 +1,439 @@
+{
+  "subnet": {
+    "name": "Interdisciplinary Studies",
+    "description": "A subnet that fosters interdisciplinary collaboration, providing resources for joint projects, communication tools, and shared research platforms.",
+    "administrated_by": "Lorraine Carlson",
+    "devices": [
+      {
+        "id": 25300,
+        "ip": "10.0.35.4",
+        "type": "PC",
+        "services": [
+          {
+            "id": 25200,
+            "name": "Data Visualization Workbench",
+            "description": "Local data visualization desktop, software for joint research plotting and analytics.",
+            "protocol": "tcp",
+            "port": 8900
+          }
+        ],
+        "domains": [],
+        "owner": "Travis Bennett"
+      },
+      {
+        "id": 25301,
+        "ip": "10.0.35.5",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Tara Arnold"
+      },
+      {
+        "id": 25302,
+        "ip": "10.0.35.6",
+        "type": "Server",
+        "services": [
+          {
+            "id": 25201,
+            "name": "CollabHub",
+            "description": "A platform for document sharing, wikis, agendas, and project tracking between disciplines.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "collabhub.interstudies.university.edu"
+        ],
+        "owner": "Lorraine Carlson"
+      },
+      {
+        "id": 25303,
+        "ip": "10.0.35.7",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Kim King"
+      },
+      {
+        "id": 25304,
+        "ip": "10.0.35.8",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Herbert Gordon"
+      },
+      {
+        "id": 25305,
+        "ip": "10.0.35.9",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 25202,
+            "name": "SmartLab Scheduler",
+            "description": "IoT device for lab and room booking shared across faculties.",
+            "protocol": "http",
+            "port": 8081
+          }
+        ],
+        "domains": [],
+        "owner": "Rudy Ramos"
+      },
+      {
+        "id": 25306,
+        "ip": "10.0.35.10",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ursula Rhodes"
+      },
+      {
+        "id": 25307,
+        "ip": "10.0.35.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Freda Collins"
+      },
+      {
+        "id": 25308,
+        "ip": "10.0.35.12",
+        "type": "Server",
+        "services": [
+          {
+            "id": 25203,
+            "name": "Joint Research Data Repository",
+            "description": "Centralized repository for datasets accessible by multiple departments.",
+            "protocol": "sftp",
+            "port": 22
+          }
+        ],
+        "domains": [
+          "repository.interdisc.university.edu"
+        ],
+        "owner": "Patricia Hunt"
+      },
+      {
+        "id": 25309,
+        "ip": "10.0.35.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Elizabeth Williamson"
+      },
+      {
+        "id": 25310,
+        "ip": "10.0.35.14",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Winston Ferguson"
+      },
+      {
+        "id": 25311,
+        "ip": "10.0.35.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lois Anderson"
+      },
+      {
+        "id": 25312,
+        "ip": "10.0.35.16",
+        "type": "Server",
+        "services": [
+          {
+            "id": 25204,
+            "name": "Interdisc Video Conference",
+            "description": "Jitsi-based server for cross-department meetings.",
+            "protocol": "udp",
+            "port": 10000
+          }
+        ],
+        "domains": [
+          "meet.interstudies.university.edu"
+        ],
+        "owner": "Tony May"
+      },
+      {
+        "id": 25313,
+        "ip": "10.0.35.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Joshua Mejia"
+      },
+      {
+        "id": 25314,
+        "ip": "10.0.35.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jackie Robertson"
+      },
+      {
+        "id": 25315,
+        "ip": "10.0.35.19",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 25205,
+            "name": "Interdisciplinary Notice Board",
+            "description": "Digital signage for interdisciplinary events and announcements.",
+            "protocol": "http",
+            "port": 8082
+          }
+        ],
+        "domains": [],
+        "owner": "Stella Jacobs"
+      },
+      {
+        "id": 25316,
+        "ip": "10.0.35.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Homer Barnes"
+      },
+      {
+        "id": 25317,
+        "ip": "10.0.35.21",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Luis Powell"
+      },
+      {
+        "id": 25318,
+        "ip": "10.0.35.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Leila Henry"
+      },
+      {
+        "id": 25319,
+        "ip": "10.0.35.23",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 25206,
+            "name": "CollabSensor",
+            "description": "Smart meeting room occupancy sensor for interdisciplinary workspaces.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Stuart Marshall"
+      }
+    ],
+    "network_prefix": "10.0.35.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 25100,
+      "name": "Travis Bennett",
+      "roles": [
+        {
+          "name": "Research Data Visualization Expert",
+          "description": "Designs and implements multisource data visualizations for joint research projects."
+        }
+      ]
+    },
+    {
+      "id": 25101,
+      "name": "Tara Arnold",
+      "roles": [
+        {
+          "name": "Graduate Research Fellow",
+          "description": "Coordinates collaborative research activities between departments."
+        }
+      ]
+    },
+    {
+      "id": 25102,
+      "name": "Lorraine Carlson",
+      "roles": [
+        {
+          "name": "Subnet Administrator",
+          "description": "Maintains subnet security, ensures service reliability, and manages collaborative resources."
+        },
+        {
+          "name": "Digital Collaboration Officer",
+          "description": "Facilitates software platforms enhancing interdisciplinary interaction."
+        }
+      ]
+    },
+    {
+      "id": 25103,
+      "name": "Kim King",
+      "roles": [
+        {
+          "name": "Undergraduate Student (Media Studies)",
+          "description": "Participates in interdisciplinary coursework and collaborative media lab sessions."
+        }
+      ]
+    },
+    {
+      "id": 25104,
+      "name": "Herbert Gordon",
+      "roles": [
+        {
+          "name": "Visiting Scholar",
+          "description": "Engages in short-term interdisciplinary teaching and research exchanges."
+        }
+      ]
+    },
+    {
+      "id": 25105,
+      "name": "Rudy Ramos",
+      "roles": [
+        {
+          "name": "SmartLab Coordinator",
+          "description": "Oversees IoT and smart facility integration for interdisciplinary labs."
+        }
+      ]
+    },
+    {
+      "id": 25106,
+      "name": "Ursula Rhodes",
+      "roles": [
+        {
+          "name": "Cross-disciplinary Communication Officer",
+          "description": "Manages newsletters, announcements, and communications across joint projects."
+        }
+      ]
+    },
+    {
+      "id": 25107,
+      "name": "Freda Collins",
+      "roles": [
+        {
+          "name": "Postgraduate Student (Science & Technology Studies)",
+          "description": "Researches and participates in inter-faculty collaborative research initiatives."
+        }
+      ]
+    },
+    {
+      "id": 25108,
+      "name": "Patricia Hunt",
+      "roles": [
+        {
+          "name": "Research Infrastructure Specialist",
+          "description": "Manages central data repository for multidisciplinary projects."
+        }
+      ]
+    },
+    {
+      "id": 25109,
+      "name": "Elizabeth Williamson",
+      "roles": [
+        {
+          "name": "Ethics Advisor",
+          "description": "Guides ethical standards in joint, cross-disciplinary research proposals."
+        }
+      ]
+    },
+    {
+      "id": 25110,
+      "name": "Winston Ferguson",
+      "roles": [
+        {
+          "name": "Liaison Librarian",
+          "description": "Provides information literacy training and interdisciplinary resource support."
+        }
+      ]
+    },
+    {
+      "id": 25111,
+      "name": "Lois Anderson",
+      "roles": [
+        {
+          "name": "Program Coordinator",
+          "description": "Coordinates joint degree and certificate program structures."
+        }
+      ]
+    },
+    {
+      "id": 25112,
+      "name": "Tony May",
+      "roles": [
+        {
+          "name": "Virtual Event Facilitator",
+          "description": "Organizes and manages digital meetings and conferences across departments."
+        }
+      ]
+    },
+    {
+      "id": 25113,
+      "name": "Joshua Mejia",
+      "roles": [
+        {
+          "name": "Joint Research Assistant",
+          "description": "Assists faculty and staff on multidiscipline grant projects and field studies."
+        }
+      ]
+    },
+    {
+      "id": 25114,
+      "name": "Jackie Robertson",
+      "roles": [
+        {
+          "name": "Media Technician",
+          "description": "Provides technical support for multimedia elements in collaborative classes."
+        }
+      ]
+    },
+    {
+      "id": 25115,
+      "name": "Stella Jacobs",
+      "roles": [
+        {
+          "name": "Events Coordinator",
+          "description": "Manages event scheduling and digital signage for interdisciplinary happenings."
+        }
+      ]
+    },
+    {
+      "id": 25116,
+      "name": "Homer Barnes",
+      "roles": [
+        {
+          "name": "Social Scientist",
+          "description": "Participates in field studies and crossdiscipline collaborative interviews."
+        }
+      ]
+    },
+    {
+      "id": 25117,
+      "name": "Luis Powell",
+      "roles": [
+        {
+          "name": "STEM Policy Analyst",
+          "description": "Evaluates and recommends policy changes for cross-departmental initiatives."
+        }
+      ]
+    },
+    {
+      "id": 25118,
+      "name": "Leila Henry",
+      "roles": [
+        {
+          "name": "Digital Humanities Student",
+          "description": "Integrates digital methods and humanities themes in interdisciplinary workshops."
+        }
+      ]
+    },
+    {
+      "id": 25119,
+      "name": "Stuart Marshall",
+      "roles": [
+        {
+          "name": "IoT Infrastructure Engineer",
+          "description": "Maintains IoT network health for smart classrooms and collaborative spaces."
+        }
+      ]
+    }
+  ]
+}

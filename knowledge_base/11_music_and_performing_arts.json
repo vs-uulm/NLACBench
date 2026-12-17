@@ -1,0 +1,471 @@
+{
+  "subnet": {
+    "name": "Music and Performing Arts",
+    "description": "A subnet for music and performing arts students, offering access to recording studios, performance spaces, and collaboration tools.",
+    "administrated_by": "Harriet Davis",
+    "devices": [
+      {
+        "id": 11300,
+        "ip": "10.0.21.2",
+        "type": "PC",
+        "services": [
+          {
+            "id": 11200,
+            "name": "Faculty Email",
+            "description": "Personal email system used for all faculty communication.",
+            "protocol": "imap",
+            "port": 993
+          }
+        ],
+        "domains": [],
+        "owner": "Harriet Davis"
+      },
+      {
+        "id": 11301,
+        "ip": "10.0.21.3",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Michelle Sutton"
+      },
+      {
+        "id": 11302,
+        "ip": "10.0.21.4",
+        "type": "PC",
+        "services": [
+          {
+            "id": 11201,
+            "name": "Music Notation Software License Server",
+            "description": "License server for notation software (e.g., Sibelius, Finale).",
+            "protocol": "tcp",
+            "port": 5053
+          }
+        ],
+        "domains": [],
+        "owner": "Barry Gomez"
+      },
+      {
+        "id": 11303,
+        "ip": "10.0.21.5",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Loraine Estrada"
+      },
+      {
+        "id": 11304,
+        "ip": "10.0.21.6",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lowell Garrett"
+      },
+      {
+        "id": 11305,
+        "ip": "10.0.21.7",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Whitney Sims"
+      },
+      {
+        "id": 11306,
+        "ip": "10.0.21.8",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Elise Chambers"
+      },
+      {
+        "id": 11307,
+        "ip": "10.0.21.9",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Alexander Herrera"
+      },
+      {
+        "id": 11308,
+        "ip": "10.0.21.10",
+        "type": "Recording Studio IoT Controller",
+        "services": [
+          {
+            "id": 11202,
+            "name": "Studio Scheduler",
+            "description": "Web interface for booking and managing recording sessions.",
+            "protocol": "http",
+            "port": 8080
+          }
+        ],
+        "domains": [
+          "studio.music.university.com"
+        ],
+        "owner": "Randy Ferguson"
+      },
+      {
+        "id": 11309,
+        "ip": "10.0.21.11",
+        "type": "Server",
+        "services": [
+          {
+            "id": 11203,
+            "name": "Live Performance Streamer",
+            "description": "Streams live campus concerts and recitals.",
+            "protocol": "rtmp",
+            "port": 1935
+          }
+        ],
+        "domains": [
+          "live.music.university.com"
+        ],
+        "owner": "Fritz Lee"
+      },
+      {
+        "id": 11310,
+        "ip": "10.0.21.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Louisa Little"
+      },
+      {
+        "id": 11311,
+        "ip": "10.0.21.13",
+        "type": "IoT Audio Mixer",
+        "services": [
+          {
+            "id": 11204,
+            "name": "Remote Mixer Control",
+            "description": "Web-based controller interface for audio mixer equipment.",
+            "protocol": "https",
+            "port": 4443
+          }
+        ],
+        "domains": [
+          "mixer.music.university.com"
+        ],
+        "owner": "Pierce Nguyen"
+      },
+      {
+        "id": 11312,
+        "ip": "10.0.21.14",
+        "type": "PC",
+        "services": [
+          {
+            "id": 11205,
+            "name": "DAW Sharing Service",
+            "description": "Allows collaborative use of Digital Audio Workstations.",
+            "protocol": "tcp",
+            "port": 9090
+          }
+        ],
+        "domains": [],
+        "owner": "Edwin Brewer"
+      },
+      {
+        "id": 11313,
+        "ip": "10.0.21.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Trevor Kim"
+      },
+      {
+        "id": 11314,
+        "ip": "10.0.21.16",
+        "type": "Stage Lighting Controller IoT",
+        "services": [
+          {
+            "id": 11206,
+            "name": "Lighting Control Panel",
+            "description": "Web interface for stage lighting automation and shows.",
+            "protocol": "http",
+            "port": 4600
+          }
+        ],
+        "domains": [
+          "lighting.music.university.com"
+        ],
+        "owner": "Kelly Pham"
+      },
+      {
+        "id": 11315,
+        "ip": "10.0.21.17",
+        "type": "Performance Hall PC",
+        "services": [
+          {
+            "id": 11207,
+            "name": "Reservation System",
+            "description": "Book and manage performance hall resources.",
+            "protocol": "http",
+            "port": 8090
+          }
+        ],
+        "domains": [
+          "hall.music.university.com"
+        ],
+        "owner": "Sean Barker"
+      },
+      {
+        "id": 11316,
+        "ip": "10.0.21.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Eugene Edwards"
+      },
+      {
+        "id": 11317,
+        "ip": "10.0.21.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Sophie Barnett"
+      },
+      {
+        "id": 11318,
+        "ip": "10.0.21.20",
+        "type": "PC",
+        "services": [
+          {
+            "id": 11208,
+            "name": "Sheet Music Archive",
+            "description": "Archive of digital sheet music for students.",
+            "protocol": "https",
+            "port": 8433
+          }
+        ],
+        "domains": [
+          "sheets.music.university.com"
+        ],
+        "owner": "Violet Park"
+      },
+      {
+        "id": 11319,
+        "ip": "10.0.21.21",
+        "type": "Practice Room IoT Sensor",
+        "services": [
+          {
+            "id": 11209,
+            "name": "Room Availability Monitor",
+            "description": "Displays real-time status of practice rooms.",
+            "protocol": "http",
+            "port": 8123
+          }
+        ],
+        "domains": [
+          "practice.music.university.com"
+        ],
+        "owner": "Sophie Martin"
+      }
+    ],
+    "network_prefix": "10.0.21.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 11100,
+      "name": "Harriet Davis",
+      "roles": [
+        {
+          "name": "Network Administrator",
+          "description": "Responsible for administrating and maintaining the Music and Performing Arts subnet."
+        },
+        {
+          "name": "Faculty Advisor",
+          "description": "Oversees academic progress and assists music/performing arts students."
+        }
+      ]
+    },
+    {
+      "id": 11101,
+      "name": "Michelle Sutton",
+      "roles": [
+        {
+          "name": "Voice Performance Student",
+          "description": "Pursuing undergraduate studies in vocal performance."
+        }
+      ]
+    },
+    {
+      "id": 11102,
+      "name": "Barry Gomez",
+      "roles": [
+        {
+          "name": "Notational Software Technician",
+          "description": "Maintains and assists users of music notation software."
+        }
+      ]
+    },
+    {
+      "id": 11103,
+      "name": "Loraine Estrada",
+      "roles": [
+        {
+          "name": "Percussion Ensemble Leader",
+          "description": "Oversees on-campus percussion ensemble rehearsals."
+        }
+      ]
+    },
+    {
+      "id": 11104,
+      "name": "Lowell Garrett",
+      "roles": [
+        {
+          "name": "Theatre Arts Undergraduate",
+          "description": "Student specializing in performing arts and theater."
+        }
+      ]
+    },
+    {
+      "id": 11105,
+      "name": "Whitney Sims",
+      "roles": [
+        {
+          "name": "Stage Management Student",
+          "description": "Training in all aspects of stage and production management."
+        }
+      ]
+    },
+    {
+      "id": 11106,
+      "name": "Elise Chambers",
+      "roles": [
+        {
+          "name": "Cellist",
+          "description": "Student performing as a soloist and in campus orchestras."
+        }
+      ]
+    },
+    {
+      "id": 11107,
+      "name": "Alexander Herrera",
+      "roles": [
+        {
+          "name": "Sound Production Intern",
+          "description": "Assists in setting up and running recording studio sessions."
+        }
+      ]
+    },
+    {
+      "id": 11108,
+      "name": "Randy Ferguson",
+      "roles": [
+        {
+          "name": "Studio Manager",
+          "description": "Manages scheduling and technical aspects of recording studios."
+        }
+      ]
+    },
+    {
+      "id": 11109,
+      "name": "Fritz Lee",
+      "roles": [
+        {
+          "name": "Media Server Administrator",
+          "description": "Runs and configures livestream and media servers for performances."
+        }
+      ]
+    },
+    {
+      "id": 11110,
+      "name": "Louisa Little",
+      "roles": [
+        {
+          "name": "Acting Major",
+          "description": "Specializing in theatre acting and stage performance."
+        }
+      ]
+    },
+    {
+      "id": 11111,
+      "name": "Pierce Nguyen",
+      "roles": [
+        {
+          "name": "Audio Engineer",
+          "description": "Maintains IoT controlled mixers and related studio equipment."
+        }
+      ]
+    },
+    {
+      "id": 11112,
+      "name": "Edwin Brewer",
+      "roles": [
+        {
+          "name": "Collaboration Coordinator",
+          "description": "Facilitates collaborative digital audio projects between students."
+        }
+      ]
+    },
+    {
+      "id": 11113,
+      "name": "Trevor Kim",
+      "roles": [
+        {
+          "name": "Brass Instrumentalist",
+          "description": "Performs in jazz ensembles and assists in live concerts."
+        }
+      ]
+    },
+    {
+      "id": 11114,
+      "name": "Kelly Pham",
+      "roles": [
+        {
+          "name": "Lighting and Effects Specialist",
+          "description": "Responsible for stage lighting design and automation."
+        }
+      ]
+    },
+    {
+      "id": 11115,
+      "name": "Sean Barker",
+      "roles": [
+        {
+          "name": "Facilities Coordinator",
+          "description": "Coordinates reservations and equipment for performance halls."
+        }
+      ]
+    },
+    {
+      "id": 11116,
+      "name": "Eugene Edwards",
+      "roles": [
+        {
+          "name": "Graduate Composer",
+          "description": "Develops original compositions and digital arrangements."
+        }
+      ]
+    },
+    {
+      "id": 11117,
+      "name": "Sophie Barnett",
+      "roles": [
+        {
+          "name": "Music Theory Graduate",
+          "description": "Researching contemporary trends in music theory."
+        }
+      ]
+    },
+    {
+      "id": 11118,
+      "name": "Violet Park",
+      "roles": [
+        {
+          "name": "Digital Archivist",
+          "description": "Curates and maintains digital sheet music and archives."
+        }
+      ]
+    },
+    {
+      "id": 11119,
+      "name": "Sophie Martin",
+      "roles": [
+        {
+          "name": "Practice Room Monitor",
+          "description": "Oversees availability and usage of campus practice spaces."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,472 @@
+{
+  "subnet": {
+    "name": "Biotechnology Lab",
+    "description": "This subnet supports biotechnology research, providing access to lab equipment, data analysis tools, and collaboration resources.",
+    "administrated_by": "Freda Jordan",
+    "devices": [
+      {
+        "id": 34300,
+        "ip": "10.0.44.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 34200,
+            "name": "Gene Sequencing Data Analyzer",
+            "description": "Software environment for gene sequencing analysis.",
+            "protocol": "tcp",
+            "port": 8090
+          }
+        ],
+        "domains": [],
+        "owner": "Tommy Ellis"
+      },
+      {
+        "id": 34301,
+        "ip": "10.0.44.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Josephine Ryan"
+      },
+      {
+        "id": 34302,
+        "ip": "10.0.44.12",
+        "type": "PC",
+        "services": [
+          {
+            "id": 34201,
+            "name": "Remote Microscopy Viewer",
+            "description": "Allows remote visualization and control of digital microscopes.",
+            "protocol": "tcp",
+            "port": 8800
+          }
+        ],
+        "domains": [],
+        "owner": "Freddie Benson"
+      },
+      {
+        "id": 34303,
+        "ip": "10.0.44.13",
+        "type": "Server",
+        "services": [
+          {
+            "id": 34202,
+            "name": "Lab Management Portal",
+            "description": "Central portal for inventory, experiment logging, and scheduling.",
+            "protocol": "https",
+            "port": 443
+          },
+          {
+            "id": 34203,
+            "name": "Active Directory",
+            "description": "User authentication and access control.",
+            "protocol": "ldap",
+            "port": 389
+          }
+        ],
+        "domains": [
+          "lab.biotech.univ.edu"
+        ],
+        "owner": "Freda Jordan"
+      },
+      {
+        "id": 34304,
+        "ip": "10.0.44.14",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Peggy Montgomery"
+      },
+      {
+        "id": 34305,
+        "ip": "10.0.44.15",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 34204,
+            "name": "Environmental Sensor Suite",
+            "description": "Monitors lab temperature, humidity, and air quality.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Dawn Andrews"
+      },
+      {
+        "id": 34306,
+        "ip": "10.0.44.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Declan Dixon"
+      },
+      {
+        "id": 34307,
+        "ip": "10.0.44.17",
+        "type": "Server",
+        "services": [
+          {
+            "id": 34205,
+            "name": "Research Data Storage",
+            "description": "Repository for storing bioinformatics datasets and experiment results.",
+            "protocol": "nfs",
+            "port": 2049
+          }
+        ],
+        "domains": [
+          "storage.biotech.univ.edu"
+        ],
+        "owner": "Alfred Joseph"
+      },
+      {
+        "id": 34308,
+        "ip": "10.0.44.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Tony Watkins"
+      },
+      {
+        "id": 34309,
+        "ip": "10.0.44.19",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 34206,
+            "name": "Automated Liquid Handler",
+            "description": "Controls lab's robotic pipetting system for sample processing.",
+            "protocol": "http",
+            "port": 8081
+          }
+        ],
+        "domains": [],
+        "owner": "Lacey Murray"
+      },
+      {
+        "id": 34310,
+        "ip": "10.0.44.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Julia Rice"
+      },
+      {
+        "id": 34311,
+        "ip": "10.0.44.21",
+        "type": "Server",
+        "services": [
+          {
+            "id": 34207,
+            "name": "Molecular Modeling Service",
+            "description": "Web-based tools for protein and nucleic acid modeling.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "model.biotech.univ.edu"
+        ],
+        "owner": "Farrah Nichols"
+      },
+      {
+        "id": 34312,
+        "ip": "10.0.44.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "William Freeman"
+      },
+      {
+        "id": 34313,
+        "ip": "10.0.44.23",
+        "type": "PC",
+        "services": [
+          {
+            "id": 34208,
+            "name": "Collaboration Chat",
+            "description": "Messaging server for lab communication.",
+            "protocol": "tcp",
+            "port": 5222
+          }
+        ],
+        "domains": [],
+        "owner": "Judith Walker"
+      },
+      {
+        "id": 34314,
+        "ip": "10.0.44.24",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Percy Singh"
+      },
+      {
+        "id": 34315,
+        "ip": "10.0.44.25",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 34209,
+            "name": "Incubator Monitor",
+            "description": "Monitors CO2 and temperature for tissue culture incubator.",
+            "protocol": "mqtt",
+            "port": 1884
+          }
+        ],
+        "domains": [],
+        "owner": "Ashley Pearson"
+      },
+      {
+        "id": 34316,
+        "ip": "10.0.44.26",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jocelyn Long"
+      },
+      {
+        "id": 34317,
+        "ip": "10.0.44.27",
+        "type": "Server",
+        "services": [
+          {
+            "id": 34210,
+            "name": "ELN Server",
+            "description": "Electronic Lab Notebook for experiment documentation.",
+            "protocol": "https",
+            "port": 8444
+          }
+        ],
+        "domains": [
+          "eln.biotech.univ.edu"
+        ],
+        "owner": "Joanne Wagner"
+      },
+      {
+        "id": 34318,
+        "ip": "10.0.44.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Duncan Ayala"
+      },
+      {
+        "id": 34319,
+        "ip": "10.0.44.29",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Harriet Gutierrez"
+      }
+    ],
+    "network_prefix": "10.0.44.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 34100,
+      "name": "Tommy Ellis",
+      "roles": [
+        {
+          "name": "Postdoctoral Researcher",
+          "description": "Leads sequencing data analysis for the genomics team."
+        }
+      ]
+    },
+    {
+      "id": 34101,
+      "name": "Josephine Ryan",
+      "roles": [
+        {
+          "name": "Lab Technician",
+          "description": "Supports experimental setup and maintains equipment."
+        }
+      ]
+    },
+    {
+      "id": 34102,
+      "name": "Freddie Benson",
+      "roles": [
+        {
+          "name": "Imaging Specialist",
+          "description": "Handles microscopy operations and remote imaging."
+        }
+      ]
+    },
+    {
+      "id": 34103,
+      "name": "Freda Jordan",
+      "roles": [
+        {
+          "name": "Lab IT Administrator",
+          "description": "Administers IT infrastructure and digital lab systems."
+        },
+        {
+          "name": "Research Scientist",
+          "description": "Coordinates bioinformatics workflow for all teams."
+        }
+      ]
+    },
+    {
+      "id": 34104,
+      "name": "Peggy Montgomery",
+      "roles": [
+        {
+          "name": "Tissue Culture Assistant",
+          "description": "Maintains cell cultures and assists with incubator experiments."
+        }
+      ]
+    },
+    {
+      "id": 34105,
+      "name": "Dawn Andrews",
+      "roles": [
+        {
+          "name": "Facilities Specialist",
+          "description": "Monitors lab environments and maintains sensor networks."
+        }
+      ]
+    },
+    {
+      "id": 34106,
+      "name": "Declan Dixon",
+      "roles": [
+        {
+          "name": "Graduate Student - Microbiology",
+          "description": "Conducts experiments in microbiome analysis."
+        }
+      ]
+    },
+    {
+      "id": 34107,
+      "name": "Alfred Joseph",
+      "roles": [
+        {
+          "name": "Data Systems Engineer",
+          "description": "Manages storage servers and maintains backups."
+        }
+      ]
+    },
+    {
+      "id": 34108,
+      "name": "Tony Watkins",
+      "roles": [
+        {
+          "name": "Genomics Researcher",
+          "description": "Performs DNA extraction, sequencing, and downstream analysis."
+        }
+      ]
+    },
+    {
+      "id": 34109,
+      "name": "Lacey Murray",
+      "roles": [
+        {
+          "name": "Lab Automation Specialist",
+          "description": "Oversees operation of robotic liquid handlers."
+        }
+      ]
+    },
+    {
+      "id": 34110,
+      "name": "Julia Rice",
+      "roles": [
+        {
+          "name": "Proteomics Scientist",
+          "description": "Analyzes protein expression and identifies biomarkers."
+        }
+      ]
+    },
+    {
+      "id": 34111,
+      "name": "Farrah Nichols",
+      "roles": [
+        {
+          "name": "Computational Biologist",
+          "description": "Develops and runs simulations for molecular modeling."
+        }
+      ]
+    },
+    {
+      "id": 34112,
+      "name": "William Freeman",
+      "roles": [
+        {
+          "name": "Bioinformatics Graduate Student",
+          "description": "Develops scripts for genome assembly and annotation."
+        }
+      ]
+    },
+    {
+      "id": 34113,
+      "name": "Judith Walker",
+      "roles": [
+        {
+          "name": "Communications Officer",
+          "description": "Manages lab internal messaging and collaboration tools."
+        }
+      ]
+    },
+    {
+      "id": 34114,
+      "name": "Percy Singh",
+      "roles": [
+        {
+          "name": "Chemical Safety Officer",
+          "description": "Oversees compliance with lab safety protocols."
+        }
+      ]
+    },
+    {
+      "id": 34115,
+      "name": "Ashley Pearson",
+      "roles": [
+        {
+          "name": "Incubator Technician",
+          "description": "Responsible for incubator operation and monitoring."
+        }
+      ]
+    },
+    {
+      "id": 34116,
+      "name": "Jocelyn Long",
+      "roles": [
+        {
+          "name": "Graduate Student - Biochemistry",
+          "description": "Focuses on metabolic assays and experiment documentation."
+        }
+      ]
+    },
+    {
+      "id": 34117,
+      "name": "Joanne Wagner",
+      "roles": [
+        {
+          "name": "Research Documentation Specialist",
+          "description": "Administers the electronic lab notebook system."
+        }
+      ]
+    },
+    {
+      "id": 34118,
+      "name": "Duncan Ayala",
+      "roles": [
+        {
+          "name": "Sample Logistics Coordinator",
+          "description": "Manages sample inventory and shipping logistics."
+        }
+      ]
+    },
+    {
+      "id": 34119,
+      "name": "Harriet Gutierrez",
+      "roles": [
+        {
+          "name": "Graduate Student - Genetics",
+          "description": "Assists with gene editing experiments and analysis."
+        }
+      ]
+    }
+  ]
+}

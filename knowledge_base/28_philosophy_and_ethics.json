@@ -1,0 +1,463 @@
+{
+  "subnet": {
+    "name": "Philosophy and Ethics",
+    "description": "This subnet supports philosophy and ethics studies, providing access to resources, discussion forums, and collaborative tools for research.",
+    "administrated_by": "Kendall Barker",
+    "devices": [
+      {
+        "id": 28300,
+        "ip": "10.0.38.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 28200,
+            "name": "Textual Analysis Tool",
+            "description": "GUI-based tool for analyzing classic philosophical texts.",
+            "protocol": "tcp",
+            "port": 8091
+          }
+        ],
+        "domains": [],
+        "owner": "Gracie Morgan"
+      },
+      {
+        "id": 28301,
+        "ip": "10.0.38.11",
+        "type": "Server",
+        "services": [
+          {
+            "id": 28201,
+            "name": "Ethics Discussion Forum",
+            "description": "Web portal for students and faculty to debate ethical dilemmas.",
+            "protocol": "tcp",
+            "port": 8082
+          }
+        ],
+        "domains": [
+          "forum.philosophy.university.com"
+        ],
+        "owner": "Kendall Barker"
+      },
+      {
+        "id": 28302,
+        "ip": "10.0.38.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Victor Cortez"
+      },
+      {
+        "id": 28303,
+        "ip": "10.0.38.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Valerie Washington"
+      },
+      {
+        "id": 28304,
+        "ip": "10.0.38.14",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 28202,
+            "name": "Ethics Seminar Room Light Controller",
+            "description": "Schedules ambient lighting based on seminar schedules.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Darius Griffin"
+      },
+      {
+        "id": 28305,
+        "ip": "10.0.38.15",
+        "type": "Server",
+        "services": [
+          {
+            "id": 28203,
+            "name": "Digital Philosophy Library",
+            "description": "Repository for digitized classic and modern philosophy texts.",
+            "protocol": "tcp",
+            "port": 8083
+          }
+        ],
+        "domains": [
+          "library.philosophy.university.com"
+        ],
+        "owner": "Carter Cox"
+      },
+      {
+        "id": 28306,
+        "ip": "10.0.38.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Isabelle Barnett"
+      },
+      {
+        "id": 28307,
+        "ip": "10.0.38.17",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 28204,
+            "name": "Lecture Recording Camera",
+            "description": "Automated IoT camera for recording ethics lectures.",
+            "protocol": "rtsp",
+            "port": 554
+          }
+        ],
+        "domains": [],
+        "owner": "Kendra Avila"
+      },
+      {
+        "id": 28308,
+        "ip": "10.0.38.18",
+        "type": "PC",
+        "services": [
+          {
+            "id": 28205,
+            "name": "SSH Remote Access",
+            "description": "SSH service for remote access.",
+            "protocol": "ssh",
+            "port": 22
+          }
+        ],
+        "domains": [],
+        "owner": "Joseph Yang"
+      },
+      {
+        "id": 28309,
+        "ip": "10.0.38.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Juliana Silva"
+      },
+      {
+        "id": 28310,
+        "ip": "10.0.38.20",
+        "type": "Server",
+        "services": [
+          {
+            "id": 28206,
+            "name": "Plagiarism Checker",
+            "description": "Checks submitted essays and papers for originality.",
+            "protocol": "tcp",
+            "port": 8090
+          }
+        ],
+        "domains": [
+          "plagcheck.philosophy.university.com"
+        ],
+        "owner": "Jacqueline Bates"
+      },
+      {
+        "id": 28311,
+        "ip": "10.0.38.21",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Robert Powers"
+      },
+      {
+        "id": 28312,
+        "ip": "10.0.38.22",
+        "type": "Server",
+        "services": [
+          {
+            "id": 28207,
+            "name": "Ethics Survey Platform",
+            "description": "Web survey tool for ethics research and data collection.",
+            "protocol": "tcp",
+            "port": 8084
+          }
+        ],
+        "domains": [
+          "survey.philosophy.university.com"
+        ],
+        "owner": "Priscilla Hudson"
+      },
+      {
+        "id": 28313,
+        "ip": "10.0.38.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Kayla Fowler"
+      },
+      {
+        "id": 28314,
+        "ip": "10.0.38.24",
+        "type": "Server",
+        "services": [
+          {
+            "id": 28208,
+            "name": "Collaboration Wiki",
+            "description": "Collaborative wiki for philosophy research projects.",
+            "protocol": "tcp",
+            "port": 8092
+          }
+        ],
+        "domains": [
+          "wiki.philosophy.university.com"
+        ],
+        "owner": "Winston Soto"
+      },
+      {
+        "id": 28315,
+        "ip": "10.0.38.25",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Judy Coleman"
+      },
+      {
+        "id": 28316,
+        "ip": "10.0.38.26",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 28209,
+            "name": "Philosophy Quote Display",
+            "description": "Displays daily philosophical quotes in hallways.",
+            "protocol": "http",
+            "port": 8085
+          }
+        ],
+        "domains": [],
+        "owner": "Oswald Long"
+      },
+      {
+        "id": 28317,
+        "ip": "10.0.38.27",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Michael Snyder"
+      },
+      {
+        "id": 28318,
+        "ip": "10.0.38.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lacey Harris"
+      },
+      {
+        "id": 28319,
+        "ip": "10.0.38.29",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Pat Martin"
+      }
+    ],
+    "network_prefix": "10.0.38.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 28100,
+      "name": "Gracie Morgan",
+      "roles": [
+        {
+          "name": "Postdoctoral Researcher",
+          "description": "Leads computational text analysis for philosophy research."
+        }
+      ]
+    },
+    {
+      "id": 28101,
+      "name": "Kendall Barker",
+      "roles": [
+        {
+          "name": "Network and Systems Administrator",
+          "description": "Responsible for IT infrastructure, forum maintenance and subnet security."
+        }
+      ]
+    },
+    {
+      "id": 28102,
+      "name": "Victor Cortez",
+      "roles": [
+        {
+          "name": "Assistant Professor",
+          "description": "Researches ancient philosophy and teaches undergraduate courses."
+        }
+      ]
+    },
+    {
+      "id": 28103,
+      "name": "Valerie Washington",
+      "roles": [
+        {
+          "name": "Graduate Student",
+          "description": "Works on ethical theory and serves as teaching assistant."
+        }
+      ]
+    },
+    {
+      "id": 28104,
+      "name": "Darius Griffin",
+      "roles": [
+        {
+          "name": "Facilities Coordinator",
+          "description": "Manages seminar rooms and schedules IoT infrastructure."
+        }
+      ]
+    },
+    {
+      "id": 28105,
+      "name": "Carter Cox",
+      "roles": [
+        {
+          "name": "Digital Archivist",
+          "description": "Oversees the digital philosophy library."
+        }
+      ]
+    },
+    {
+      "id": 28106,
+      "name": "Isabelle Barnett",
+      "roles": [
+        {
+          "name": "Undergraduate Student",
+          "description": "Focuses on contemporary ethical dilemmas."
+        }
+      ]
+    },
+    {
+      "id": 28107,
+      "name": "Kendra Avila",
+      "roles": [
+        {
+          "name": "Media Specialist",
+          "description": "Responsible for lecture recording and media archiving."
+        }
+      ]
+    },
+    {
+      "id": 28108,
+      "name": "Joseph Yang",
+      "roles": [
+        {
+          "name": "Remote Research Associate",
+          "description": "Collaborates on cross-university philosophy projects remotely."
+        }
+      ]
+    },
+    {
+      "id": 28109,
+      "name": "Juliana Silva",
+      "roles": [
+        {
+          "name": "Undergraduate Student",
+          "description": "Member of the department's ethics bowl team."
+        }
+      ]
+    },
+    {
+      "id": 28110,
+      "name": "Jacqueline Bates",
+      "roles": [
+        {
+          "name": "Academic Integrity Officer",
+          "description": "Administers plagiarism detection services and upholds academic standards."
+        }
+      ]
+    },
+    {
+      "id": 28111,
+      "name": "Robert Powers",
+      "roles": [
+        {
+          "name": "Visiting Scholar",
+          "description": "Participates in seminars and collaborative projects."
+        }
+      ]
+    },
+    {
+      "id": 28112,
+      "name": "Priscilla Hudson",
+      "roles": [
+        {
+          "name": "Research Coordinator",
+          "description": "Runs ethics-related surveys and organizes data collection."
+        }
+      ]
+    },
+    {
+      "id": 28113,
+      "name": "Kayla Fowler",
+      "roles": [
+        {
+          "name": "Graduate Student",
+          "description": "Specializes in political philosophy."
+        }
+      ]
+    },
+    {
+      "id": 28114,
+      "name": "Winston Soto",
+      "roles": [
+        {
+          "name": "Wiki Administrator",
+          "description": "Oversees collaborative research platforms and documentation."
+        }
+      ]
+    },
+    {
+      "id": 28115,
+      "name": "Judy Coleman",
+      "roles": [
+        {
+          "name": "Graduate Student",
+          "description": "Active in department discussions and forum moderation."
+        }
+      ]
+    },
+    {
+      "id": 28116,
+      "name": "Oswald Long",
+      "roles": [
+        {
+          "name": "Outreach Coordinator",
+          "description": "Manages public displays and departmental communication."
+        }
+      ]
+    },
+    {
+      "id": 28117,
+      "name": "Michael Snyder",
+      "roles": [
+        {
+          "name": "Philosophy Club Chair",
+          "description": "Organizes student-led reading groups."
+        }
+      ]
+    },
+    {
+      "id": 28118,
+      "name": "Lacey Harris",
+      "roles": [
+        {
+          "name": "First-Year Student",
+          "description": "New to the department, involved in foundational courses."
+        }
+      ]
+    },
+    {
+      "id": 28119,
+      "name": "Pat Martin",
+      "roles": [
+        {
+          "name": "Department Secretary",
+          "description": "Supports the administrative functions of the department."
+        }
+      ]
+    }
+  ]
+}

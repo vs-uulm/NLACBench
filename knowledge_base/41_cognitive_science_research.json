@@ -1,0 +1,517 @@
+{
+  "subnet": {
+    "name": "Cognitive Science Research",
+    "description": "This subnet supports cognitive science research, providing access to experimental software, data analysis tools, and collaboration platforms for interdisciplinary projects.",
+    "administrated_by": "Glenn Griffin",
+    "devices": [
+      {
+        "id": 41300,
+        "ip": "10.0.51.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 41200,
+            "name": "EEG Data Collection Client",
+            "description": "Software to record and upload EEG experiment data.",
+            "protocol": "tcp",
+            "port": 45100
+          }
+        ],
+        "domains": [],
+        "owner": "Joan Joseph"
+      },
+      {
+        "id": 41301,
+        "ip": "10.0.51.11",
+        "type": "Server",
+        "services": [
+          {
+            "id": 41201,
+            "name": "Neuroimaging Data Server",
+            "description": "Central repository for MRI, fMRI, and DTI data access.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "neurodata.cogsci.university.edu"
+        ],
+        "owner": "Walter Williamson"
+      },
+      {
+        "id": 41302,
+        "ip": "10.0.51.12",
+        "type": "PC",
+        "services": [
+          {
+            "id": 41202,
+            "name": "SPSS Statistics",
+            "description": "Remote access to statistical analysis applications.",
+            "protocol": "rdp",
+            "port": 3389
+          }
+        ],
+        "domains": [],
+        "owner": "Lauren Diaz"
+      },
+      {
+        "id": 41303,
+        "ip": "10.0.51.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Matthew Stevens"
+      },
+      {
+        "id": 41304,
+        "ip": "10.0.51.14",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 41203,
+            "name": "Eye-Tracking Control Hub",
+            "description": "Real-time management for connected eye-tracking rigs in behavioral labs.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Lora Craig"
+      },
+      {
+        "id": 41305,
+        "ip": "10.0.51.15",
+        "type": "PC",
+        "services": [
+          {
+            "id": 41204,
+            "name": "MATLAB Analysis Service",
+            "description": "Service for running computational experiments and modeling.",
+            "protocol": "ssh",
+            "port": 22
+          }
+        ],
+        "domains": [],
+        "owner": "Harvey Walsh"
+      },
+      {
+        "id": 41306,
+        "ip": "10.0.51.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Rudy Mills"
+      },
+      {
+        "id": 41307,
+        "ip": "10.0.51.17",
+        "type": "Server",
+        "services": [
+          {
+            "id": 41205,
+            "name": "Experiment Scheduler",
+            "description": "Web portal to book and manage use of laboratory spaces and equipment.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "scheduler.cogsci.university.edu"
+        ],
+        "owner": "Miriam Carr"
+      },
+      {
+        "id": 41308,
+        "ip": "10.0.51.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Russell Cooper"
+      },
+      {
+        "id": 41309,
+        "ip": "10.0.51.19",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 41206,
+            "name": "Behavioral Sensor Array",
+            "description": "Records motion and physiological responses in behavioral tasks.",
+            "protocol": "udp",
+            "port": 5200
+          }
+        ],
+        "domains": [],
+        "owner": "Jerome Rhodes"
+      },
+      {
+        "id": 41310,
+        "ip": "10.0.51.20",
+        "type": "Server",
+        "services": [
+          {
+            "id": 41207,
+            "name": "Collaboration Wiki",
+            "description": "Internal documentation and project collaboration wiki.",
+            "protocol": "https",
+            "port": 8444
+          }
+        ],
+        "domains": [
+          "wiki.cogsci.university.edu"
+        ],
+        "owner": "Morris Campos"
+      },
+      {
+        "id": 41311,
+        "ip": "10.0.51.21",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Faye Simpson"
+      },
+      {
+        "id": 41312,
+        "ip": "10.0.51.22",
+        "type": "PC",
+        "services": [
+          {
+            "id": 41208,
+            "name": "Python Jupyter Service",
+            "description": "Remotely accessible Jupyter notebook environment for analytical scripting.",
+            "protocol": "https",
+            "port": 8888
+          }
+        ],
+        "domains": [],
+        "owner": "Tim Leon"
+      },
+      {
+        "id": 41313,
+        "ip": "10.0.51.23",
+        "type": "Server",
+        "services": [
+          {
+            "id": 41209,
+            "name": "AI Model Training Service",
+            "description": "Manages distributed training of neural networks for cognitive modeling.",
+            "protocol": "tcp",
+            "port": 5600
+          }
+        ],
+        "domains": [
+          "ml.cogsci.university.edu"
+        ],
+        "owner": "Mario Vargas"
+      },
+      {
+        "id": 41314,
+        "ip": "10.0.51.24",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 41210,
+            "name": "VR Room Controller",
+            "description": "Controls the virtual reality lab environment and tracks sessions.",
+            "protocol": "http",
+            "port": 8081
+          }
+        ],
+        "domains": [],
+        "owner": "Glen Bowman"
+      },
+      {
+        "id": 41315,
+        "ip": "10.0.51.25",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Mario Hopkins"
+      },
+      {
+        "id": 41316,
+        "ip": "10.0.51.26",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 41211,
+            "name": "Robotic Arm API",
+            "description": "Interface for the cognitive robotics lab robotic arm.",
+            "protocol": "http",
+            "port": 8082
+          }
+        ],
+        "domains": [],
+        "owner": "Esther Washington"
+      },
+      {
+        "id": 41317,
+        "ip": "10.0.51.27",
+        "type": "PC",
+        "services": [
+          {
+            "id": 41212,
+            "name": "Qualtrics Survey Proxy",
+            "description": "Local server to pilot and manage online experiments using Qualtrics.",
+            "protocol": "https",
+            "port": 9443
+          }
+        ],
+        "domains": [],
+        "owner": "Isabelle Roberts"
+      },
+      {
+        "id": 41318,
+        "ip": "10.0.51.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Wayne Beck"
+      },
+      {
+        "id": 41319,
+        "ip": "10.0.51.29",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Aloysius Boyd"
+      },
+      {
+        "id": 41320,
+        "ip": "10.0.51.30",
+        "type": "Server",
+        "services": [
+          {
+            "id": 41213,
+            "name": "Directory & Access Management",
+            "description": "Manages network users, authentication, and resource permissions.",
+            "protocol": "ldap",
+            "port": 389
+          }
+        ],
+        "domains": [
+          "directory.cogsci.university.edu"
+        ],
+        "owner": "Glenn Griffin"
+      }
+    ],
+    "network_prefix": "10.0.51.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 41100,
+      "name": "Glenn Griffin",
+      "roles": [
+        {
+          "name": "Cognitive Science Network Administrator",
+          "description": "Responsible for overseeing the cognitive science subnet, managing user permissions, security, and network resources."
+        },
+        {
+          "name": "Research Software Consultant",
+          "description": "Advises on infrastructure and software needs for interdisciplinary cognitive research."
+        }
+      ]
+    },
+    {
+      "id": 41101,
+      "name": "Joan Joseph",
+      "roles": [
+        {
+          "name": "EEG Researcher",
+          "description": "Conducts neuroscientific studies involving electroencephalographic data collection."
+        }
+      ]
+    },
+    {
+      "id": 41102,
+      "name": "Walter Williamson",
+      "roles": [
+        {
+          "name": "Neuroimaging Database Manager",
+          "description": "Maintains imaging data servers and supports access for ongoing projects."
+        }
+      ]
+    },
+    {
+      "id": 41103,
+      "name": "Lauren Diaz",
+      "roles": [
+        {
+          "name": "Graduate Student in Data Analysis",
+          "description": "Specializes in statistics and experimental data analysis in cognitive science."
+        }
+      ]
+    },
+    {
+      "id": 41104,
+      "name": "Matthew Stevens",
+      "roles": [
+        {
+          "name": "Research Lab Assistant",
+          "description": "Supports lab set-up, experiment administration, and equipment operation."
+        }
+      ]
+    },
+    {
+      "id": 41105,
+      "name": "Lora Craig",
+      "roles": [
+        {
+          "name": "Behavioral Lab Systems Engineer",
+          "description": "Maintains experimental IoT devices and lab automation systems."
+        }
+      ]
+    },
+    {
+      "id": 41106,
+      "name": "Harvey Walsh",
+      "roles": [
+        {
+          "name": "Computational Neuroscience Postdoc",
+          "description": "Develops and runs large-scale simulations and code analysis tasks."
+        }
+      ]
+    },
+    {
+      "id": 41107,
+      "name": "Rudy Mills",
+      "roles": [
+        {
+          "name": "Cognitive Psychology PhD Student",
+          "description": "Runs behavioral studies and data annotation tasks."
+        }
+      ]
+    },
+    {
+      "id": 41108,
+      "name": "Miriam Carr",
+      "roles": [
+        {
+          "name": "Lab Operations Coordinator",
+          "description": "Schedules resources and manages access to laboratory spaces."
+        }
+      ]
+    },
+    {
+      "id": 41109,
+      "name": "Russell Cooper",
+      "roles": [
+        {
+          "name": "Research Assistant (Sensor Studies)",
+          "description": "Assists with the preparation, running, and analysis of sensor-based experiments."
+        }
+      ]
+    },
+    {
+      "id": 41110,
+      "name": "Jerome Rhodes",
+      "roles": [
+        {
+          "name": "Behavioral Equipment Technician",
+          "description": "Responsible for the deployment and maintenance of behavioral sensor arrays."
+        }
+      ]
+    },
+    {
+      "id": 41111,
+      "name": "Morris Campos",
+      "roles": [
+        {
+          "name": "Project Documentation Specialist",
+          "description": "Manages collaborative documentation and internal technical writing."
+        }
+      ]
+    },
+    {
+      "id": 41112,
+      "name": "Faye Simpson",
+      "roles": [
+        {
+          "name": "Experimental Design Consultant",
+          "description": "Guides teams in experimental frameworks and methodology."
+        }
+      ]
+    },
+    {
+      "id": 41113,
+      "name": "Tim Leon",
+      "roles": [
+        {
+          "name": "Data Science Support Specialist",
+          "description": "Maintains code notebooks and assists with data science troubleshooting."
+        }
+      ]
+    },
+    {
+      "id": 41114,
+      "name": "Mario Vargas",
+      "roles": [
+        {
+          "name": "AI Modeling Facility Manager",
+          "description": "Oversees GPU servers and machine learning infrastructure for the department."
+        }
+      ]
+    },
+    {
+      "id": 41115,
+      "name": "Glen Bowman",
+      "roles": [
+        {
+          "name": "VR Laboratory Technician",
+          "description": "Manages VR hardware and supports immersive cognitive research."
+        }
+      ]
+    },
+    {
+      "id": 41116,
+      "name": "Mario Hopkins",
+      "roles": [
+        {
+          "name": "Postdoctoral Researcher (Linguistics)",
+          "description": "Focuses on language processing experiments and corpus studies."
+        }
+      ]
+    },
+    {
+      "id": 41117,
+      "name": "Esther Washington",
+      "roles": [
+        {
+          "name": "Cognitive Robotics Developer",
+          "description": "Designs interfaces and maintains equipment for the robotics lab."
+        }
+      ]
+    },
+    {
+      "id": 41118,
+      "name": "Isabelle Roberts",
+      "roles": [
+        {
+          "name": "Survey and Experimental Software Analyst",
+          "description": "Supports researchers with survey creation and online experiment tools."
+        }
+      ]
+    },
+    {
+      "id": 41119,
+      "name": "Wayne Beck",
+      "roles": [
+        {
+          "name": "Undergraduate Research Assistant",
+          "description": "Assists graduate students and faculty with day-to-day experimental tasks."
+        }
+      ]
+    },
+    {
+      "id": 41120,
+      "name": "Aloysius Boyd",
+      "roles": [
+        {
+          "name": "Data Entry Specialist",
+          "description": "Transcribes raw data recorded in lab experiments into digitized databases."
+        }
+      ]
+    }
+  ]
+}

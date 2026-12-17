@@ -1,0 +1,497 @@
+{
+  "subnet": {
+    "name": "Neuroscience Lab",
+    "description": "A subnet dedicated to neuroscience research, offering access to neuroimaging software, data analysis tools, and collaboration platforms for interdisciplinary projects.",
+    "administrated_by": "Linda Beck",
+    "devices": [
+      {
+        "id": 46300,
+        "ip": "10.0.56.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 46200,
+            "name": "Remote Desktop",
+            "description": "Allows secure remote access to the lab head's PC.",
+            "protocol": "rdp",
+            "port": 3389
+          }
+        ],
+        "domains": [],
+        "owner": "Linda Beck"
+      },
+      {
+        "id": 46301,
+        "ip": "10.0.56.11",
+        "type": "PC",
+        "services": [
+          {
+            "id": 46201,
+            "name": "Data Visualization Service",
+            "description": "Custom application for graphing and analyzing neural signal data.",
+            "protocol": "tcp",
+            "port": 9000
+          }
+        ],
+        "domains": [],
+        "owner": "Gertrude Soto"
+      },
+      {
+        "id": 46302,
+        "ip": "10.0.56.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Tommy Perez"
+      },
+      {
+        "id": 46303,
+        "ip": "10.0.56.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Freya Young"
+      },
+      {
+        "id": 46304,
+        "ip": "10.0.56.14",
+        "type": "PC",
+        "services": [
+          {
+            "id": 46202,
+            "name": "Neuroimaging Software License Server",
+            "description": "License server for fMRI/Diffusion imaging programs.",
+            "protocol": "tcp",
+            "port": 6001
+          }
+        ],
+        "domains": [],
+        "owner": "Lindsay Bell"
+      },
+      {
+        "id": 46305,
+        "ip": "10.0.56.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Beverley Pierce"
+      },
+      {
+        "id": 46306,
+        "ip": "10.0.56.16",
+        "type": "Server",
+        "services": [
+          {
+            "id": 46203,
+            "name": "Data Storage Server",
+            "description": "Networked storage for raw and processed brain scan data.",
+            "protocol": "smb",
+            "port": 445
+          }
+        ],
+        "domains": [
+          "storage.neuro.university.edu"
+        ],
+        "owner": "Evan Hart"
+      },
+      {
+        "id": 46307,
+        "ip": "10.0.56.17",
+        "type": "Server",
+        "services": [
+          {
+            "id": 46204,
+            "name": "Neural Data Processing",
+            "description": "Distributed preprocessing pipeline for EEG/MEG datasets.",
+            "protocol": "tcp",
+            "port": 7100
+          }
+        ],
+        "domains": [],
+        "owner": "Renee May"
+      },
+      {
+        "id": 46308,
+        "ip": "10.0.56.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Luke Johnston"
+      },
+      {
+        "id": 46309,
+        "ip": "10.0.56.19",
+        "type": "PC",
+        "services": [
+          {
+            "id": 46205,
+            "name": "Behavioral Study Data Logging",
+            "description": "Web-based interface for entering and reviewing behavioral study results.",
+            "protocol": "http",
+            "port": 8082
+          }
+        ],
+        "domains": [],
+        "owner": "Terry Schneider"
+      },
+      {
+        "id": 46310,
+        "ip": "10.0.56.20",
+        "type": "Server",
+        "services": [
+          {
+            "id": 46206,
+            "name": "Experiment Scheduler",
+            "description": "Service for booking lab resources and experiment slots.",
+            "protocol": "tcp",
+            "port": 8200
+          }
+        ],
+        "domains": [
+          "scheduler.neuro.university.edu"
+        ],
+        "owner": "Juliet Carroll"
+      },
+      {
+        "id": 46311,
+        "ip": "10.0.56.21",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 46207,
+            "name": "Smart EEG Cap Controller",
+            "description": "REST API for remote configuration and monitoring of wireless EEG cap.",
+            "protocol": "http",
+            "port": 8083
+          }
+        ],
+        "domains": [],
+        "owner": "Loraine Greene"
+      },
+      {
+        "id": 46312,
+        "ip": "10.0.56.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Emily Gonzalez"
+      },
+      {
+        "id": 46313,
+        "ip": "10.0.56.23",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 46208,
+            "name": "Lab Environment Monitoring",
+            "description": "Sensor for temperature & humidity for experiment reliability.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Jessie Nguyen"
+      },
+      {
+        "id": 46314,
+        "ip": "10.0.56.24",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Maureen Turner"
+      },
+      {
+        "id": 46315,
+        "ip": "10.0.56.25",
+        "type": "Server",
+        "services": [
+          {
+            "id": 46209,
+            "name": "Collaboration Platform",
+            "description": "Mattermost-like chat and collaboration tool for project groups.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "collab.neuro.university.edu"
+        ],
+        "owner": "Garry Shaw"
+      },
+      {
+        "id": 46316,
+        "ip": "10.0.56.26",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Juliana Barnett"
+      },
+      {
+        "id": 46317,
+        "ip": "10.0.56.27",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 46210,
+            "name": "MRI Scanner Interface",
+            "description": "Embedded control system for MRI data acquisition.",
+            "protocol": "ssh",
+            "port": 2222
+          }
+        ],
+        "domains": [],
+        "owner": "Kenny Sanders"
+      },
+      {
+        "id": 46318,
+        "ip": "10.0.56.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Kate Johnston"
+      },
+      {
+        "id": 46319,
+        "ip": "10.0.56.29",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Israel Myers"
+      },
+      {
+        "id": 46320,
+        "ip": "10.0.56.30",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 46211,
+            "name": "Advanced Eye-Tracking Device",
+            "description": "Streams high-frequency gaze location data for cognitive studies.",
+            "protocol": "websocket",
+            "port": 8765
+          }
+        ],
+        "domains": [],
+        "owner": "Bryan Robinson"
+      }
+    ],
+    "network_prefix": "10.0.56.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 46100,
+      "name": "Gertrude Soto",
+      "roles": [
+        {
+          "name": "Research Data Analyst",
+          "description": "Specializes in neural data visualization and statistical analysis for the lab."
+        }
+      ]
+    },
+    {
+      "id": 46101,
+      "name": "Tommy Perez",
+      "roles": [
+        {
+          "name": "Undergraduate Research Assistant",
+          "description": "Assists in collecting and preprocessing EEG/MEG data sets."
+        }
+      ]
+    },
+    {
+      "id": 46102,
+      "name": "Freya Young",
+      "roles": [
+        {
+          "name": "Graduate Student",
+          "description": "Conducts experimental neuroscience studies using advanced neuroimaging tools."
+        }
+      ]
+    },
+    {
+      "id": 46103,
+      "name": "Lindsay Bell",
+      "roles": [
+        {
+          "name": "Imaging Software Coordinator",
+          "description": "Maintains and manages licenses for key neuroimaging software."
+        }
+      ]
+    },
+    {
+      "id": 46104,
+      "name": "Linda Beck",
+      "roles": [
+        {
+          "name": "Lab Director",
+          "description": "Oversees lab operations, strategic planning, and manages key accounts."
+        },
+        {
+          "name": "Lab Subnet Administrator",
+          "description": "Responsible for the administration of the neuroscience subnet and its devices."
+        }
+      ]
+    },
+    {
+      "id": 46105,
+      "name": "Beverley Pierce",
+      "roles": [
+        {
+          "name": "Postdoctoral Fellow",
+          "description": "Leads collaborative projects on brain connectivity analysis."
+        }
+      ]
+    },
+    {
+      "id": 46106,
+      "name": "Evan Hart",
+      "roles": [
+        {
+          "name": "Data Systems Engineer",
+          "description": "Maintains secure data storage and backup solutions for the lab."
+        }
+      ]
+    },
+    {
+      "id": 46107,
+      "name": "Renee May",
+      "roles": [
+        {
+          "name": "Data Processing Pipeline Manager",
+          "description": "Oversees distributed computing for neural data preprocessing tasks."
+        }
+      ]
+    },
+    {
+      "id": 46108,
+      "name": "Luke Johnston",
+      "roles": [
+        {
+          "name": "Research Assistant",
+          "description": "Provides technical support for behavioral experiments."
+        }
+      ]
+    },
+    {
+      "id": 46109,
+      "name": "Terry Schneider",
+      "roles": [
+        {
+          "name": "Behavioral Research Coordinator",
+          "description": "Responsible for managing and analyzing behavioral study data."
+        }
+      ]
+    },
+    {
+      "id": 46110,
+      "name": "Juliet Carroll",
+      "roles": [
+        {
+          "name": "Scheduling Officer",
+          "description": "Manages scheduling for lab equipment and experiment sessions."
+        }
+      ]
+    },
+    {
+      "id": 46111,
+      "name": "Loraine Greene",
+      "roles": [
+        {
+          "name": "Bioinstrumentation Specialist",
+          "description": "Supervises the operation and configuration of lab IoT devices."
+        }
+      ]
+    },
+    {
+      "id": 46112,
+      "name": "Emily Gonzalez",
+      "roles": [
+        {
+          "name": "PhD Candidate",
+          "description": "Runs experiments on neural plasticity and learning."
+        }
+      ]
+    },
+    {
+      "id": 46113,
+      "name": "Jessie Nguyen",
+      "roles": [
+        {
+          "name": "Environmental Systems Analyst",
+          "description": "Monitors and optimizes the physical experiment environment."
+        }
+      ]
+    },
+    {
+      "id": 46114,
+      "name": "Maureen Turner",
+      "roles": [
+        {
+          "name": "Clinical Data Manager",
+          "description": "Manages clinical trial data and compliance protocols."
+        }
+      ]
+    },
+    {
+      "id": 46115,
+      "name": "Garry Shaw",
+      "roles": [
+        {
+          "name": "Collaboration Lead",
+          "description": "Facilitates interdisciplinary project communication using lab platforms."
+        }
+      ]
+    },
+    {
+      "id": 46116,
+      "name": "Juliana Barnett",
+      "roles": [
+        {
+          "name": "Cognitive Studies Graduate Student",
+          "description": "Develops cognitive models based on neuroimaging results."
+        }
+      ]
+    },
+    {
+      "id": 46117,
+      "name": "Kenny Sanders",
+      "roles": [
+        {
+          "name": "Technician \u2013 Imaging Devices",
+          "description": "Supervises MRI and IoT device interfaces for neuroimaging."
+        }
+      ]
+    },
+    {
+      "id": 46118,
+      "name": "Kate Johnston",
+      "roles": [
+        {
+          "name": "EEG/MEG Experiment Specialist",
+          "description": "Designs and administers electrophysiology experiments."
+        }
+      ]
+    },
+    {
+      "id": 46119,
+      "name": "Israel Myers",
+      "roles": [
+        {
+          "name": "Statistics Consultant",
+          "description": "Advises on experimental design and advanced data modeling."
+        }
+      ]
+    },
+    {
+      "id": 46120,
+      "name": "Bryan Robinson",
+      "roles": [
+        {
+          "name": "Vision Tracking Expert",
+          "description": "Develops algorithms for advanced eye and gaze tracking experiments."
+        }
+      ]
+    }
+  ]
+}

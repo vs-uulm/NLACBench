@@ -1,0 +1,485 @@
+{
+  "subnet": {
+    "name": "Game Development",
+    "description": "A subnet for game development students, equipped with game engines, design software, and collaboration tools for projects.",
+    "administrated_by": "Randy Allen",
+    "devices": [
+      {
+        "id": 31300,
+        "ip": "10.0.41.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 31200,
+            "name": "Unity Editor",
+            "description": "Local instance of Unity for real-time 3D development and prototyping.",
+            "protocol": "tcp",
+            "port": 30501
+          }
+        ],
+        "domains": [],
+        "owner": "Garrett Moran"
+      },
+      {
+        "id": 31301,
+        "ip": "10.0.41.11",
+        "type": "Server",
+        "services": [
+          {
+            "id": 31201,
+            "name": "GitLab Server",
+            "description": "Centralized repository hosting for collaborative game projects.",
+            "protocol": "tcp",
+            "port": 80
+          },
+          {
+            "id": 31202,
+            "name": "Jenkins CI Pipeline",
+            "description": "Continuous Integration for game builds and automated testing.",
+            "protocol": "tcp",
+            "port": 8080
+          }
+        ],
+        "domains": [
+          "gitlab.gamedev.university.edu",
+          "ci.gamedev.university.edu"
+        ],
+        "owner": "Randy Allen"
+      },
+      {
+        "id": 31302,
+        "ip": "10.0.41.12",
+        "type": "PC",
+        "services": [
+          {
+            "id": 31203,
+            "name": "Adobe Photoshop",
+            "description": "Graphics editing service for asset creation.",
+            "protocol": "tcp",
+            "port": 30777
+          }
+        ],
+        "domains": [],
+        "owner": "Frances Cruz"
+      },
+      {
+        "id": 31303,
+        "ip": "10.0.41.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ishmael Reyes"
+      },
+      {
+        "id": 31304,
+        "ip": "10.0.41.14",
+        "type": "PC",
+        "services": [
+          {
+            "id": 31204,
+            "name": "Blender Render Node",
+            "description": "Remote Blender rendering for 3D assets.",
+            "protocol": "tcp",
+            "port": 30800
+          }
+        ],
+        "domains": [],
+        "owner": "Cameron Hudson"
+      },
+      {
+        "id": 31305,
+        "ip": "10.0.41.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Kent Gonzales"
+      },
+      {
+        "id": 31306,
+        "ip": "10.0.41.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Griffin Cortez"
+      },
+      {
+        "id": 31307,
+        "ip": "10.0.41.17",
+        "type": "PC",
+        "services": [
+          {
+            "id": 31205,
+            "name": "FMOD Studio",
+            "description": "Audio middleware for designing adaptive game soundtracks.",
+            "protocol": "tcp",
+            "port": 31111
+          }
+        ],
+        "domains": [],
+        "owner": "Susie Gomez"
+      },
+      {
+        "id": 31308,
+        "ip": "10.0.41.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Irma Peterson"
+      },
+      {
+        "id": 31309,
+        "ip": "10.0.41.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jeremiah Chavez"
+      },
+      {
+        "id": 31310,
+        "ip": "10.0.41.20",
+        "type": "Server",
+        "services": [
+          {
+            "id": 31206,
+            "name": "Unreal Build Server",
+            "description": "Remote build system for Unreal Engine projects.",
+            "protocol": "tcp",
+            "port": 33333
+          }
+        ],
+        "domains": [
+          "build.unreal.gamedev.university.edu"
+        ],
+        "owner": "Priscilla Alvarez"
+      },
+      {
+        "id": 31311,
+        "ip": "10.0.41.21",
+        "type": "PC",
+        "services": [
+          {
+            "id": 31207,
+            "name": "Substance Painter Server",
+            "description": "Material creation and management.",
+            "protocol": "tcp",
+            "port": 32000
+          }
+        ],
+        "domains": [],
+        "owner": "Oswald Lucas"
+      },
+      {
+        "id": 31312,
+        "ip": "10.0.41.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Luke Brewer"
+      },
+      {
+        "id": 31313,
+        "ip": "10.0.41.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Mildred Andrews"
+      },
+      {
+        "id": 31314,
+        "ip": "10.0.41.24",
+        "type": "PC",
+        "services": [
+          {
+            "id": 31208,
+            "name": "Version Control Mirror",
+            "description": "Personal backup server for repository mirroring.",
+            "protocol": "tcp",
+            "port": 34123
+          }
+        ],
+        "domains": [],
+        "owner": "Dominic Robinson"
+      },
+      {
+        "id": 31315,
+        "ip": "10.0.41.25",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 31209,
+            "name": "VR Lab Kiosk Control",
+            "description": "IoT touchscreen controller for VR headset checkouts.",
+            "protocol": "tcp",
+            "port": 35000
+          }
+        ],
+        "domains": [
+          "vr-lab.gamedev.university.edu"
+        ],
+        "owner": "Kirsten Chapman"
+      },
+      {
+        "id": 31316,
+        "ip": "10.0.41.26",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 31210,
+            "name": "Smart Whiteboard API",
+            "description": "Digital board for collaborative visual design.",
+            "protocol": "tcp",
+            "port": 35500
+          }
+        ],
+        "domains": [],
+        "owner": "Camilla Vega"
+      },
+      {
+        "id": 31317,
+        "ip": "10.0.41.27",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Victor Bowman"
+      },
+      {
+        "id": 31318,
+        "ip": "10.0.41.28",
+        "type": "Server",
+        "services": [
+          {
+            "id": 31211,
+            "name": "Asset Server",
+            "description": "Central storage for game models, textures, and audio files.",
+            "protocol": "tcp",
+            "port": 40000
+          }
+        ],
+        "domains": [
+          "assets.gamedev.university.edu"
+        ],
+        "owner": "Edward Cruz"
+      },
+      {
+        "id": 31319,
+        "ip": "10.0.41.29",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 31212,
+            "name": "Motion Capture Node",
+            "description": "Sensor node sending real-time mocap data to animation team.",
+            "protocol": "udp",
+            "port": 42000
+          }
+        ],
+        "domains": [],
+        "owner": "Dallas Austin"
+      }
+    ],
+    "network_prefix": "10.0.41.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 31100,
+      "name": "Garrett Moran",
+      "roles": [
+        {
+          "name": "Lead Game Programmer",
+          "description": "Responsible for architecting game systems and mentoring junior developers."
+        }
+      ]
+    },
+    {
+      "id": 31101,
+      "name": "Randy Allen",
+      "roles": [
+        {
+          "name": "Network Admin & DevOps Lead",
+          "description": "Manages network, automation pipelines, and ensures uptime of collaboration services for the subnet."
+        }
+      ]
+    },
+    {
+      "id": 31102,
+      "name": "Frances Cruz",
+      "roles": [
+        {
+          "name": "Lead Concept Artist",
+          "description": "Creates conceptual art and assets to guide the art direction of game projects."
+        }
+      ]
+    },
+    {
+      "id": 31103,
+      "name": "Ishmael Reyes",
+      "roles": [
+        {
+          "name": "UI/UX Designer",
+          "description": "Designs intuitive user interfaces and player experience workflows for games."
+        }
+      ]
+    },
+    {
+      "id": 31104,
+      "name": "Cameron Hudson",
+      "roles": [
+        {
+          "name": "3D Technical Artist",
+          "description": "Responsible for integrating 3D assets and optimizing rendering pipelines."
+        }
+      ]
+    },
+    {
+      "id": 31105,
+      "name": "Kent Gonzales",
+      "roles": [
+        {
+          "name": "Gameplay Programmer",
+          "description": "Implements core gameplay mechanics and prototypes experimental features."
+        }
+      ]
+    },
+    {
+      "id": 31106,
+      "name": "Griffin Cortez",
+      "roles": [
+        {
+          "name": "QA Tester",
+          "description": "Performs hands-on testing and reports bugs during game development cycles."
+        }
+      ]
+    },
+    {
+      "id": 31107,
+      "name": "Susie Gomez",
+      "roles": [
+        {
+          "name": "Audio Designer",
+          "description": "Creates and integrates sound effects and music into projects."
+        }
+      ]
+    },
+    {
+      "id": 31108,
+      "name": "Irma Peterson",
+      "roles": [
+        {
+          "name": "Gameplay Designer",
+          "description": "Balances game systems and tunes player experiences."
+        }
+      ]
+    },
+    {
+      "id": 31109,
+      "name": "Jeremiah Chavez",
+      "roles": [
+        {
+          "name": "Game Narrative Writer",
+          "description": "Crafts storylines, dialogues, and in-game lore."
+        }
+      ]
+    },
+    {
+      "id": 31110,
+      "name": "Priscilla Alvarez",
+      "roles": [
+        {
+          "name": "Unreal Engine Specialist",
+          "description": "Oversees Unreal Engine build systems and assists with technical support."
+        }
+      ]
+    },
+    {
+      "id": 31111,
+      "name": "Oswald Lucas",
+      "roles": [
+        {
+          "name": "Materials & VFX Artist",
+          "description": "Develops advanced materials and special effects for game assets."
+        }
+      ]
+    },
+    {
+      "id": 31112,
+      "name": "Luke Brewer",
+      "roles": [
+        {
+          "name": "Animation Lead",
+          "description": "Supervises character and mechanical animations."
+        }
+      ]
+    },
+    {
+      "id": 31113,
+      "name": "Mildred Andrews",
+      "roles": [
+        {
+          "name": "Level Designer",
+          "description": "Designs, builds, and scripts game levels and environments."
+        }
+      ]
+    },
+    {
+      "id": 31114,
+      "name": "Dominic Robinson",
+      "roles": [
+        {
+          "name": "Backup Technician",
+          "description": "Handles network backup schedules and personal repository mirroring."
+        }
+      ]
+    },
+    {
+      "id": 31115,
+      "name": "Kirsten Chapman",
+      "roles": [
+        {
+          "name": "VR Lab Supervisor",
+          "description": "Responsible for the management and technical operation of the VR lab's equipment."
+        }
+      ]
+    },
+    {
+      "id": 31116,
+      "name": "Camilla Vega",
+      "roles": [
+        {
+          "name": "Collaboration Tools Facilitator",
+          "description": "Enables digital collaboration on design projects, manages visual ideation spaces."
+        }
+      ]
+    },
+    {
+      "id": 31117,
+      "name": "Victor Bowman",
+      "roles": [
+        {
+          "name": "Networked Gameplay Programmer",
+          "description": "Develops multiplayer features and manages networking code."
+        }
+      ]
+    },
+    {
+      "id": 31118,
+      "name": "Edward Cruz",
+      "roles": [
+        {
+          "name": "Asset Manager",
+          "description": "Curates, organizes, and distributes digital assets across game teams."
+        }
+      ]
+    },
+    {
+      "id": 31119,
+      "name": "Dallas Austin",
+      "roles": [
+        {
+          "name": "Animation Capture Specialist",
+          "description": "Maintains and operates motion capture and animation recording systems."
+        }
+      ]
+    }
+  ]
+}

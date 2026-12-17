@@ -1,0 +1,477 @@
+{
+  "subnet": {
+    "name": "Multimedia Production",
+    "description": "This subnet supports the university's multimedia production facilities, providing access to video editing software, audio recording studios, and collaboration platforms for content creation.",
+    "administrated_by": "Gus Yang",
+    "devices": [
+      {
+        "id": 39300,
+        "ip": "10.0.49.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 39200,
+            "name": "DaVinci Resolve",
+            "description": "Professional color grading and video editing software for student projects.",
+            "protocol": "tcp",
+            "port": 18100
+          }
+        ],
+        "domains": [],
+        "owner": "Basil Carrillo"
+      },
+      {
+        "id": 39301,
+        "ip": "10.0.49.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Hope Andrews"
+      },
+      {
+        "id": 39302,
+        "ip": "10.0.49.12",
+        "type": "PC",
+        "services": [
+          {
+            "id": 39201,
+            "name": "Adobe Premiere Pro",
+            "description": "Editing station running licensed Adobe Premiere for staff and students.",
+            "protocol": "tcp",
+            "port": 22100
+          }
+        ],
+        "domains": [],
+        "owner": "Joanne Rojas"
+      },
+      {
+        "id": 39303,
+        "ip": "10.0.49.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lillian Gibson"
+      },
+      {
+        "id": 39304,
+        "ip": "10.0.49.14",
+        "type": "Server",
+        "services": [
+          {
+            "id": 39202,
+            "name": "Collab Studio",
+            "description": "Team collaboration and shared project management platform for multimedia projects.",
+            "protocol": "https",
+            "port": 443
+          },
+          {
+            "id": 39203,
+            "name": "FTP Media Transfer",
+            "description": "High-speed FTP server for media file transfers.",
+            "protocol": "ftp",
+            "port": 21
+          }
+        ],
+        "domains": [
+          "collab.multimedia.university.edu",
+          "mediaftp.multimedia.university.edu"
+        ],
+        "owner": "Gus Yang"
+      },
+      {
+        "id": 39305,
+        "ip": "10.0.49.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Kellie Delgado"
+      },
+      {
+        "id": 39306,
+        "ip": "10.0.49.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Aaron Stewart"
+      },
+      {
+        "id": 39307,
+        "ip": "10.0.49.17",
+        "type": "Server",
+        "services": [
+          {
+            "id": 39204,
+            "name": "Audio Library Server",
+            "description": "Hosts shared sound effects and music tracks for multimedia projects.",
+            "protocol": "http",
+            "port": 8080
+          }
+        ],
+        "domains": [
+          "audiolib.multimedia.university.edu"
+        ],
+        "owner": "Michael Miranda"
+      },
+      {
+        "id": 39308,
+        "ip": "10.0.49.18",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 39205,
+            "name": "Lighting Controller",
+            "description": "IoT unit manages studio lighting scenes remotely.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Ira Munoz"
+      },
+      {
+        "id": 39309,
+        "ip": "10.0.49.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Faye Reid"
+      },
+      {
+        "id": 39310,
+        "ip": "10.0.49.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Camilla Palmer"
+      },
+      {
+        "id": 39311,
+        "ip": "10.0.49.21",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 39206,
+            "name": "Camera Controller",
+            "description": "IoT service for PTZ (Pan-Tilt-Zoom) video equipment in studio.",
+            "protocol": "rtsp",
+            "port": 554
+          }
+        ],
+        "domains": [],
+        "owner": "Joey Gomez"
+      },
+      {
+        "id": 39312,
+        "ip": "10.0.49.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Leo Hernandez"
+      },
+      {
+        "id": 39313,
+        "ip": "10.0.49.23",
+        "type": "PC",
+        "services": [
+          {
+            "id": 39207,
+            "name": "Podcast Workstation",
+            "description": "Audio recording and editing suite optimized for podcast production.",
+            "protocol": "smb",
+            "port": 445
+          }
+        ],
+        "domains": [],
+        "owner": "Yasmine Contreras"
+      },
+      {
+        "id": 39314,
+        "ip": "10.0.49.24",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Rudy Kelly"
+      },
+      {
+        "id": 39315,
+        "ip": "10.0.49.25",
+        "type": "Server",
+        "services": [
+          {
+            "id": 39208,
+            "name": "Render Farm Node",
+            "description": "Distributed node for batch video and CGI rendering jobs.",
+            "protocol": "rpc",
+            "port": 5001
+          }
+        ],
+        "domains": [
+          "renderfarm.multimedia.university.edu"
+        ],
+        "owner": "Willie Medina"
+      },
+      {
+        "id": 39316,
+        "ip": "10.0.49.26",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 39209,
+            "name": "Environmental Sensor",
+            "description": "IoT device for monitoring temperature and humidity in studio.",
+            "protocol": "mqtt",
+            "port": 1884
+          }
+        ],
+        "domains": [],
+        "owner": "Nathaniel Watts"
+      },
+      {
+        "id": 39317,
+        "ip": "10.0.49.27",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Phyllis Ramirez"
+      },
+      {
+        "id": 39318,
+        "ip": "10.0.49.28",
+        "type": "Server",
+        "services": [
+          {
+            "id": 39210,
+            "name": "Asset Management Server",
+            "description": "Centralized server for storing and indexing digital media assets.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "assets.multimedia.university.edu"
+        ],
+        "owner": "Elizabeth Mejia"
+      },
+      {
+        "id": 39319,
+        "ip": "10.0.49.29",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 39211,
+            "name": "Studio Schedule Display",
+            "description": "IoT device displays real-time studio bookings and schedules.",
+            "protocol": "http",
+            "port": 8090
+          }
+        ],
+        "domains": [],
+        "owner": "Isabelle Campbell"
+      }
+    ],
+    "network_prefix": "10.0.49.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 39100,
+      "name": "Basil Carrillo",
+      "roles": [
+        {
+          "name": "Senior Video Editor",
+          "description": "Supervises all student video editing activities and oversees output quality."
+        }
+      ]
+    },
+    {
+      "id": 39101,
+      "name": "Hope Andrews",
+      "roles": [
+        {
+          "name": "Animation Specialist",
+          "description": "Creates and supervises digital animations for university projects."
+        }
+      ]
+    },
+    {
+      "id": 39102,
+      "name": "Joanne Rojas",
+      "roles": [
+        {
+          "name": "Media Technology Lead",
+          "description": "Coordinates technical resources for the production studio."
+        }
+      ]
+    },
+    {
+      "id": 39103,
+      "name": "Lillian Gibson",
+      "roles": [
+        {
+          "name": "Video Editor",
+          "description": "Edits student films and supports post-production workflows."
+        }
+      ]
+    },
+    {
+      "id": 39104,
+      "name": "Gus Yang",
+      "roles": [
+        {
+          "name": "Network Administrator",
+          "description": "Manages network and server infrastructure for multimedia production."
+        }
+      ]
+    },
+    {
+      "id": 39105,
+      "name": "Kellie Delgado",
+      "roles": [
+        {
+          "name": "Visual Effects Artist",
+          "description": "Designs and integrates VFX into video projects."
+        }
+      ]
+    },
+    {
+      "id": 39106,
+      "name": "Aaron Stewart",
+      "roles": [
+        {
+          "name": "Media Production Student",
+          "description": "Assists with studio projects and operates editing software."
+        }
+      ]
+    },
+    {
+      "id": 39107,
+      "name": "Michael Miranda",
+      "roles": [
+        {
+          "name": "Audio Engineer",
+          "description": "Oversees sound recording, mixing, and management in the studio."
+        }
+      ]
+    },
+    {
+      "id": 39108,
+      "name": "Ira Munoz",
+      "roles": [
+        {
+          "name": "Lighting Technician",
+          "description": "Configures and manages studio lighting systems."
+        }
+      ]
+    },
+    {
+      "id": 39109,
+      "name": "Faye Reid",
+      "roles": [
+        {
+          "name": "Scriptwriter",
+          "description": "Develops scripts and storyboards for multimedia projects."
+        }
+      ]
+    },
+    {
+      "id": 39110,
+      "name": "Camilla Palmer",
+      "roles": [
+        {
+          "name": "Assistant Editor",
+          "description": "Supports senior editors with rough cuts and editing tasks."
+        }
+      ]
+    },
+    {
+      "id": 39111,
+      "name": "Joey Gomez",
+      "roles": [
+        {
+          "name": "Camera Operator",
+          "description": "Manages video equipment and controls remote studio cameras."
+        }
+      ]
+    },
+    {
+      "id": 39112,
+      "name": "Leo Hernandez",
+      "roles": [
+        {
+          "name": "Junior Video Editor",
+          "description": "Edits student video footage and assists with compiling final cuts."
+        }
+      ]
+    },
+    {
+      "id": 39113,
+      "name": "Yasmine Contreras",
+      "roles": [
+        {
+          "name": "Podcast Host",
+          "description": "Leads the production and recording of university podcasts."
+        }
+      ]
+    },
+    {
+      "id": 39114,
+      "name": "Rudy Kelly",
+      "roles": [
+        {
+          "name": "Sound Designer",
+          "description": "Creates custom soundscapes for audiovisual content."
+        }
+      ]
+    },
+    {
+      "id": 39115,
+      "name": "Willie Medina",
+      "roles": [
+        {
+          "name": "Technical Director",
+          "description": "Oversees technical operations and manages the rendering infrastructure."
+        }
+      ]
+    },
+    {
+      "id": 39116,
+      "name": "Nathaniel Watts",
+      "roles": [
+        {
+          "name": "Studio Facilities Coordinator",
+          "description": "Maintains studio environments including climate and equipment condition monitoring."
+        }
+      ]
+    },
+    {
+      "id": 39117,
+      "name": "Phyllis Ramirez",
+      "roles": [
+        {
+          "name": "Project Coordinator",
+          "description": "Schedules and coordinates multimedia production timelines and deadlines."
+        }
+      ]
+    },
+    {
+      "id": 39118,
+      "name": "Elizabeth Mejia",
+      "roles": [
+        {
+          "name": "Digital Asset Manager",
+          "description": "Maintains the university's multimedia asset archive."
+        }
+      ]
+    },
+    {
+      "id": 39119,
+      "name": "Isabelle Campbell",
+      "roles": [
+        {
+          "name": "Operations Assistant",
+          "description": "Manages digital signage and keeps staff informed of studio bookings."
+        }
+      ]
+    }
+  ]
+}

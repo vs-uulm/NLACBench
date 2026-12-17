@@ -1,0 +1,469 @@
+{
+  "subnet": {
+    "name": "Public Policy Research",
+    "description": "This subnet supports public policy research, providing access to data analysis tools, collaboration platforms, and resources for policy development.",
+    "administrated_by": "Kelli Schneider",
+    "devices": [
+      {
+        "id": 32300,
+        "ip": "10.0.42.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 32200,
+            "name": "RStudio Server",
+            "description": "Web-based data analysis environment for policy research.",
+            "protocol": "tcp",
+            "port": 8787
+          }
+        ],
+        "domains": [
+          "rstudio.policy.university.edu"
+        ],
+        "owner": "Dustin Ferguson"
+      },
+      {
+        "id": 32301,
+        "ip": "10.0.42.11",
+        "type": "Server",
+        "services": [
+          {
+            "id": 32201,
+            "name": "Collaboration Portal",
+            "description": "Web portal for team communication, document sharing, and scheduling.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "collab.policy.university.edu"
+        ],
+        "owner": "Kelli Schneider"
+      },
+      {
+        "id": 32302,
+        "ip": "10.0.42.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Karl Parks"
+      },
+      {
+        "id": 32303,
+        "ip": "10.0.42.13",
+        "type": "PC",
+        "services": [
+          {
+            "id": 32202,
+            "name": "Remote Desktop",
+            "description": "Remote access for analysis and policy simulation.",
+            "protocol": "rdp",
+            "port": 3389
+          }
+        ],
+        "domains": [],
+        "owner": "Dennis Harris"
+      },
+      {
+        "id": 32304,
+        "ip": "10.0.42.14",
+        "type": "Server",
+        "services": [
+          {
+            "id": 32203,
+            "name": "Data Visualization Service",
+            "description": "Service for creating interactive public policy visualizations.",
+            "protocol": "http",
+            "port": 8000
+          }
+        ],
+        "domains": [
+          "viz.policy.university.edu"
+        ],
+        "owner": "Kurt Sutton"
+      },
+      {
+        "id": 32305,
+        "ip": "10.0.42.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Aloysius Fowler"
+      },
+      {
+        "id": 32306,
+        "ip": "10.0.42.16",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 32204,
+            "name": "Conference Room Scheduler",
+            "description": "Automated scheduling and access management for policy lab conference rooms.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Zachary Horton"
+      },
+      {
+        "id": 32307,
+        "ip": "10.0.42.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Holly Turner"
+      },
+      {
+        "id": 32308,
+        "ip": "10.0.42.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Willie Perez"
+      },
+      {
+        "id": 32309,
+        "ip": "10.0.42.19",
+        "type": "Server",
+        "services": [
+          {
+            "id": 32205,
+            "name": "Survey Platform",
+            "description": "Platform to distribute and collect responses from policy-related surveys.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "survey.policy.university.edu"
+        ],
+        "owner": "Elliott Mitchell"
+      },
+      {
+        "id": 32310,
+        "ip": "10.0.42.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ingrid Hale"
+      },
+      {
+        "id": 32311,
+        "ip": "10.0.42.21",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 32206,
+            "name": "Smart Display",
+            "description": "Displays rotating dashboards of policy indicators in office lobby.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Sheila Baker"
+      },
+      {
+        "id": 32312,
+        "ip": "10.0.42.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jean Duncan"
+      },
+      {
+        "id": 32313,
+        "ip": "10.0.42.23",
+        "type": "Server",
+        "services": [
+          {
+            "id": 32207,
+            "name": "Public Policy Publication Archive",
+            "description": "Repository for research papers and policy publications.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "archive.policy.university.edu"
+        ],
+        "owner": "Jocelyn Gilbert"
+      },
+      {
+        "id": 32314,
+        "ip": "10.0.42.24",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Annabell Bates"
+      },
+      {
+        "id": 32315,
+        "ip": "10.0.42.25",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Peggy Nichols"
+      },
+      {
+        "id": 32316,
+        "ip": "10.0.42.26",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 32208,
+            "name": "Occupancy Sensor",
+            "description": "Monitors office space usage for policy workspace optimization.",
+            "protocol": "coap",
+            "port": 5683
+          }
+        ],
+        "domains": [],
+        "owner": "Travis Peters"
+      },
+      {
+        "id": 32317,
+        "ip": "10.0.42.27",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Josephine Bell"
+      },
+      {
+        "id": 32318,
+        "ip": "10.0.42.28",
+        "type": "PC",
+        "services": [
+          {
+            "id": 32209,
+            "name": "GIS Mapping Service",
+            "description": "Geospatial analysis tool for mapping policy impacts.",
+            "protocol": "http",
+            "port": 8090
+          }
+        ],
+        "domains": [
+          "gis.policy.university.edu"
+        ],
+        "owner": "Dylan Santiago"
+      },
+      {
+        "id": 32319,
+        "ip": "10.0.42.29",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Shane Ross"
+      }
+    ],
+    "network_prefix": "10.0.42.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 32100,
+      "name": "Dustin Ferguson",
+      "roles": [
+        {
+          "name": "Senior Policy Data Analyst",
+          "description": "Leads quantitative research and manages data analysis tools."
+        }
+      ]
+    },
+    {
+      "id": 32101,
+      "name": "Kelli Schneider",
+      "roles": [
+        {
+          "name": "Network Administrator",
+          "description": "Manages and secures networking infrastructure for the policy research team."
+        },
+        {
+          "name": "Research Group Coordinator",
+          "description": "Coordinates collaborative projects among policy researchers."
+        }
+      ]
+    },
+    {
+      "id": 32102,
+      "name": "Karl Parks",
+      "roles": [
+        {
+          "name": "Junior Policy Analyst",
+          "description": "Assists in policy studies, literature reviews, and preliminary data analysis."
+        }
+      ]
+    },
+    {
+      "id": 32103,
+      "name": "Dennis Harris",
+      "roles": [
+        {
+          "name": "Policy Simulation Specialist",
+          "description": "Performs computational modeling and scenario simulation for policy impact."
+        }
+      ]
+    },
+    {
+      "id": 32104,
+      "name": "Kurt Sutton",
+      "roles": [
+        {
+          "name": "Visualization Engineer",
+          "description": "Designs interactive dashboards and visualizations for policy results."
+        }
+      ]
+    },
+    {
+      "id": 32105,
+      "name": "Aloysius Fowler",
+      "roles": [
+        {
+          "name": "Policy Research Fellow",
+          "description": "Contributes to grant-funded public policy projects and community outreach."
+        }
+      ]
+    },
+    {
+      "id": 32106,
+      "name": "Zachary Horton",
+      "roles": [
+        {
+          "name": "Facilities Management Technician",
+          "description": "Manages IoT devices that support policy research environments."
+        }
+      ]
+    },
+    {
+      "id": 32107,
+      "name": "Holly Turner",
+      "roles": [
+        {
+          "name": "Graduate Research Assistant",
+          "description": "Supports data collection and assists in collaborative research tasks."
+        }
+      ]
+    },
+    {
+      "id": 32108,
+      "name": "Willie Perez",
+      "roles": [
+        {
+          "name": "Public Policy Outreach Specialist",
+          "description": "Coordinates engagement efforts and helps disseminate research results."
+        }
+      ]
+    },
+    {
+      "id": 32109,
+      "name": "Elliott Mitchell",
+      "roles": [
+        {
+          "name": "Survey Methodologist",
+          "description": "Designs, implements, and analyzes surveys for policy projects."
+        }
+      ]
+    },
+    {
+      "id": 32110,
+      "name": "Ingrid Hale",
+      "roles": [
+        {
+          "name": "Undergraduate Policy Intern",
+          "description": "Assists with project documentation and initial data entry."
+        }
+      ]
+    },
+    {
+      "id": 32111,
+      "name": "Sheila Baker",
+      "roles": [
+        {
+          "name": "Outreach Display Coordinator",
+          "description": "Operates smart displays to share key research data with visitors."
+        }
+      ]
+    },
+    {
+      "id": 32112,
+      "name": "Jean Duncan",
+      "roles": [
+        {
+          "name": "Library and Archive Liaison",
+          "description": "Manages digital archives and supports access to policy publications."
+        }
+      ]
+    },
+    {
+      "id": 32113,
+      "name": "Jocelyn Gilbert",
+      "roles": [
+        {
+          "name": "Publications Repository Administrator",
+          "description": "Handles digital repository and ensures open access to research papers."
+        }
+      ]
+    },
+    {
+      "id": 32114,
+      "name": "Annabell Bates",
+      "roles": [
+        {
+          "name": "Visiting Policy Scholar",
+          "description": "Conducts comparative research on international policy topics."
+        }
+      ]
+    },
+    {
+      "id": 32115,
+      "name": "Peggy Nichols",
+      "roles": [
+        {
+          "name": "Administrative Assistant",
+          "description": "Handles bookings, records, and supports the policy research team."
+        }
+      ]
+    },
+    {
+      "id": 32116,
+      "name": "Travis Peters",
+      "roles": [
+        {
+          "name": "IoT Integration Specialist",
+          "description": "Maintains and configures IoT-driven workspace optimization."
+        }
+      ]
+    },
+    {
+      "id": 32117,
+      "name": "Josephine Bell",
+      "roles": [
+        {
+          "name": "Research Ethics Advisor",
+          "description": "Oversees data usage, privacy, and research ethics compliance."
+        }
+      ]
+    },
+    {
+      "id": 32118,
+      "name": "Dylan Santiago",
+      "roles": [
+        {
+          "name": "Geospatial Data Analyst",
+          "description": "Performs spatial data analysis for policy impact and urban topics."
+        }
+      ]
+    },
+    {
+      "id": 32119,
+      "name": "Shane Ross",
+      "roles": [
+        {
+          "name": "Policy Communication Officer",
+          "description": "Drafts briefs, reports, and delivers policy communications to stakeholders."
+        }
+      ]
+    }
+  ]
+}

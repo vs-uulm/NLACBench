@@ -1,0 +1,479 @@
+{
+  "subnet": {
+    "name": "Digital Humanities",
+    "description": "A subnet dedicated to digital humanities research, providing access to digital tools, collaboration platforms, and resources for interdisciplinary projects.",
+    "administrated_by": "Gabriella Bowman",
+    "devices": [
+      {
+        "id": 35300,
+        "ip": "10.0.45.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 35200,
+            "name": "Research Data Organizer",
+            "description": "Desktop software that helps catalog, store, and annotate primary research sources.",
+            "protocol": "http",
+            "port": 8000
+          }
+        ],
+        "domains": [],
+        "owner": "Gabriella Bowman"
+      },
+      {
+        "id": 35301,
+        "ip": "10.0.45.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lance Holmes"
+      },
+      {
+        "id": 35302,
+        "ip": "10.0.45.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ian Aguilar"
+      },
+      {
+        "id": 35303,
+        "ip": "10.0.45.13",
+        "type": "PC",
+        "services": [
+          {
+            "id": 35201,
+            "name": "Linguistic Annotation Service",
+            "description": "A web application for collaborative annotation and markup of text data.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "annote.dighum.university.edu"
+        ],
+        "owner": "Gail Le"
+      },
+      {
+        "id": 35304,
+        "ip": "10.0.45.14",
+        "type": "PC",
+        "services": [
+          {
+            "id": 35202,
+            "name": "Digital Archives Viewer",
+            "description": "Service for browsing scanned historical manuscripts and archives.",
+            "protocol": "http",
+            "port": 9000
+          }
+        ],
+        "domains": [
+          "archives.dighum.university.edu"
+        ],
+        "owner": "Grace Mills"
+      },
+      {
+        "id": 35305,
+        "ip": "10.0.45.15",
+        "type": "Server",
+        "services": [
+          {
+            "id": 35203,
+            "name": "Text Mining API",
+            "description": "RESTful API for text analysis, keyword extraction, and sentiment analysis.",
+            "protocol": "https",
+            "port": 9443
+          }
+        ],
+        "domains": [
+          "textmining.dighum.university.edu"
+        ],
+        "owner": "Raymond Mitchell"
+      },
+      {
+        "id": 35306,
+        "ip": "10.0.45.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Rose Rodriguez"
+      },
+      {
+        "id": 35307,
+        "ip": "10.0.45.17",
+        "type": "Server",
+        "services": [
+          {
+            "id": 35204,
+            "name": "Omeka Digital Exhibit",
+            "description": "Content management system for creating and showcasing digital collections and exhibits.",
+            "protocol": "http",
+            "port": 8081
+          }
+        ],
+        "domains": [
+          "omeka.dighum.university.edu"
+        ],
+        "owner": "Geraldine Olson"
+      },
+      {
+        "id": 35308,
+        "ip": "10.0.45.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Elijah Palmer"
+      },
+      {
+        "id": 35309,
+        "ip": "10.0.45.19",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 35205,
+            "name": "Environmental Sensor",
+            "description": "Sensor node in the archive room monitoring temperature and humidity for preservation studies.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Glen Howell"
+      },
+      {
+        "id": 35310,
+        "ip": "10.0.45.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Kirk Collins"
+      },
+      {
+        "id": 35311,
+        "ip": "10.0.45.21",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Louise Patterson"
+      },
+      {
+        "id": 35312,
+        "ip": "10.0.45.22",
+        "type": "Server",
+        "services": [
+          {
+            "id": 35206,
+            "name": "Digital Humanities Wiki",
+            "description": "Collaborative wiki for methodology guides, research protocols, and community knowledge.",
+            "protocol": "https",
+            "port": 8444
+          }
+        ],
+        "domains": [
+          "wiki.dighum.university.edu"
+        ],
+        "owner": "Thomas Howell"
+      },
+      {
+        "id": 35313,
+        "ip": "10.0.45.23",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 35207,
+            "name": "Interactive Display Board",
+            "description": "A smart board in the digital collaboration room for displaying projects and schedules.",
+            "protocol": "http",
+            "port": 7070
+          }
+        ],
+        "domains": [],
+        "owner": "Elisabeth Simmons"
+      },
+      {
+        "id": 35314,
+        "ip": "10.0.45.24",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lola Rose"
+      },
+      {
+        "id": 35315,
+        "ip": "10.0.45.25",
+        "type": "Server",
+        "services": [
+          {
+            "id": 35208,
+            "name": "Project Collaboration Platform",
+            "description": "Platform for project management, task tracking, and interdisciplinary team forums.",
+            "protocol": "https",
+            "port": 8445
+          }
+        ],
+        "domains": [
+          "projects.dighum.university.edu"
+        ],
+        "owner": "Deborah Chavez"
+      },
+      {
+        "id": 35316,
+        "ip": "10.0.45.26",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 35209,
+            "name": "Smart Badge Reader",
+            "description": "Records attendance and tracks access to secure storage for digital equipment.",
+            "protocol": "http",
+            "port": 5000
+          }
+        ],
+        "domains": [],
+        "owner": "Evelyn Gonzalez"
+      },
+      {
+        "id": 35317,
+        "ip": "10.0.45.27",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Theodore Wagner"
+      },
+      {
+        "id": 35318,
+        "ip": "10.0.45.28",
+        "type": "PC",
+        "services": [
+          {
+            "id": 35210,
+            "name": "Visualization Toolkit",
+            "description": "Visualization service for timelines, relationship networks, and spatial data relevant to digital humanities projects.",
+            "protocol": "http",
+            "port": 8500
+          }
+        ],
+        "domains": [
+          "viz.dighum.university.edu"
+        ],
+        "owner": "Isabel Hail"
+      },
+      {
+        "id": 35319,
+        "ip": "10.0.45.29",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Justine Arnold"
+      }
+    ],
+    "network_prefix": "10.0.45.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 35100,
+      "name": "Gabriella Bowman",
+      "roles": [
+        {
+          "name": "Subnet Administrator",
+          "description": "Manages the Digital Humanities subnet and oversees device security and access."
+        },
+        {
+          "name": "Digital Humanities Lead Researcher",
+          "description": "Coordinates interdisciplinary research projects and oversees infrastructure requirements."
+        }
+      ]
+    },
+    {
+      "id": 35101,
+      "name": "Lance Holmes",
+      "roles": [
+        {
+          "name": "Graduate Student",
+          "description": "Working on integrating AI for historical text analysis."
+        }
+      ]
+    },
+    {
+      "id": 35102,
+      "name": "Ian Aguilar",
+      "roles": [
+        {
+          "name": "Junior Researcher",
+          "description": "Assistant in data collection and digital markup for manuscripts."
+        }
+      ]
+    },
+    {
+      "id": 35103,
+      "name": "Gail Le",
+      "roles": [
+        {
+          "name": "Text Annotation Specialist",
+          "description": "Expert in semantic markup, annotation schema, and collaborative text projects."
+        }
+      ]
+    },
+    {
+      "id": 35104,
+      "name": "Grace Mills",
+      "roles": [
+        {
+          "name": "Digital Archivist",
+          "description": "Manages digital archive resources and ensures their long-term preservation."
+        }
+      ]
+    },
+    {
+      "id": 35105,
+      "name": "Raymond Mitchell",
+      "roles": [
+        {
+          "name": "Computational Linguist",
+          "description": "Develops and maintains text mining tools for research."
+        }
+      ]
+    },
+    {
+      "id": 35106,
+      "name": "Rose Rodriguez",
+      "roles": [
+        {
+          "name": "Undergraduate Research Assistant",
+          "description": "Supports humanities research and contributes to digital projects."
+        }
+      ]
+    },
+    {
+      "id": 35107,
+      "name": "Geraldine Olson",
+      "roles": [
+        {
+          "name": "Digital Exhibit Curator",
+          "description": "Designs and maintains online exhibits using Omeka and curates collections."
+        }
+      ]
+    },
+    {
+      "id": 35108,
+      "name": "Elijah Palmer",
+      "roles": [
+        {
+          "name": "Master\u2019s Student",
+          "description": "Focuses on metadata standards and research best practices."
+        }
+      ]
+    },
+    {
+      "id": 35109,
+      "name": "Glen Howell",
+      "roles": [
+        {
+          "name": "Preservation Engineer",
+          "description": "Monitors archival environment with IoT sensors for research infrastructure."
+        }
+      ]
+    },
+    {
+      "id": 35110,
+      "name": "Kirk Collins",
+      "roles": [
+        {
+          "name": "Oral History Project Coordinator",
+          "description": "Leads the oral history group and oversees ethical standards."
+        }
+      ]
+    },
+    {
+      "id": 35111,
+      "name": "Louise Patterson",
+      "roles": [
+        {
+          "name": "Postdoctoral Fellow",
+          "description": "Leads projects in digital storytelling and methodology innovation."
+        }
+      ]
+    },
+    {
+      "id": 35112,
+      "name": "Thomas Howell",
+      "roles": [
+        {
+          "name": "Community Knowledge Manager",
+          "description": "Maintains the digital humanities Wiki and ensures accuracy of content."
+        }
+      ]
+    },
+    {
+      "id": 35113,
+      "name": "Elisabeth Simmons",
+      "roles": [
+        {
+          "name": "Collaboration Room Coordinator",
+          "description": "Manages the smart interactive board and schedules group sessions."
+        }
+      ]
+    },
+    {
+      "id": 35114,
+      "name": "Lola Rose",
+      "roles": [
+        {
+          "name": "Digital Media Specialist",
+          "description": "Assists with digitization and media-related aspects of humanities projects."
+        }
+      ]
+    },
+    {
+      "id": 35115,
+      "name": "Deborah Chavez",
+      "roles": [
+        {
+          "name": "Project Manager",
+          "description": "Coordinates interdisciplinary projects using online collaboration tools."
+        }
+      ]
+    },
+    {
+      "id": 35116,
+      "name": "Evelyn Gonzalez",
+      "roles": [
+        {
+          "name": "Digital Security Analyst",
+          "description": "Maintains the smart badge system and tracks access data."
+        }
+      ]
+    },
+    {
+      "id": 35117,
+      "name": "Theodore Wagner",
+      "roles": [
+        {
+          "name": "Senior Researcher",
+          "description": "Leads visualization, data cleaning, and research methods for digital humanities."
+        }
+      ]
+    },
+    {
+      "id": 35118,
+      "name": "Isabel Hail",
+      "roles": [
+        {
+          "name": "Visualization Developer",
+          "description": "Develops interactive visualization tools for research insights."
+        }
+      ]
+    },
+    {
+      "id": 35119,
+      "name": "Justine Arnold",
+      "roles": [
+        {
+          "name": "Undergraduate Student",
+          "description": "Assists with data entry, event organization, and everyday IT tasks."
+        }
+      ]
+    }
+  ]
+}

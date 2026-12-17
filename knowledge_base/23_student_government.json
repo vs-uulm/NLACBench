@@ -1,0 +1,437 @@
+{
+  "subnet": {
+    "name": "Student Government",
+    "description": "A subnet for student government activities, providing communication tools, event planning resources, and collaboration platforms.",
+    "administrated_by": "Justine Sanders",
+    "devices": [
+      {
+        "id": 23300,
+        "ip": "10.0.33.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 23200,
+            "name": "Email Client",
+            "description": "Client for university-wide and intra-subnet email communication.",
+            "protocol": "smtp",
+            "port": 587
+          }
+        ],
+        "domains": [],
+        "owner": "Justine Sanders"
+      },
+      {
+        "id": 23301,
+        "ip": "10.0.33.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Garry Fuller"
+      },
+      {
+        "id": 23302,
+        "ip": "10.0.33.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Elvira Day"
+      },
+      {
+        "id": 23303,
+        "ip": "10.0.33.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Farrah Harris"
+      },
+      {
+        "id": 23304,
+        "ip": "10.0.33.14",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lindsey Hughes"
+      },
+      {
+        "id": 23305,
+        "ip": "10.0.33.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Yasmine Jacobs"
+      },
+      {
+        "id": 23306,
+        "ip": "10.0.33.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Harry Martinez"
+      },
+      {
+        "id": 23307,
+        "ip": "10.0.33.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Owen Banks"
+      },
+      {
+        "id": 23308,
+        "ip": "10.0.33.18",
+        "type": "PC",
+        "services": [
+          {
+            "id": 23201,
+            "name": "Voting Portal Service",
+            "description": "Manages secure voting for student government elections.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "vote.stugov.university.com"
+        ],
+        "owner": "Edgar Miranda"
+      },
+      {
+        "id": 23309,
+        "ip": "10.0.33.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Natalie Hernandez"
+      },
+      {
+        "id": 23310,
+        "ip": "10.0.33.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jim Fox"
+      },
+      {
+        "id": 23311,
+        "ip": "10.0.33.21",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Norma Park"
+      },
+      {
+        "id": 23312,
+        "ip": "10.0.33.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Diane Sandoval"
+      },
+      {
+        "id": 23313,
+        "ip": "10.0.33.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Geraldine Vasquez"
+      },
+      {
+        "id": 23314,
+        "ip": "10.0.33.24",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Maya Gray"
+      },
+      {
+        "id": 23315,
+        "ip": "10.0.33.25",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 23202,
+            "name": "Digital Noticeboard",
+            "description": "Displays live updates and announcements from student government.",
+            "protocol": "http",
+            "port": 8081
+          }
+        ],
+        "domains": [
+          "notice.stugov.university.com"
+        ],
+        "owner": "Floyd Robertson"
+      },
+      {
+        "id": 23316,
+        "ip": "10.0.33.26",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Kay Kelley"
+      },
+      {
+        "id": 23317,
+        "ip": "10.0.33.27",
+        "type": "Server",
+        "services": [
+          {
+            "id": 23203,
+            "name": "Event Planning Service",
+            "description": "Hosts a collaborative calendar and signup platform for student activities.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "events.stugov.university.com"
+        ],
+        "owner": "Irma Mitchell"
+      },
+      {
+        "id": 23318,
+        "ip": "10.0.33.28",
+        "type": "Server",
+        "services": [
+          {
+            "id": 23204,
+            "name": "File Share Service",
+            "description": "Central repository for important documents, minutes and resources.",
+            "protocol": "smb",
+            "port": 445
+          }
+        ],
+        "domains": [
+          "share.stugov.university.com"
+        ],
+        "owner": "Renee Boyd"
+      },
+      {
+        "id": 23319,
+        "ip": "10.0.33.29",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 23205,
+            "name": "Room Booking Sensor",
+            "description": "Detects and updates availability status for student government meeting rooms.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Steven Nelson"
+      }
+    ],
+    "network_prefix": "10.0.33.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 23100,
+      "name": "Justine Sanders",
+      "roles": [
+        {
+          "name": "Student Government President",
+          "description": "Oversees student government operations and chairs meetings."
+        },
+        {
+          "name": "Subnet Administrator",
+          "description": "Manages the Student Government subnet and IT resources."
+        }
+      ]
+    },
+    {
+      "id": 23101,
+      "name": "Garry Fuller",
+      "roles": [
+        {
+          "name": "Vice President",
+          "description": "Assists the president and leads special projects."
+        }
+      ]
+    },
+    {
+      "id": 23102,
+      "name": "Elvira Day",
+      "roles": [
+        {
+          "name": "Secretary",
+          "description": "Takes minutes for student government meetings and manages communications."
+        }
+      ]
+    },
+    {
+      "id": 23103,
+      "name": "Farrah Harris",
+      "roles": [
+        {
+          "name": "Treasurer",
+          "description": "Manages the student government budget and expenses."
+        }
+      ]
+    },
+    {
+      "id": 23104,
+      "name": "Lindsey Hughes",
+      "roles": [
+        {
+          "name": "Events Chair",
+          "description": "Coordinates planning and execution of student government events."
+        }
+      ]
+    },
+    {
+      "id": 23105,
+      "name": "Yasmine Jacobs",
+      "roles": [
+        {
+          "name": "Marketing Coordinator",
+          "description": "Promotes all student government events and initiatives."
+        }
+      ]
+    },
+    {
+      "id": 23106,
+      "name": "Harry Martinez",
+      "roles": [
+        {
+          "name": "Clubs Liaison",
+          "description": "Serves as the communication channel between student clubs and government."
+        }
+      ]
+    },
+    {
+      "id": 23107,
+      "name": "Owen Banks",
+      "roles": [
+        {
+          "name": "Technology Officer",
+          "description": "Provides technical support for student government IT infrastructure."
+        }
+      ]
+    },
+    {
+      "id": 23108,
+      "name": "Edgar Miranda",
+      "roles": [
+        {
+          "name": "Elections Commissioner",
+          "description": "Organizes student government elections and maintains voting integrity."
+        }
+      ]
+    },
+    {
+      "id": 23109,
+      "name": "Natalie Hernandez",
+      "roles": [
+        {
+          "name": "Inclusivity Coordinator",
+          "description": "Ensures student government activities are inclusive and accessible."
+        }
+      ]
+    },
+    {
+      "id": 23110,
+      "name": "Jim Fox",
+      "roles": [
+        {
+          "name": "Student Outreach Director",
+          "description": "Oversees initiatives for student engagement and feedback."
+        }
+      ]
+    },
+    {
+      "id": 23111,
+      "name": "Norma Park",
+      "roles": [
+        {
+          "name": "Environmental Initiatives Lead",
+          "description": "Coordinates sustainability-related student government projects."
+        }
+      ]
+    },
+    {
+      "id": 23112,
+      "name": "Diane Sandoval",
+      "roles": [
+        {
+          "name": "Volunteer Coordinator",
+          "description": "Manages and recruits student volunteers for events."
+        }
+      ]
+    },
+    {
+      "id": 23113,
+      "name": "Geraldine Vasquez",
+      "roles": [
+        {
+          "name": "Graduate Student Representative",
+          "description": "Advocates for graduate students within the student government."
+        }
+      ]
+    },
+    {
+      "id": 23114,
+      "name": "Maya Gray",
+      "roles": [
+        {
+          "name": "Undergraduate Student Representative",
+          "description": "Ensures undergraduate concerns are considered in government activities."
+        }
+      ]
+    },
+    {
+      "id": 23115,
+      "name": "Floyd Robertson",
+      "roles": [
+        {
+          "name": "Communications Lead",
+          "description": "Manages student government official announcements."
+        },
+        {
+          "name": "Noticeboard Operator",
+          "description": "Maintains the digital noticeboard service."
+        }
+      ]
+    },
+    {
+      "id": 23116,
+      "name": "Kay Kelley",
+      "roles": [
+        {
+          "name": "Committee Chair: Arts",
+          "description": "Leads initiatives and events related to arts and culture."
+        }
+      ]
+    },
+    {
+      "id": 23117,
+      "name": "Irma Mitchell",
+      "roles": [
+        {
+          "name": "Event IT Specialist",
+          "description": "Maintains the event planning platform and supports event tech needs."
+        }
+      ]
+    },
+    {
+      "id": 23118,
+      "name": "Renee Boyd",
+      "roles": [
+        {
+          "name": "Records Custodian",
+          "description": "Oversees sharing, archiving and safe-keeping of student government documents."
+        }
+      ]
+    },
+    {
+      "id": 23119,
+      "name": "Steven Nelson",
+      "roles": [
+        {
+          "name": "Facilities Manager",
+          "description": "Supervises the facilities and coordinates room bookings with IoT sensors."
+        }
+      ]
+    }
+  ]
+}

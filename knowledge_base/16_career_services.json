@@ -1,0 +1,489 @@
+{
+  "subnet": {
+    "name": "Career Services",
+    "description": "This subnet provides resources for career development, including job boards, resume workshops, and networking platforms for students and alumni.",
+    "administrated_by": "Muriel Bowman",
+    "devices": [
+      {
+        "id": 16300,
+        "ip": "10.0.26.4",
+        "type": "PC",
+        "services": [
+          {
+            "id": 16200,
+            "name": "Career Counseling Portal Access",
+            "description": "Direct access portal for students seeking counseling.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [],
+        "owner": "Simone Perry"
+      },
+      {
+        "id": 16301,
+        "ip": "10.0.26.5",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Elliott Tucker"
+      },
+      {
+        "id": 16302,
+        "ip": "10.0.26.6",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Augustine Hall"
+      },
+      {
+        "id": 16303,
+        "ip": "10.0.26.7",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jeffery Barrett"
+      },
+      {
+        "id": 16304,
+        "ip": "10.0.26.8",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Leon Pierce"
+      },
+      {
+        "id": 16305,
+        "ip": "10.0.26.9",
+        "type": "Server",
+        "services": [
+          {
+            "id": 16201,
+            "name": "Career Services Job Board",
+            "description": "Centralized university job and internship board for students and alumni.",
+            "protocol": "https",
+            "port": 443
+          },
+          {
+            "id": 16202,
+            "name": "Resume Review Scheduler",
+            "description": "Scheduling service for resume and CV workshops.",
+            "protocol": "https",
+            "port": 8444
+          }
+        ],
+        "domains": [
+          "jobs.careers.university.edu",
+          "resume.careers.university.edu"
+        ],
+        "owner": "Muriel Bowman"
+      },
+      {
+        "id": 16306,
+        "ip": "10.0.26.10",
+        "type": "Server",
+        "services": [
+          {
+            "id": 16203,
+            "name": "Mock Interview Platform",
+            "description": "Online mock interviews and practice tools.",
+            "protocol": "https",
+            "port": 8080
+          }
+        ],
+        "domains": [
+          "mockinterview.careers.university.edu"
+        ],
+        "owner": "Joy Price"
+      },
+      {
+        "id": 16307,
+        "ip": "10.0.26.11",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 16204,
+            "name": "Event Announcement Screen Controller",
+            "description": "Controls digital signage for upcoming career fairs and events.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Nadine Moreno"
+      },
+      {
+        "id": 16308,
+        "ip": "10.0.26.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Andrew Kennedy"
+      },
+      {
+        "id": 16309,
+        "ip": "10.0.26.13",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 16205,
+            "name": "Occupancy Sensor",
+            "description": "Detects room usage for career counseling rooms.",
+            "protocol": "mqtt",
+            "port": 1884
+          }
+        ],
+        "domains": [],
+        "owner": "Gene Morgan"
+      },
+      {
+        "id": 16310,
+        "ip": "10.0.26.14",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Chester Mason"
+      },
+      {
+        "id": 16311,
+        "ip": "10.0.26.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Josh Edwards"
+      },
+      {
+        "id": 16312,
+        "ip": "10.0.26.16",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 16206,
+            "name": "Interactive Resume Printing Kiosk",
+            "description": "Allows students to print resumes on-site.",
+            "protocol": "https",
+            "port": 8445
+          }
+        ],
+        "domains": [],
+        "owner": "Garry Pearson"
+      },
+      {
+        "id": 16313,
+        "ip": "10.0.26.17",
+        "type": "Server",
+        "services": [
+          {
+            "id": 16207,
+            "name": "Alumni Networking Platform",
+            "description": "Dedicated platform for students and alumni to connect.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "alumni.careers.university.edu"
+        ],
+        "owner": "Alexandra Welch"
+      },
+      {
+        "id": 16314,
+        "ip": "10.0.26.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lucas Greene"
+      },
+      {
+        "id": 16315,
+        "ip": "10.0.26.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Henry Lambert"
+      },
+      {
+        "id": 16316,
+        "ip": "10.0.26.20",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 16208,
+            "name": "Feedback Terminal",
+            "description": "Allows students to provide feedback on career services instantly.",
+            "protocol": "https",
+            "port": 8446
+          }
+        ],
+        "domains": [],
+        "owner": "Dylan Brown"
+      },
+      {
+        "id": 16317,
+        "ip": "10.0.26.21",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Percy Leonard"
+      },
+      {
+        "id": 16318,
+        "ip": "10.0.26.22",
+        "type": "Server",
+        "services": [
+          {
+            "id": 16209,
+            "name": "Career Resource Library",
+            "description": "Access to workshops, videos, and career advice documents.",
+            "protocol": "https",
+            "port": 8447
+          }
+        ],
+        "domains": [
+          "resources.careers.university.edu"
+        ],
+        "owner": "Elliot Stevens"
+      },
+      {
+        "id": 16319,
+        "ip": "10.0.26.23",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 16210,
+            "name": "Room Booking Display",
+            "description": "Shows schedule for resume review and counseling rooms.",
+            "protocol": "https",
+            "port": 8448
+          }
+        ],
+        "domains": [],
+        "owner": "Nadine Spencer"
+      },
+      {
+        "id": 16320,
+        "ip": "10.0.26.24",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 16211,
+            "name": "Virtual Career Fair Streamer",
+            "description": "Streams video and events from virtual career fairs.",
+            "protocol": "rtsp",
+            "port": 554
+          }
+        ],
+        "domains": [],
+        "owner": "Simone Perry"
+      }
+    ],
+    "network_prefix": "10.0.26.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 16100,
+      "name": "Simone Perry",
+      "roles": [
+        {
+          "name": "Career Services Coordinator",
+          "description": "Organizes and facilitates career development sessions, job fairs, and student advising."
+        },
+        {
+          "name": "Virtual Career Events Host",
+          "description": "Manages online platforms for virtual job fairs and workshops."
+        }
+      ]
+    },
+    {
+      "id": 16101,
+      "name": "Elliott Tucker",
+      "roles": [
+        {
+          "name": "Career Services Administrative Assistant",
+          "description": "Assists with the day-to-day operations of the Career Services office."
+        }
+      ]
+    },
+    {
+      "id": 16102,
+      "name": "Augustine Hall",
+      "roles": [
+        {
+          "name": "Career Advisor",
+          "description": "Provides individual counseling to students exploring career options."
+        }
+      ]
+    },
+    {
+      "id": 16103,
+      "name": "Jeffery Barrett",
+      "roles": [
+        {
+          "name": "Employer Outreach Specialist",
+          "description": "Engages with potential employers to post new job opportunities and internships."
+        }
+      ]
+    },
+    {
+      "id": 16104,
+      "name": "Leon Pierce",
+      "roles": [
+        {
+          "name": "Workshop Facilitator",
+          "description": "Leads resume and cover letter workshops for students."
+        }
+      ]
+    },
+    {
+      "id": 16105,
+      "name": "Muriel Bowman",
+      "roles": [
+        {
+          "name": "IT Systems Administrator",
+          "description": "Maintains all technical infrastructure of the Career Services network; oversees job boards and systems."
+        }
+      ]
+    },
+    {
+      "id": 16106,
+      "name": "Joy Price",
+      "roles": [
+        {
+          "name": "Mock Interview Coach",
+          "description": "Conducts and evaluates mock interviews for student practice."
+        }
+      ]
+    },
+    {
+      "id": 16107,
+      "name": "Nadine Moreno",
+      "roles": [
+        {
+          "name": "Events Coordinator",
+          "description": "Plans and manages logistics for all Career Services events."
+        }
+      ]
+    },
+    {
+      "id": 16108,
+      "name": "Andrew Kennedy",
+      "roles": [
+        {
+          "name": "Graduate Research Assistant",
+          "description": "Assists in maintaining databases and preparing resources for career planning."
+        }
+      ]
+    },
+    {
+      "id": 16109,
+      "name": "Gene Morgan",
+      "roles": [
+        {
+          "name": "Facilities Specialist",
+          "description": "Ensures physical and IoT resources are operational in Career Services rooms."
+        }
+      ]
+    },
+    {
+      "id": 16110,
+      "name": "Chester Mason",
+      "roles": [
+        {
+          "name": "Student Peer Advisor",
+          "description": "Offers peer-based advice on internships and job search strategies."
+        }
+      ]
+    },
+    {
+      "id": 16111,
+      "name": "Josh Edwards",
+      "roles": [
+        {
+          "name": "Peer Resume Reviewer",
+          "description": "Provides peer feedback on student resumes."
+        }
+      ]
+    },
+    {
+      "id": 16112,
+      "name": "Garry Pearson",
+      "roles": [
+        {
+          "name": "Kiosk Maintenance Operator",
+          "description": "Maintains and oversees operations of physical resume kiosks."
+        }
+      ]
+    },
+    {
+      "id": 16113,
+      "name": "Alexandra Welch",
+      "roles": [
+        {
+          "name": "Alumni Relations Manager",
+          "description": "Oversees alumni engagement, networking, and mentoring programs."
+        }
+      ]
+    },
+    {
+      "id": 16114,
+      "name": "Lucas Greene",
+      "roles": [
+        {
+          "name": "Student User",
+          "description": "Accesses all offered Career Services as a senior undergraduate."
+        }
+      ]
+    },
+    {
+      "id": 16115,
+      "name": "Henry Lambert",
+      "roles": [
+        {
+          "name": "Workshop Attendee",
+          "description": "Participates in resume and job search workshops."
+        }
+      ]
+    },
+    {
+      "id": 16116,
+      "name": "Dylan Brown",
+      "roles": [
+        {
+          "name": "Career Services Feedback Analyst",
+          "description": "Monitors service satisfaction and compiles feedback from IoT devices."
+        }
+      ]
+    },
+    {
+      "id": 16117,
+      "name": "Percy Leonard",
+      "roles": [
+        {
+          "name": "Student Volunteer",
+          "description": "Helps with event setup and tech support for Career Services."
+        }
+      ]
+    },
+    {
+      "id": 16118,
+      "name": "Elliot Stevens",
+      "roles": [
+        {
+          "name": "Resource Librarian",
+          "description": "Curates digital resources for student career development."
+        }
+      ]
+    },
+    {
+      "id": 16119,
+      "name": "Nadine Spencer",
+      "roles": [
+        {
+          "name": "Room Booking and Scheduling Assistant",
+          "description": "Manages booking displays and ensures rooms are allocated for student needs."
+        }
+      ]
+    }
+  ]
+}

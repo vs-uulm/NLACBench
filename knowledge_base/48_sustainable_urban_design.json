@@ -1,0 +1,493 @@
+{
+  "subnet": {
+    "name": "Sustainable Urban Design",
+    "description": "A subnet focused on sustainable urban design, offering access to urban planning software, data visualization tools, and collaboration platforms for interdisciplinary projects.",
+    "administrated_by": "Judy Wheeler",
+    "devices": [
+      {
+        "id": 48300,
+        "ip": "10.0.58.4",
+        "type": "PC",
+        "services": [
+          {
+            "id": 48200,
+            "name": "City Planning Dashboard",
+            "description": "Personal workspace running advanced planning analytics.",
+            "protocol": "tcp",
+            "port": 8050
+          }
+        ],
+        "domains": [
+          "judy-planner.sud.university.com"
+        ],
+        "owner": "Judy Wheeler"
+      },
+      {
+        "id": 48301,
+        "ip": "10.0.58.5",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Kathleen Bates"
+      },
+      {
+        "id": 48302,
+        "ip": "10.0.58.6",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Leonardo Black"
+      },
+      {
+        "id": 48303,
+        "ip": "10.0.58.7",
+        "type": "PC",
+        "services": [
+          {
+            "id": 48201,
+            "name": "Urban Green Modeling Tool",
+            "description": "Tool for simulating green infrastructure integration.",
+            "protocol": "http",
+            "port": 8260
+          }
+        ],
+        "domains": [],
+        "owner": "Annabell Howell"
+      },
+      {
+        "id": 48304,
+        "ip": "10.0.58.8",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Tina Cooper"
+      },
+      {
+        "id": 48305,
+        "ip": "10.0.58.9",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jeremiah Beck"
+      },
+      {
+        "id": 48306,
+        "ip": "10.0.58.10",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Geraldine Moran"
+      },
+      {
+        "id": 48307,
+        "ip": "10.0.58.11",
+        "type": "PC",
+        "services": [
+          {
+            "id": 48202,
+            "name": "Geospatial Visualization Service",
+            "description": "Service for real-time geospatial data display and map layers.",
+            "protocol": "tcp",
+            "port": 8700
+          }
+        ],
+        "domains": [
+          "geo.sud.university.com"
+        ],
+        "owner": "Yvette Cortez"
+      },
+      {
+        "id": 48308,
+        "ip": "10.0.58.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Mitchell Snyder"
+      },
+      {
+        "id": 48309,
+        "ip": "10.0.58.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ralph Willis"
+      },
+      {
+        "id": 48310,
+        "ip": "10.0.58.14",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Isabel Carlson"
+      },
+      {
+        "id": 48311,
+        "ip": "10.0.58.15",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 48203,
+            "name": "Smart Air Quality Sensor",
+            "description": "Real-time monitoring of air quality at faculty entrance.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Lynda Palmer"
+      },
+      {
+        "id": 48312,
+        "ip": "10.0.58.16",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 48204,
+            "name": "Smart Rainwater Monitor",
+            "description": "IoT service tracking rainwater harvesting levels in green roof project.",
+            "protocol": "http",
+            "port": 8890
+          }
+        ],
+        "domains": [],
+        "owner": "Daisy Bennett"
+      },
+      {
+        "id": 48313,
+        "ip": "10.0.58.17",
+        "type": "Server",
+        "services": [
+          {
+            "id": 48205,
+            "name": "Collaboration Platform",
+            "description": "Collaborative workspace for urban design project teams.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "collab.sud.university.com"
+        ],
+        "owner": "Rick Murray"
+      },
+      {
+        "id": 48314,
+        "ip": "10.0.58.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Rodney Olson"
+      },
+      {
+        "id": 48315,
+        "ip": "10.0.58.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Emanuel Brooks"
+      },
+      {
+        "id": 48316,
+        "ip": "10.0.58.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lily Franklin"
+      },
+      {
+        "id": 48317,
+        "ip": "10.0.58.21",
+        "type": "Server",
+        "services": [
+          {
+            "id": 48206,
+            "name": "Urban Simulation Engine",
+            "description": "Engine for running large-scale transport and energy consumption simulations.",
+            "protocol": "tcp",
+            "port": 9000
+          }
+        ],
+        "domains": [
+          "simulation.sud.university.com"
+        ],
+        "owner": "Derek Hopkins"
+      },
+      {
+        "id": 48318,
+        "ip": "10.0.58.22",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 48207,
+            "name": "Bicycle Traffic Counter",
+            "description": "Sensor feeds daily bike lane usage statistics to main server.",
+            "protocol": "http",
+            "port": 8777
+          }
+        ],
+        "domains": [],
+        "owner": "Emma Ramos"
+      },
+      {
+        "id": 48319,
+        "ip": "10.0.58.23",
+        "type": "PC",
+        "services": [
+          {
+            "id": 48208,
+            "name": "Remote SSH",
+            "description": "Secure remote shell for urban sustainability research.",
+            "protocol": "ssh",
+            "port": 22
+          }
+        ],
+        "domains": [],
+        "owner": "Harriet Murray"
+      },
+      {
+        "id": 48320,
+        "ip": "10.0.58.24",
+        "type": "Server",
+        "services": [
+          {
+            "id": 48209,
+            "name": "Data Visualization Server",
+            "description": "Central visualization server for all incoming environmental and planning data.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "visualization.sud.university.com"
+        ],
+        "owner": "Judy Wheeler"
+      },
+      {
+        "id": 48321,
+        "ip": "10.0.58.25",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Oliver West"
+      }
+    ],
+    "network_prefix": "10.0.58.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 48100,
+      "name": "Judy Wheeler",
+      "roles": [
+        {
+          "name": "Subnet Administrator",
+          "description": "Oversees and manages the Sustainable Urban Design subnet, ensuring security and access for all users."
+        },
+        {
+          "name": "Head Urban Planning Researcher",
+          "description": "Leads the research into sustainable urban planning through large-scale interdisciplinary projects."
+        }
+      ]
+    },
+    {
+      "id": 48101,
+      "name": "Oliver West",
+      "roles": [
+        {
+          "name": "GIS Analyst",
+          "description": "Analyzes geospatial data for planning sustainable transport and public spaces."
+        }
+      ]
+    },
+    {
+      "id": 48102,
+      "name": "Kathleen Bates",
+      "roles": [
+        {
+          "name": "Landscape Architect",
+          "description": "Focuses on integration of natural systems and landscape in urban design proposals."
+        }
+      ]
+    },
+    {
+      "id": 48103,
+      "name": "Leonardo Black",
+      "roles": [
+        {
+          "name": "CAD Specialist",
+          "description": "Designs and reviews technical drawings for sustainable building projects."
+        }
+      ]
+    },
+    {
+      "id": 48104,
+      "name": "Annabell Howell",
+      "roles": [
+        {
+          "name": "Green Infrastructure Coordinator",
+          "description": "Leads the implementation of environmentally-friendly urban infrastructure."
+        }
+      ]
+    },
+    {
+      "id": 48105,
+      "name": "Tina Cooper",
+      "roles": [
+        {
+          "name": "Urban Ecology Graduate Student",
+          "description": "Researches the role of biodiversity in sustainable city design."
+        }
+      ]
+    },
+    {
+      "id": 48106,
+      "name": "Jeremiah Beck",
+      "roles": [
+        {
+          "name": "Energy Systems Analyst",
+          "description": "Evaluates energy consumption models for new urban developments."
+        }
+      ]
+    },
+    {
+      "id": 48107,
+      "name": "Geraldine Moran",
+      "roles": [
+        {
+          "name": "Architectural Visualization Specialist",
+          "description": "Creates 3D visuals to illustrate sustainable building concepts."
+        }
+      ]
+    },
+    {
+      "id": 48108,
+      "name": "Yvette Cortez",
+      "roles": [
+        {
+          "name": "Data Visualization Expert",
+          "description": "Develops comprehensive visualizations for spatial and urban data."
+        }
+      ]
+    },
+    {
+      "id": 48109,
+      "name": "Mitchell Snyder",
+      "roles": [
+        {
+          "name": "Sustainability Policy Analyst",
+          "description": "Researches and drafts policy recommendations for sustainable urban growth."
+        }
+      ]
+    },
+    {
+      "id": 48110,
+      "name": "Ralph Willis",
+      "roles": [
+        {
+          "name": "Urban Transport Planner",
+          "description": "Designs sustainable transit networks and mobility solutions."
+        }
+      ]
+    },
+    {
+      "id": 48111,
+      "name": "Isabel Carlson",
+      "roles": [
+        {
+          "name": "Community Engagement Lead",
+          "description": "Facilitates interaction with local communities regarding urban sustainability."
+        }
+      ]
+    },
+    {
+      "id": 48112,
+      "name": "Lynda Palmer",
+      "roles": [
+        {
+          "name": "Environmental Monitor Technician",
+          "description": "Manages and interprets data from campus environmental sensors."
+        }
+      ]
+    },
+    {
+      "id": 48113,
+      "name": "Daisy Bennett",
+      "roles": [
+        {
+          "name": "Water System Engineer",
+          "description": "Monitors rainwater systems and leads water conservation efforts."
+        }
+      ]
+    },
+    {
+      "id": 48114,
+      "name": "Rick Murray",
+      "roles": [
+        {
+          "name": "Collaboration Portal Manager",
+          "description": "Maintains and updates digital collaboration environments for project teams."
+        }
+      ]
+    },
+    {
+      "id": 48115,
+      "name": "Rodney Olson",
+      "roles": [
+        {
+          "name": "Urban Design Teaching Assistant",
+          "description": "Supports the delivery of coursework and workshops in the program."
+        }
+      ]
+    },
+    {
+      "id": 48116,
+      "name": "Emanuel Brooks",
+      "roles": [
+        {
+          "name": "Building Energy Modeling Specialist",
+          "description": "Simulates energy performance for sustainable construction."
+        }
+      ]
+    },
+    {
+      "id": 48117,
+      "name": "Lily Franklin",
+      "roles": [
+        {
+          "name": "Urban Data Science Student",
+          "description": "Focuses on data collection and computational analysis for urban projects."
+        }
+      ]
+    },
+    {
+      "id": 48118,
+      "name": "Derek Hopkins",
+      "roles": [
+        {
+          "name": "Simulation Server Operator",
+          "description": "Oversees operation and user requests for the urban modeling simulation server."
+        }
+      ]
+    },
+    {
+      "id": 48119,
+      "name": "Emma Ramos",
+      "roles": [
+        {
+          "name": "Urban Mobility Researcher",
+          "description": "Investigates active travel trends and collects data from sensors."
+        }
+      ]
+    },
+    {
+      "id": 48120,
+      "name": "Harriet Murray",
+      "roles": [
+        {
+          "name": "Remote Researcher",
+          "description": "Conducts sustainability research collaborating across multiple platforms."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "subnet": {
+    "name": "Geospatial Analysis",
+    "description": "A subnet focused on geospatial analysis, offering access to GIS software, remote sensing data, and collaboration tools for projects involving spatial data and mapping.",
+    "administrated_by": "Juliet Gonzalez",
+    "devices": [
+      {
+        "id": 40300,
+        "ip": "10.0.50.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 40200,
+            "name": "QGIS Workstation",
+            "description": "Local installation of QGIS with Python scripting extensions.",
+            "protocol": "tcp",
+            "port": 5901
+          }
+        ],
+        "domains": [],
+        "owner": "Martin Russell"
+      },
+      {
+        "id": 40301,
+        "ip": "10.0.50.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Aloysius Leonard"
+      },
+      {
+        "id": 40302,
+        "ip": "10.0.50.12",
+        "type": "PC",
+        "services": [
+          {
+            "id": 40201,
+            "name": "ArcGIS Pro Client",
+            "description": "Provides desktop GIS capabilities with ArcMap and spatial analysis.",
+            "protocol": "tcp",
+            "port": 5656
+          }
+        ],
+        "domains": [],
+        "owner": "Tiffany Morales"
+      },
+      {
+        "id": 40303,
+        "ip": "10.0.50.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Loraine Garza"
+      },
+      {
+        "id": 40304,
+        "ip": "10.0.50.14",
+        "type": "PC",
+        "services": [
+          {
+            "id": 40202,
+            "name": "Remote Sensing Toolkit",
+            "description": "A dockerized environment with GDAL and raster analysis tools.",
+            "protocol": "tcp",
+            "port": 2222
+          }
+        ],
+        "domains": [],
+        "owner": "Kendall Horton"
+      },
+      {
+        "id": 40305,
+        "ip": "10.0.50.15",
+        "type": "Server",
+        "services": [
+          {
+            "id": 40203,
+            "name": "GeoServer",
+            "description": "Publishes WMS/WFS spatial data for group projects.",
+            "protocol": "http",
+            "port": 8080
+          }
+        ],
+        "domains": [
+          "geoserver.gis.university.edu"
+        ],
+        "owner": "Juliet Gonzalez"
+      },
+      {
+        "id": 40306,
+        "ip": "10.0.50.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Bailee Keller"
+      },
+      {
+        "id": 40307,
+        "ip": "10.0.50.17",
+        "type": "PC",
+        "services": [
+          {
+            "id": 40204,
+            "name": "Field Data Aggregation Tool",
+            "description": "Receives and integrates geotagged field data submissions.",
+            "protocol": "tcp",
+            "port": 9002
+          }
+        ],
+        "domains": [],
+        "owner": "Francesca Graham"
+      },
+      {
+        "id": 40308,
+        "ip": "10.0.50.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Louisa Cole"
+      },
+      {
+        "id": 40309,
+        "ip": "10.0.50.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Estelle Wheeler"
+      },
+      {
+        "id": 40310,
+        "ip": "10.0.50.20",
+        "type": "PC",
+        "services": [
+          {
+            "id": 40205,
+            "name": "PostGIS Database",
+            "description": "Spatial database for mapping group research data.",
+            "protocol": "tcp",
+            "port": 5432
+          }
+        ],
+        "domains": [],
+        "owner": "Leo Lane"
+      },
+      {
+        "id": 40311,
+        "ip": "10.0.50.21",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Nydia Schneider"
+      },
+      {
+        "id": 40312,
+        "ip": "10.0.50.22",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 40206,
+            "name": "Weather Station API",
+            "description": "Continuously uploads geo-tagged weather data to PostGIS.",
+            "protocol": "http",
+            "port": 9090
+          }
+        ],
+        "domains": [],
+        "owner": "Kerry Parks"
+      },
+      {
+        "id": 40313,
+        "ip": "10.0.50.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Freddie Fields"
+      },
+      {
+        "id": 40314,
+        "ip": "10.0.50.24",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 40207,
+            "name": "Drone Base Station",
+            "description": "Receives live imagery and gps from field UAV flights.",
+            "protocol": "udp",
+            "port": 2112
+          }
+        ],
+        "domains": [],
+        "owner": "Hope Mendoza"
+      },
+      {
+        "id": 40315,
+        "ip": "10.0.50.25",
+        "type": "Server",
+        "services": [
+          {
+            "id": 40208,
+            "name": "OpenLayers Map Server",
+            "description": "Hosts interactive custom maps for student projects.",
+            "protocol": "http",
+            "port": 8081
+          }
+        ],
+        "domains": [
+          "maps.students.gis.university.edu"
+        ],
+        "owner": "Abigail Taylor"
+      },
+      {
+        "id": 40316,
+        "ip": "10.0.50.26",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 40209,
+            "name": "GPS Fleet Logger",
+            "description": "Tracks departmental field vehicles and updates geodatabase.",
+            "protocol": "tcp",
+            "port": 3050
+          }
+        ],
+        "domains": [],
+        "owner": "Paula Deleon"
+      },
+      {
+        "id": 40317,
+        "ip": "10.0.50.27",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Mitchell Arnold"
+      },
+      {
+        "id": 40318,
+        "ip": "10.0.50.28",
+        "type": "PC",
+        "services": [
+          {
+            "id": 40210,
+            "name": "Spatial Analysis Notebook",
+            "description": "JupyterHub server for collaborative scripting.",
+            "protocol": "http",
+            "port": 8888
+          }
+        ],
+        "domains": [
+          "jupyter.gislab.university.edu"
+        ],
+        "owner": "Kerry Lopez"
+      },
+      {
+        "id": 40319,
+        "ip": "10.0.50.29",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Donna Rhodes"
+      },
+      {
+        "id": 40320,
+        "ip": "10.0.50.30",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Gretchen Rhodes"
+      }
+    ],
+    "network_prefix": "10.0.50.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 40100,
+      "name": "Martin Russell",
+      "roles": [
+        {
+          "name": "Senior Geospatial Analyst",
+          "description": "Designs spatial analysis workflows and oversees GIS data integration."
+        }
+      ]
+    },
+    {
+      "id": 40101,
+      "name": "Aloysius Leonard",
+      "roles": [
+        {
+          "name": "Graduate Researcher",
+          "description": "Performs advanced mapping and supervised classification for research projects."
+        }
+      ]
+    },
+    {
+      "id": 40102,
+      "name": "Tiffany Morales",
+      "roles": [
+        {
+          "name": "Remote Sensing Specialist",
+          "description": "Analyzes satellite imagery and develops spectral models."
+        }
+      ]
+    },
+    {
+      "id": 40103,
+      "name": "Loraine Garza",
+      "roles": [
+        {
+          "name": "GIS Teaching Assistant",
+          "description": "Assists faculty & students in spatial statistics labs."
+        }
+      ]
+    },
+    {
+      "id": 40104,
+      "name": "Kendall Horton",
+      "roles": [
+        {
+          "name": "Environmental Data Scientist",
+          "description": "Studies geospatial impacts of environmental changes using model simulations."
+        }
+      ]
+    },
+    {
+      "id": 40105,
+      "name": "Juliet Gonzalez",
+      "roles": [
+        {
+          "name": "Network Administrator",
+          "description": "Maintains subnet security and server deployments for GIS projects."
+        },
+        {
+          "name": "Web-Mapping Lead",
+          "description": "Develops and manages public map services."
+        }
+      ]
+    },
+    {
+      "id": 40106,
+      "name": "Bailee Keller",
+      "roles": [
+        {
+          "name": "Undergraduate Field Assistant",
+          "description": "Supports data collection during outdoor geospatial surveys."
+        }
+      ]
+    },
+    {
+      "id": 40107,
+      "name": "Francesca Graham",
+      "roles": [
+        {
+          "name": "Field Data Manager",
+          "description": "Coordinates aggregation of spatial datasets collected from fieldwork."
+        }
+      ]
+    },
+    {
+      "id": 40108,
+      "name": "Louisa Cole",
+      "roles": [
+        {
+          "name": "Remote Sensing Intern",
+          "description": "Processes and annotates UAV imagery for land cover studies."
+        }
+      ]
+    },
+    {
+      "id": 40109,
+      "name": "Estelle Wheeler",
+      "roles": [
+        {
+          "name": "GIS Technician",
+          "description": "Performs digitization and geospatial database updates."
+        }
+      ]
+    },
+    {
+      "id": 40110,
+      "name": "Leo Lane",
+      "roles": [
+        {
+          "name": "Geodatabase Administrator",
+          "description": "Manages spatial databases for department research."
+        }
+      ]
+    },
+    {
+      "id": 40111,
+      "name": "Nydia Schneider",
+      "roles": [
+        {
+          "name": "Cartography Specialist",
+          "description": "Creates professional maps for departmental publications."
+        }
+      ]
+    },
+    {
+      "id": 40112,
+      "name": "Kerry Parks",
+      "roles": [
+        {
+          "name": "Sensor Engineer",
+          "description": "Manages IoT sensor deployments for real-time spatial data collection."
+        }
+      ]
+    },
+    {
+      "id": 40113,
+      "name": "Freddie Fields",
+      "roles": [
+        {
+          "name": "Infrastructure Technician",
+          "description": "Provides support for hardware and network issues in labs."
+        }
+      ]
+    },
+    {
+      "id": 40114,
+      "name": "Hope Mendoza",
+      "roles": [
+        {
+          "name": "UAV Operations Coordinator",
+          "description": "Handles drone flights and base station integrations."
+        }
+      ]
+    },
+    {
+      "id": 40115,
+      "name": "Abigail Taylor",
+      "roles": [
+        {
+          "name": "Web Mapping Developer",
+          "description": "Develops interactive web-based maps for community outreach."
+        }
+      ]
+    },
+    {
+      "id": 40116,
+      "name": "Paula Deleon",
+      "roles": [
+        {
+          "name": "Fleet Tracking Specialist",
+          "description": "Implements vehicle tracking solutions for field teams."
+        }
+      ]
+    },
+    {
+      "id": 40117,
+      "name": "Mitchell Arnold",
+      "roles": [
+        {
+          "name": "Junior Data Scientist",
+          "description": "Works on statistical analysis of geospatial datasets."
+        }
+      ]
+    },
+    {
+      "id": 40118,
+      "name": "Kerry Lopez",
+      "roles": [
+        {
+          "name": "Collaborative Computing Liaison",
+          "description": "Maintains JupyterHub and supports computational research collaboration."
+        }
+      ]
+    },
+    {
+      "id": 40119,
+      "name": "Donna Rhodes",
+      "roles": [
+        {
+          "name": "Lab Support Assistant",
+          "description": "Assists students and staff with hardware/software troubleshooting."
+        }
+      ]
+    },
+    {
+      "id": 40120,
+      "name": "Gretchen Rhodes",
+      "roles": [
+        {
+          "name": "Data Visualization Analyst",
+          "description": "Designs data visualizations for geospatial research results."
+        }
+      ]
+    }
+  ]
+}

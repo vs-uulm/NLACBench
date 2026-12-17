@@ -1,0 +1,597 @@
+{
+  "subnet": {
+    "name": "Robotics Lab",
+    "description": "This subnet supports robotics research and projects, providing access to programming tools, simulation software, and hardware resources.",
+    "administrated_by": "Victoria Knight",
+    "devices": [
+      {
+        "id": 1300,
+        "ip": "10.0.11.10",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Scott White"
+      },
+      {
+        "id": 1301,
+        "ip": "10.0.11.11",
+        "type": "PC",
+        "services": [
+          {
+            "id": 1200,
+            "name": "SSH (Deployment Access)",
+            "description": "Secure Shell endpoint used for code deployment and remote access to this workstation.",
+            "protocol": "ssh",
+            "port": 22
+          },
+          {
+            "id": 1223,
+            "name": "SSH (Debug Console)",
+            "description": "Restricted Secure Shell endpoint used for low-level debugging and incident response on this workstation.",
+            "protocol": "ssh",
+            "port": 2222
+          }
+        ],
+        "domains": [],
+        "owner": "Kenneth Sanders"
+      },
+      {
+        "id": 1302,
+        "ip": "10.0.11.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Vincent Parks"
+      },
+      {
+        "id": 1303,
+        "ip": "10.0.11.13",
+        "type": "Server",
+        "services": [
+          {
+            "id": 1201,
+            "name": "ROS Master (Core)",
+            "description": "Primary Robotics Operating System (ROS) core services for network robotics projects.",
+            "protocol": "tcp",
+            "port": 11311
+          },
+          {
+            "id": 1222,
+            "name": "ROS Master (Dev)",
+            "description": "Development/staging ROS master instance used for testing and integration.",
+            "protocol": "tcp",
+            "port": 11312
+          },
+          {
+            "id": 1227,
+            "name": "ROS Master (Bridge)",
+            "description": "ROS master bridge used to relay/translate topics between isolated ROS networks (e.g., vendor stacks and the core lab ROS graph).",
+            "protocol": "tcp",
+            "port": 11313
+          }
+        ],
+        "domains": []
+      },
+      {
+        "id": 1304,
+        "ip": "10.0.11.14",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 1202,
+            "name": "Camera Stream (Workspace)",
+            "description": "Live RTSP video feed from the lab's main robotics workspace.",
+            "protocol": "rtsp",
+            "port": 554
+          }
+        ],
+        "domains": []
+      },
+      {
+        "id": 1305,
+        "ip": "10.0.11.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Eric Fernandez"
+      },
+      {
+        "id": 1306,
+        "ip": "10.0.11.16",
+        "type": "Server",
+        "services": [
+          {
+            "id": 1203,
+            "name": "Robot Simulation Student",
+            "description": "Gazebo simulator for testing robot algorithms for students.",
+            "protocol": "tcp",
+            "port": 11345
+          },
+          {
+            "id": 1211,
+            "name": "Robot Simulation Dev",
+            "description": "Development/staging Gazebo simulator for pre-release testing of robot algorithms.",
+            "protocol": "tcp",
+            "port": 11346
+          }
+        ],
+        "domains": []
+      },
+      {
+        "id": 1307,
+        "ip": "10.0.11.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Eric Olson"
+      },
+      {
+        "id": 1308,
+        "ip": "10.0.11.18",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 1204,
+            "name": "Lab Door Control (Main Entry)",
+            "description": "Remote access to Robotics Lab entry system (main entry door).",
+            "protocol": "http",
+            "port": 8081
+          },
+          {
+            "id": 1221,
+            "name": "Camera Stream (Entryway)",
+            "description": "Live RTSP video feed from the lab entryway/door area camera.",
+            "protocol": "rtsp",
+            "port": 8554
+          },
+          {
+            "id": 1226,
+            "name": "Lab Door Control (Side Entrance)",
+            "description": "Remote access to the Robotics Lab side-entrance door system used during equipment deliveries and after-hours access.",
+            "protocol": "http",
+            "port": 8084
+          }
+        ],
+        "domains": [],
+        "owner": "Lucian Cunningham"
+      },
+      {
+        "id": 1309,
+        "ip": "10.0.11.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Logan Hudson"
+      },
+      {
+        "id": 1310,
+        "ip": "10.0.11.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lora Obrien"
+      },
+      {
+        "id": 1311,
+        "ip": "10.0.11.21",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Alexandre Becker"
+      },
+      {
+        "id": 1312,
+        "ip": "10.0.11.22",
+        "type": "Server",
+        "services": [
+          {
+            "id": 1205,
+            "name": "Code Repository",
+            "description": "GitLab instance for collaborative robotics software development.",
+            "protocol": "https",
+            "port": 443
+          },
+          {
+            "id": 1206,
+            "name": "Device Directory (LDAP)",
+            "description": "LDAP directory used for authentication and authorization on Robotics Lab devices (directory lookups, group membership, bind/auth).",
+            "protocol": "ldap",
+            "port": 389
+          },
+          {
+            "id": 1225,
+            "name": "Account Provisioning Console",
+            "description": "Web console for creating, disabling, and auditing Robotics Lab user accounts (provisioning workflows separate from LDAP bind/auth).",
+            "protocol": "https",
+            "port": 8443
+          },
+          {
+            "id": 1229,
+            "name": "Robotics Artifact Registry (Publishing of gitlab packages)",
+            "description": "GitLab-integrated package/container registry used to store build artifacts, container images, and release bundles for robotics deployments (separate endpoint from the main code repository UI).",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "gitlab.roboticslab.university.edu",
+          "registry.roboticslab.university.edu"
+        ]
+      },
+      {
+        "id": 1313,
+        "ip": "10.0.11.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Virginia Mitchell"
+      },
+      {
+        "id": 1314,
+        "ip": "10.0.11.24",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 1207,
+            "name": "Robot Arm Controller",
+            "description": "REST endpoint to control the UR5 robot arm (arm-only manipulator).",
+            "protocol": "http",
+            "port": 8000
+          }
+        ],
+        "domains": []
+      },
+      {
+        "id": 1315,
+        "ip": "10.0.11.25",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Julianna Acosta"
+      },
+      {
+        "id": 1316,
+        "ip": "10.0.11.26",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 1208,
+            "name": "Mobile Robot Telemetry (Raw Topics)",
+            "description": "Publishes live, unfiltered MQTT topics from the lab's TurtleBot (raw sensor and status topics as-produced on the robot).",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": []
+      },
+      {
+        "id": 1317,
+        "ip": "10.0.11.27",
+        "type": "Server",
+        "services": [
+          {
+            "id": 1209,
+            "name": "Simulation Resource Scheduler (Reservations)",
+            "description": "Reserves and allocates time slots on shared robotics simulation resources (quota-aware reservations).",
+            "protocol": "https",
+            "port": 4443
+          },
+          {
+            "id": 1230,
+            "name": "Dataset Processing Resource Scheduler",
+            "description": "Queues and schedules dataset preprocessing jobs (ETL, validation, and format conversion) for simulation pipelines.",
+            "protocol": "https",
+            "port": 4444
+          }
+        ],
+        "domains": [
+          "sim-res.roboticslab.university.edu",
+          "data-jobs.roboticslab.university.edu"
+        ]
+      },
+      {
+        "id": 1318,
+        "ip": "10.0.11.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Abigail Bell"
+      },
+      {
+        "id": 1319,
+        "ip": "10.0.11.29",
+        "type": "Server",
+        "services": [
+          {
+            "id": 1210,
+            "name": "CI/CD Automation (Build Orchestrator)",
+            "description": "Primary CI/CD runner and pipeline orchestrator for robotics projects (webhook-driven job execution).",
+            "protocol": "http",
+            "port": 8082
+          }
+        ],
+        "domains": [
+          "ci.roboticslab.university.edu"
+        ]
+      },
+      {
+        "id": 1320,
+        "ip": "10.0.11.30",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 1220,
+            "name": "Humanoid Robot Controller",
+            "description": "REST endpoint to control the lab's humanoid platform (full-body controller).",
+            "protocol": "http",
+            "port": 8000
+          }
+        ],
+        "domains": [],
+        "owner": "Penelope Bradley"
+      },
+      {
+        "id": 1321,
+        "ip": "10.0.11.31",
+        "type": "Server",
+        "services": [
+          {
+            "id": 1224,
+            "name": "CI/CD Automation (Release Notary)",
+            "description": "Build attestation and release-signing service used to notarize artifacts produced by CI pipelines.",
+            "protocol": "http",
+            "port": 8083
+          }
+        ],
+        "domains": [
+          "notary.roboticslab.university.edu"
+        ]
+      },
+      {
+        "id": 1322,
+        "ip": "10.0.11.32",
+        "type": "Server",
+        "services": [
+          {
+            "id": 1228,
+            "name": "Mobile Robot Telemetry (Curated Stream)",
+            "description": "Publishes a curated/normalized MQTT stream derived from TurtleBot telemetry (timestamp alignment, unit normalization, and topic naming consistency for analytics consumers).",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": []
+      },
+      {
+        "id": 1323,
+        "ip": "10.0.11.33",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Augustine Vega"
+      }
+    ],
+    "network_prefix": "10.0.11.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 1100,
+      "name": "Scott White",
+      "roles": [
+        {
+          "name": "Graduate Researcher",
+          "description": "Focuses on autonomous navigation systems for mobile robots."
+        }
+      ]
+    },
+    {
+      "id": 1101,
+      "name": "Kenneth Sanders",
+      "roles": [
+        {
+          "name": "Research Engineer",
+          "description": "Develops embedded systems and contributes to core software frameworks."
+        }
+      ]
+    },
+    {
+      "id": 1102,
+      "name": "Vincent Parks",
+      "roles": [
+        {
+          "name": "Lab Technician",
+          "description": "Maintains lab equipment and assists with lab experiments."
+        },
+        {
+          "name": "ROS Infrastructure Specialist",
+          "description": "Assists with ROS setup, connectivity, and basic maintenance tasks under guidance."
+        }
+      ]
+    },
+    {
+      "id": 1103,
+      "name": "Juliet Chambers",
+      "roles": [
+        {
+          "name": "ROS Infrastructure Specialist",
+          "description": "Administers and supports the lab's ROS ecosystem."
+        }
+      ]
+    },
+    {
+      "id": 1104,
+      "name": "Jodi Luna",
+      "roles": [
+        {
+          "name": "Lab Security and Safety Officer",
+          "description": "Monitors lab safety equipment and manages lab area surveillance."
+        }
+      ]
+    },
+    {
+      "id": 1105,
+      "name": "Eric Fernandez",
+      "roles": [
+        {
+          "name": "PhD Student",
+          "description": "Researches computer vision algorithms for robotics perception."
+        }
+      ]
+    },
+    {
+      "id": 1106,
+      "name": "Jon Dunn",
+      "roles": [
+        {
+          "name": "Simulation Engineer",
+          "description": "Designs and tests simulation environments for robotic applications."
+        }
+      ]
+    },
+    {
+      "id": 1107,
+      "name": "Eric Olson",
+      "roles": [
+        {
+          "name": "Postdoctoral Researcher",
+          "description": "Leads projects in robot learning and reinforcement learning."
+        }
+      ]
+    },
+    {
+      "id": 1108,
+      "name": "Lucian Cunningham",
+      "roles": [
+        {
+          "name": "IoT Systems Specialist",
+          "description": "Maintains and develops the Robotics Lab's smart infrastructure."
+        }
+      ]
+    },
+    {
+      "id": 1109,
+      "name": "Logan Hudson",
+      "roles": [
+        {
+          "name": "Undergraduate Student",
+          "description": "Assists with introductory robotics projects and coursework."
+        }
+      ]
+    },
+    {
+      "id": 1110,
+      "name": "Lora Obrien",
+      "roles": [
+        {
+          "name": "Mechanical Designer",
+          "description": "Designs mechanical components for custom robot builds."
+        }
+      ]
+    },
+    {
+      "id": 1111,
+      "name": "Alexandre Becker",
+      "roles": [
+        {
+          "name": "Algorithm Developer",
+          "description": "Implements and optimizes robotics pathfinding and planning algorithms."
+        }
+      ]
+    },
+    {
+      "id": 1112,
+      "name": "Victoria Knight",
+      "roles": [
+        {
+          "name": "Lab Administrator",
+          "description": "Manages technical infrastructure and user accounts for Robotics Lab."
+        },
+        {
+          "name": "DevOps Lead",
+          "description": "Deploys and maintains servers for code hosting and automation."
+        }
+      ]
+    },
+    {
+      "id": 1113,
+      "name": "Virginia Mitchell",
+      "roles": [
+        {
+          "name": "Senior Robotics Researcher",
+          "description": "Supervises experimental design and oversees major research projects."
+        }
+      ]
+    },
+    {
+      "id": 1114,
+      "name": "Penelope Bradley",
+      "roles": [
+        {
+          "name": "Robot Manipulation Specialist",
+          "description": "Focuses on programming and maintaining robotic manipulators and arms."
+        }
+      ]
+    },
+    {
+      "id": 1115,
+      "name": "Julianna Acosta",
+      "roles": [
+        {
+          "name": "Graduate Research Assistant",
+          "description": "Supports data analysis and experimental robotics research."
+        }
+      ]
+    },
+    {
+      "id": 1116,
+      "name": "Gracie Adams",
+      "roles": [
+        {
+          "name": "Mobile Robotics Technician",
+          "description": "Oversees operation and maintenance of mobile robotic platforms."
+        }
+      ]
+    },
+    {
+      "id": 1117,
+      "name": "Augustine Cortez",
+      "roles": [
+        {
+          "name": "Systems Coordinator",
+          "description": "Handles resource allocation for robotics simulations."
+        }
+      ]
+    },
+    {
+      "id": 1118,
+      "name": "Abigail Bell",
+      "roles": [
+        {
+          "name": "Junior Lab Assistant",
+          "description": "Performs administrative tasks and helps maintain lab documentation."
+        }
+      ]
+    },
+    {
+      "id": 1119,
+      "name": "Lora Nguyen",
+      "roles": [
+        {
+          "name": "Release Engineer",
+          "description": "Maintains deployment pipelines and coordinates software releases for lab projects."
+        }
+      ]
+    },
+    {
+      "id": 1120,
+      "name": "Augustine Vega",
+      "roles": [
+        {
+          "name": "Compute Support Analyst",
+          "description": "Assists with workstation imaging, account troubleshooting, and general compute support for the Robotics Lab."
+        }
+      ]
+    }
+  ]
+}

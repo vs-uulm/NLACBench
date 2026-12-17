@@ -1,0 +1,495 @@
+{
+  "subnet": {
+    "name": "Health Services",
+    "description": "This subnet supports the university's health center, providing secure access to patient records, appointment scheduling, and telehealth services.",
+    "administrated_by": "Kimberly Campos",
+    "devices": [
+      {
+        "id": 8300,
+        "ip": "10.0.18.10",
+        "type": "Server",
+        "services": [
+          {
+            "id": 8200,
+            "name": "Electronic Health Records (EHR) Service",
+            "description": "Stores and manages patient health records for the health center staff.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "ehr.health.university.com"
+        ],
+        "owner": "Kimberly Campos"
+      },
+      {
+        "id": 8301,
+        "ip": "10.0.18.11",
+        "type": "PC",
+        "services": [
+          {
+            "id": 8201,
+            "name": "Secure Email Client",
+            "description": "For confidential communication with patients and staff.",
+            "protocol": "imaps",
+            "port": 993
+          }
+        ],
+        "domains": [],
+        "owner": "Paige Hamilton"
+      },
+      {
+        "id": 8302,
+        "ip": "10.0.18.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Robert Hanson"
+      },
+      {
+        "id": 8303,
+        "ip": "10.0.18.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Leo Walsh"
+      },
+      {
+        "id": 8304,
+        "ip": "10.0.18.14",
+        "type": "PC",
+        "services": [
+          {
+            "id": 8202,
+            "name": "Medical Research Database Client",
+            "description": "Allows clinicians to access current literature and research.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [],
+        "owner": "Percy Alexander"
+      },
+      {
+        "id": 8305,
+        "ip": "10.0.18.15",
+        "type": "Server",
+        "services": [
+          {
+            "id": 8203,
+            "name": "Telehealth Conferencing Service",
+            "description": "Hosts secure video consultations for remote patient appointments.",
+            "protocol": "webrtc",
+            "port": 3478
+          }
+        ],
+        "domains": [
+          "telehealth.health.university.com"
+        ],
+        "owner": "Glen Jennings"
+      },
+      {
+        "id": 8306,
+        "ip": "10.0.18.16",
+        "type": "Server",
+        "services": [
+          {
+            "id": 8204,
+            "name": "Appointment Scheduling Service",
+            "description": "Online scheduling for patients to book health services.",
+            "protocol": "http",
+            "port": 8080
+          }
+        ],
+        "domains": [
+          "appointments.health.university.com"
+        ],
+        "owner": "Kelley Harvey"
+      },
+      {
+        "id": 8307,
+        "ip": "10.0.18.17",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 8205,
+            "name": "Vital Signs Monitor",
+            "description": "Automatically uploads vital sign data to EHR system.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Vicky Bryant"
+      },
+      {
+        "id": 8308,
+        "ip": "10.0.18.18",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 8206,
+            "name": "Medication Dispenser Control",
+            "description": "IoT device that automates and logs medication dispensation.",
+            "protocol": "https",
+            "port": 9443
+          }
+        ],
+        "domains": [],
+        "owner": "Skylar Estrada"
+      },
+      {
+        "id": 8309,
+        "ip": "10.0.18.19",
+        "type": "PC",
+        "services": [
+          {
+            "id": 8207,
+            "name": "Medical Staff Portal Access",
+            "description": "Application access to staff-only health resources.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [],
+        "owner": "Aloysius Black"
+      },
+      {
+        "id": 8310,
+        "ip": "10.0.18.20",
+        "type": "Server",
+        "services": [
+          {
+            "id": 8208,
+            "name": "Lab Reports System",
+            "description": "Centralized storage and retrieval of laboratory results.",
+            "protocol": "https",
+            "port": 10443
+          }
+        ],
+        "domains": [
+          "lab.health.university.com"
+        ],
+        "owner": "Spencer Peters"
+      },
+      {
+        "id": 8311,
+        "ip": "10.0.18.21",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 8209,
+            "name": "Smart Thermometer Network",
+            "description": "IoT sensors monitoring clinic room temperatures.",
+            "protocol": "mqtt",
+            "port": 1884
+          }
+        ],
+        "domains": [],
+        "owner": "Isaiah Rodriguez"
+      },
+      {
+        "id": 8312,
+        "ip": "10.0.18.22",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 8210,
+            "name": "Automated Check-In Kiosk",
+            "description": "IoT terminal for patients to check-in for appointments.",
+            "protocol": "https",
+            "port": 4545
+          }
+        ],
+        "domains": [],
+        "owner": "Dwight Murphy"
+      },
+      {
+        "id": 8313,
+        "ip": "10.0.18.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Florence Hail"
+      },
+      {
+        "id": 8314,
+        "ip": "10.0.18.24",
+        "type": "Server",
+        "services": [
+          {
+            "id": 8211,
+            "name": "Billing and Insurance Portal",
+            "description": "Handles billing, payments, and insurance verification.",
+            "protocol": "https",
+            "port": 8444
+          }
+        ],
+        "domains": [
+          "billing.health.university.com"
+        ],
+        "owner": "Kerry Cruz"
+      },
+      {
+        "id": 8315,
+        "ip": "10.0.18.25",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 8212,
+            "name": "Pharmacy Inventory Sensor",
+            "description": "Automates pharmacy stock tracking via IoT.",
+            "protocol": "mqtt",
+            "port": 1885
+          }
+        ],
+        "domains": [],
+        "owner": "Dwight Coleman"
+      },
+      {
+        "id": 8316,
+        "ip": "10.0.18.26",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Robin Carter"
+      },
+      {
+        "id": 8317,
+        "ip": "10.0.18.27",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Mitchell Richards"
+      },
+      {
+        "id": 8318,
+        "ip": "10.0.18.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Logan Fleming"
+      },
+      {
+        "id": 8319,
+        "ip": "10.0.18.29",
+        "type": "Server",
+        "services": [
+          {
+            "id": 8213,
+            "name": "Secure Backup Server",
+            "description": "Encrypted daily backup of all patient-related data.",
+            "protocol": "sftp",
+            "port": 22
+          }
+        ],
+        "domains": [],
+        "owner": "Norris Carroll"
+      }
+    ],
+    "network_prefix": "10.0.18.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 8100,
+      "name": "Paige Hamilton",
+      "roles": [
+        {
+          "name": "Lead Physician",
+          "description": "Oversees all clinical services provided to patients."
+        }
+      ]
+    },
+    {
+      "id": 8101,
+      "name": "Robert Hanson",
+      "roles": [
+        {
+          "name": "Nurse Practitioner",
+          "description": "Provides primary care and assists with telehealth checkups."
+        }
+      ]
+    },
+    {
+      "id": 8102,
+      "name": "Leo Walsh",
+      "roles": [
+        {
+          "name": "Medical Assistant",
+          "description": "Supports physicians, updates medical records, and manages lab requests."
+        }
+      ]
+    },
+    {
+      "id": 8103,
+      "name": "Percy Alexander",
+      "roles": [
+        {
+          "name": "Clinical Researcher",
+          "description": "Conducts clinical studies and maintains research databases."
+        }
+      ]
+    },
+    {
+      "id": 8104,
+      "name": "Glen Jennings",
+      "roles": [
+        {
+          "name": "Telehealth Coordinator",
+          "description": "Coordinates remote care appointments and ensures system accessibility."
+        }
+      ]
+    },
+    {
+      "id": 8105,
+      "name": "Kelley Harvey",
+      "roles": [
+        {
+          "name": "Health Center Receptionist",
+          "description": "Responsible for scheduling and managing patient appointments."
+        }
+      ]
+    },
+    {
+      "id": 8106,
+      "name": "Vicky Bryant",
+      "roles": [
+        {
+          "name": "Medical Equipment Specialist",
+          "description": "Maintains IoT and electronic medical devices throughout the health center."
+        }
+      ]
+    },
+    {
+      "id": 8107,
+      "name": "Kimberly Campos",
+      "roles": [
+        {
+          "name": "IT Administrator",
+          "description": "Administers the health services network, ensuring security and compliance."
+        }
+      ]
+    },
+    {
+      "id": 8108,
+      "name": "Aloysius Black",
+      "roles": [
+        {
+          "name": "Healthcare Staff Portal Lead",
+          "description": "Responsible for development and maintenance of staff digital resources."
+        }
+      ]
+    },
+    {
+      "id": 8109,
+      "name": "Skylar Estrada",
+      "roles": [
+        {
+          "name": "Pharmacist",
+          "description": "Manages medication safety and oversees automated dispensers."
+        }
+      ]
+    },
+    {
+      "id": 8110,
+      "name": "Spencer Peters",
+      "roles": [
+        {
+          "name": "Lab Supervisor",
+          "description": "Leads laboratory operations and manages reporting systems."
+        }
+      ]
+    },
+    {
+      "id": 8111,
+      "name": "Isaiah Rodriguez",
+      "roles": [
+        {
+          "name": "Facility Maintenance Lead",
+          "description": "Monitors clinic environment and oversees IoT sensor networks."
+        }
+      ]
+    },
+    {
+      "id": 8112,
+      "name": "Dwight Murphy",
+      "roles": [
+        {
+          "name": "Front Desk Attendant",
+          "description": "Manages patient check-in and registration processes."
+        }
+      ]
+    },
+    {
+      "id": 8113,
+      "name": "Florence Hail",
+      "roles": [
+        {
+          "name": "Public Health Nurse",
+          "description": "Responsible for vaccination drives and patient outreach."
+        }
+      ]
+    },
+    {
+      "id": 8114,
+      "name": "Kerry Cruz",
+      "roles": [
+        {
+          "name": "Financial Coordinator",
+          "description": "Handles billing, insurance and patient payment assistance."
+        }
+      ]
+    },
+    {
+      "id": 8115,
+      "name": "Dwight Coleman",
+      "roles": [
+        {
+          "name": "Pharmacy Stock Manager",
+          "description": "Oversees pharmacy inventory and automated stock sensors."
+        }
+      ]
+    },
+    {
+      "id": 8116,
+      "name": "Robin Carter",
+      "roles": [
+        {
+          "name": "Mental Health Counselor",
+          "description": "Provides counseling and manages confidential client sessions."
+        }
+      ]
+    },
+    {
+      "id": 8117,
+      "name": "Mitchell Richards",
+      "roles": [
+        {
+          "name": "Laboratory Technician",
+          "description": "Prepares lab samples and supports data entry for diagnostics."
+        }
+      ]
+    },
+    {
+      "id": 8118,
+      "name": "Logan Fleming",
+      "roles": [
+        {
+          "name": "Triage Nurse",
+          "description": "First point of contact for incoming patients, manages workflow."
+        }
+      ]
+    },
+    {
+      "id": 8119,
+      "name": "Norris Carroll",
+      "roles": [
+        {
+          "name": "Data Security Specialist",
+          "description": "Ensures health center compliance with backup and data privacy policies."
+        }
+      ]
+    }
+  ]
+}

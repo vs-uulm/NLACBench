@@ -1,0 +1,585 @@
+{
+  "subnet": {
+    "name": "Data Science Lab",
+    "description": "A subnet dedicated to data science research, equipped with powerful computing resources, data visualization tools, and collaborative platforms.",
+    "administrated_by": "Felicia Nelson",
+    "devices": [
+      {
+        "id": 3300,
+        "ip": "10.0.13.10",
+        "type": "Server",
+        "services": [
+          {
+            "id": 3200,
+            "name": "Classic Jupyter Notebook Server",
+            "description": "Interactive computational environment (classic Notebook UI) for creating and reviewing notebooks with code, data, and visualizations.",
+            "protocol": "tcp",
+            "port": 8888
+          },
+          {
+            "id": 3223,
+            "name": "JupyterLab Workspace",
+            "description": "Next-generation Jupyter web UI providing a file browser and multi-pane workspace for notebooks and terminals.",
+            "protocol": "tcp",
+            "port": 8889
+          },
+          {
+            "id": 3227,
+            "name": "Voila Notebook App Server",
+            "description": "Renders notebooks as interactive dashboards/apps for viewers; used to publish notebook outputs without exposing the full notebook editing UI.",
+            "protocol": "tcp",
+            "port": 8866
+          }
+        ],
+        "domains": [
+          "notebooks.dslab.university.com",
+          "lab.dslab.university.com"
+        ]
+      },
+      {
+        "id": 3301,
+        "ip": "10.0.13.11",
+        "type": "Server",
+        "services": [
+          {
+            "id": 3201,
+            "name": "Central Research Repository",
+            "description": "Primary lab repository providing curated datasets and secure file storage for active research projects.",
+            "protocol": "tcp",
+            "port": 2049
+          },
+          {
+            "id": 3224,
+            "name": "Central Data Repository (Legacy Mirror)",
+            "description": "Read-only legacy mirror of the lab repository used for archival access and backward compatibility with older pipelines.",
+            "protocol": "tcp",
+            "port": 2049
+          }
+        ],
+        "domains": [
+          "data.dslab.university.com",
+          "archive-data.dslab.university.com"
+        ]
+      },
+      {
+        "id": 3302,
+        "ip": "10.0.13.12",
+        "type": "PC",
+        "services": [
+          {
+            "id": 3202,
+            "name": "RStudio Server",
+            "description": "Web-based R development environment for statistical computing and visualization.",
+            "protocol": "tcp",
+            "port": 8787
+          }
+        ],
+        "domains": [],
+        "owner": "Eliza Delgado"
+      },
+      {
+        "id": 3303,
+        "ip": "10.0.13.13",
+        "type": "Work PC",
+        "services": [
+          {
+            "id": 3221,
+            "name": "SSH",
+            "description": "SSH remote access for code execution and data transfer.",
+            "protocol": "tcp",
+            "port": 22
+          }
+        ],
+        "domains": [],
+        "owner": "Ray Campbell"
+      },
+      {
+        "id": 3304,
+        "ip": "10.0.13.14",
+        "type": "PC",
+        "services": [
+          {
+            "id": 3203,
+            "name": "SSH",
+            "description": "SSH remote access for code execution and data transfer.",
+            "protocol": "tcp",
+            "port": 22
+          }
+        ],
+        "domains": [],
+        "owner": "Kendra Mcdonald"
+      },
+      {
+        "id": 3305,
+        "ip": "10.0.13.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Stacey Welch"
+      },
+      {
+        "id": 3306,
+        "ip": "10.0.13.16",
+        "type": "Server",
+        "services": [
+          {
+            "id": 3204,
+            "name": "HPC Queue Manager",
+            "description": "Front-end for submitting batch jobs to the high-performance computing cluster.",
+            "protocol": "tcp",
+            "port": 9000
+          },
+          {
+            "id": 3213,
+            "name": "HPC Cluster Manager",
+            "description": "Administrative service for managing HPC cluster nodes, configuration, and cluster state.",
+            "protocol": "tcp",
+            "port": 9001
+          }
+        ],
+        "domains": [
+          "hpc.dslab.university.com"
+        ]
+      },
+      {
+        "id": 3307,
+        "ip": "10.0.13.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Wesley Greene"
+      },
+      {
+        "id": 3308,
+        "ip": "10.0.13.18",
+        "type": "Server",
+        "services": [
+          {
+            "id": 3205,
+            "name": "Data Visualization Portal",
+            "description": "Web platform for advanced visual analytics and dashboards.",
+            "protocol": "tcp",
+            "port": 8501
+          },
+          {
+            "id": 3229,
+            "name": "Data Reporting Portal",
+            "description": "Web portal for scheduled KPI reports and exports",
+            "protocol": "tcp",
+            "port": 8601
+          }
+        ],
+        "domains": [
+          "viz.dslab.university.com",
+          "reports.dslab.university.com"
+        ]
+      },
+      {
+        "id": 3309,
+        "ip": "10.0.13.19",
+        "type": "PC",
+        "services": [
+          {
+            "id": 3206,
+            "name": "GitLab Runner",
+            "description": "Automated CI/CD runner for data science code repos.",
+            "protocol": "tcp",
+            "port": 8093
+          }
+        ],
+        "domains": [],
+        "owner": "Victoria Ayala"
+      },
+      {
+        "id": 3310,
+        "ip": "10.0.13.20",
+        "type": "Server",
+        "services": [
+          {
+            "id": 3207,
+            "name": "Model Training API",
+            "description": "REST API for distributed training of machine learning models.",
+            "protocol": "tcp",
+            "port": 5050
+          }
+        ],
+        "domains": [
+          "train.dslab.university.com"
+        ],
+        "owner": "Enid Howard"
+      },
+      {
+        "id": 3311,
+        "ip": "10.0.13.21",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 3208,
+            "name": "Smart Sensor Array",
+            "description": "Real-time data feed from various environmental sensors in the lab.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Ursula Watts"
+      },
+      {
+        "id": 3312,
+        "ip": "10.0.13.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Elaine Berry"
+      },
+      {
+        "id": 3313,
+        "ip": "10.0.13.23",
+        "type": "Server",
+        "services": [
+          {
+            "id": 3209,
+            "name": "Deep Learning Training GPU Node",
+            "description": "Server equipped with GPUs optimized for deep learning training workloads (sustained multi-GPU runs and large-batch experiments).",
+            "protocol": "tcp",
+            "port": 6006
+          },
+          {
+            "id": 3226,
+            "name": "Deep Learning Inference GPU Node",
+            "description": "GPU server tuned for low-latency model inference and benchmarking (short-lived jobs, serving-oriented configuration).",
+            "protocol": "tcp",
+            "port": 6007
+          }
+        ],
+        "domains": []
+      },
+      {
+        "id": 3314,
+        "ip": "10.0.13.24",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 3210,
+            "name": "3D Print Queue Manager",
+            "description": "Web app for submitting, queuing, and monitoring 3D print jobs (spooling and usage tracking).",
+            "protocol": "http",
+            "port": 8081
+          },
+          {
+            "id": 3225,
+            "name": "3D Printer Control Console",
+            "description": "Device-side console for printer calibration, temperature controls, and maintenance operations.",
+            "protocol": "http",
+            "port": 8083
+          }
+        ],
+        "domains": []
+      },
+      {
+        "id": 3315,
+        "ip": "10.0.13.25",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Geoffrey Howell"
+      },
+      {
+        "id": 3316,
+        "ip": "10.0.13.26",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Renee Henry"
+      },
+      {
+        "id": 3317,
+        "ip": "10.0.13.27",
+        "type": "Server",
+        "services": [
+          {
+            "id": 3211,
+            "name": "Collaboration Suite",
+            "description": "Real-time document editing, chat, and project management tools.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "collab.dslab.university.com"
+        ],
+        "owner": "Michelle Gregory"
+      },
+      {
+        "id": 3318,
+        "ip": "10.0.13.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Daphne Shaw"
+      },
+      {
+        "id": 3319,
+        "ip": "10.0.13.29",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 3212,
+            "name": "Meeting Room Scheduler (Touch Panel Scheduler)",
+            "description": "Touchscreen scheduling system for booking lab spaces from the wall-mounted panels outside rooms.",
+            "protocol": "http",
+            "port": 8082
+          },
+          {
+            "id": 3228,
+            "name": "Meeting Room Scheduler (Calendar Scheduling Backend)",
+            "description": "Backend service that syncs room bookings with calendar systems and enforces booking rules; used by integrations and automations.",
+            "protocol": "http",
+            "port": 8084
+          }
+        ],
+        "domains": []
+      },
+      {
+        "id": 3320,
+        "ip": "10.0.13.30",
+        "type": "Private PC",
+        "services": [
+          {
+            "id": 3220,
+            "name": "SSH",
+            "description": "SSH remote access to private PC for code execution and data transfer.",
+            "protocol": "tcp",
+            "port": 22
+          }
+        ],
+        "domains": [],
+        "owner": "Ray Campbell"
+      },
+      {
+        "id": 3322,
+        "ip": "10.0.13.32",
+        "type": "Server",
+        "services": [
+          {
+            "id": 3222,
+            "name": "General Purpose GPU Node",
+            "description": "Shared GPU server for general compute and visualization workloads (non-specialized training).",
+            "protocol": "tcp",
+            "port": 6006
+          }
+        ],
+        "domains": [],
+        "owner": "Arnold Lambert"
+      }
+    ],
+    "network_prefix": "10.0.13.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 3100,
+      "name": "Susan Barrett",
+      "roles": [
+        {
+          "name": "Lead Data Scientist",
+          "description": "Coordinates high-level research and oversees data science projects."
+        },
+        {
+          "name": "Meeting Room Scheduler Maintainer",
+          "description": "Responsible for the operation and upkeep of room scheduling systems."
+        }
+      ]
+    },
+    {
+      "id": 3101,
+      "name": "Felicia Nelson",
+      "roles": [
+        {
+          "name": "Lab Network Administrator",
+          "description": "Manages lab infrastructure, devices, user access and security."
+        }
+      ]
+    },
+    {
+      "id": 3102,
+      "name": "Eliza Delgado",
+      "roles": [
+        {
+          "name": "R Specialist",
+          "description": "Provides expertise in R programming and statistical modeling."
+        }
+      ]
+    },
+    {
+      "id": 3103,
+      "name": "Ray Campbell",
+      "roles": [
+        {
+          "name": "Graduate Student",
+          "description": "Working on natural language processing research in the lab."
+        }
+      ]
+    },
+    {
+      "id": 3104,
+      "name": "Kendra Mcdonald",
+      "roles": [
+        {
+          "name": "Remote Access Coordinator",
+          "description": "Ensures secure remote access to lab services."
+        }
+      ]
+    },
+    {
+      "id": 3105,
+      "name": "Stacey Welch",
+      "roles": [
+        {
+          "name": "Junior Researcher",
+          "description": "Supports senior staff on ongoing machine learning projects."
+        }
+      ]
+    },
+    {
+      "id": 3106,
+      "name": "Arnold Lambert",
+      "roles": [
+        {
+          "name": "HPC Manager",
+          "description": "Manages the High-Performance Computing systems and job scheduling."
+        }
+      ]
+    },
+    {
+      "id": 3107,
+      "name": "Wesley Greene",
+      "roles": [
+        {
+          "name": "Data Curation Specialist",
+          "description": "Assists with data cleaning and organization."
+        }
+      ]
+    },
+    {
+      "id": 3108,
+      "name": "Luis Henderson",
+      "roles": [
+        {
+          "name": "Visualization Expert",
+          "description": "Designs dashboards and data visualizations for research teams."
+        }
+      ]
+    },
+    {
+      "id": 3109,
+      "name": "Victoria Ayala",
+      "roles": [
+        {
+          "name": "DevOps Engineer",
+          "description": "Maintains CI/CD pipelines and code repository systems."
+        }
+      ]
+    },
+    {
+      "id": 3110,
+      "name": "Enid Howard",
+      "roles": [
+        {
+          "name": "Machine Learning Engineer",
+          "description": "Develops and operationalizes model training APIs."
+        }
+      ]
+    },
+    {
+      "id": 3111,
+      "name": "Ursula Watts",
+      "roles": [
+        {
+          "name": "IoT Systems Integrator",
+          "description": "Manages integration and data collection of IoT devices."
+        }
+      ]
+    },
+    {
+      "id": 3112,
+      "name": "Elaine Berry",
+      "roles": [
+        {
+          "name": "Undergraduate Student",
+          "description": "Involved in introductory data science research and lab support."
+        }
+      ]
+    },
+    {
+      "id": 3113,
+      "name": "Violet Duncan",
+      "roles": [
+        {
+          "name": "Deep Learning Researcher",
+          "description": "Focuses on high-performance GPU-based model development."
+        }
+      ]
+    },
+    {
+      "id": 3114,
+      "name": "Irma Nichols",
+      "roles": [
+        {
+          "name": "Fabrication Specialist",
+          "description": "Runs the lab's 3D printer and prototyping devices."
+        }
+      ]
+    },
+    {
+      "id": 3115,
+      "name": "Geoffrey Howell",
+      "roles": [
+        {
+          "name": "Senior Research Fellow",
+          "description": "Conducts research in large-scale data processing."
+        }
+      ]
+    },
+    {
+      "id": 3116,
+      "name": "Renee Henry",
+      "roles": [
+        {
+          "name": "Data Analyst",
+          "description": "Responsible for running analyses and preparing reports."
+        }
+      ]
+    },
+    {
+      "id": 3117,
+      "name": "Michelle Gregory",
+      "roles": [
+        {
+          "name": "Collaboration Suite Admin",
+          "description": "Manages groupware and collaborative platforms for the lab."
+        }
+      ]
+    },
+    {
+      "id": 3118,
+      "name": "Daphne Shaw",
+      "roles": [
+        {
+          "name": "Assistant Data Scientist",
+          "description": "Supports team members with data preprocessing and exploratory tasks."
+        }
+      ]
+    },
+    {
+      "id": 3119,
+      "name": "Victoria Sato",
+      "roles": [
+        {
+          "name": "Research Platform Engineer",
+          "description": "Supports shared compute platforms and helps troubleshoot job submission workflows."
+        }
+      ]
+    }
+  ]
+}

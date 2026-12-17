@@ -1,0 +1,489 @@
+{
+  "subnet": {
+    "name": "Sustainability Initiatives",
+    "description": "A subnet dedicated to sustainability efforts, providing access to data tracking tools, project management resources, and collaboration platforms.",
+    "administrated_by": "Antonia Montgomery",
+    "devices": [
+      {
+        "id": 22300,
+        "ip": "10.0.32.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 22200,
+            "name": "Eco Data Analysis Client",
+            "description": "Client application for accessing and visualizing university sustainability datasets.",
+            "protocol": "tcp",
+            "port": 9090
+          }
+        ],
+        "domains": [],
+        "owner": "Franklin Leonard"
+      },
+      {
+        "id": 22301,
+        "ip": "10.0.32.11",
+        "type": "Server",
+        "services": [
+          {
+            "id": 22201,
+            "name": "Sustainability Dashboard",
+            "description": "Centralized dashboard aggregating sustainability metrics in real-time campus-wide.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "sustainability-dashboard.university.edu"
+        ],
+        "owner": "Antonia Montgomery"
+      },
+      {
+        "id": 22302,
+        "ip": "10.0.32.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Gilbert Holland"
+      },
+      {
+        "id": 22303,
+        "ip": "10.0.32.13",
+        "type": "PC",
+        "services": [
+          {
+            "id": 22202,
+            "name": "Project Reports Share",
+            "description": "A shared folder via SMB for uploading and accessing sustainability project reports.",
+            "protocol": "smb",
+            "port": 445
+          }
+        ],
+        "domains": [],
+        "owner": "Muriel Spencer"
+      },
+      {
+        "id": 22304,
+        "ip": "10.0.32.14",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 22203,
+            "name": "Solar Panel Monitor",
+            "description": "Real-time monitoring and reporting of solar panel output across campus buildings.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Ivan Jennings"
+      },
+      {
+        "id": 22305,
+        "ip": "10.0.32.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jamie Stanley"
+      },
+      {
+        "id": 22306,
+        "ip": "10.0.32.16",
+        "type": "Server",
+        "services": [
+          {
+            "id": 22204,
+            "name": "Carbon Footprint Service",
+            "description": "Service for calculating and tracking campus carbon footprint based on network-wide data.",
+            "protocol": "tcp",
+            "port": 9500
+          }
+        ],
+        "domains": [
+          "carbon-footprint.university.edu"
+        ],
+        "owner": "Grant Wright"
+      },
+      {
+        "id": 22307,
+        "ip": "10.0.32.17",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 22205,
+            "name": "Smart Meter Gateway",
+            "description": "Gateways aggregating building energy usage data.",
+            "protocol": "coap",
+            "port": 5683
+          }
+        ],
+        "domains": [],
+        "owner": "Jared Willis"
+      },
+      {
+        "id": 22308,
+        "ip": "10.0.32.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Joann Hernandez"
+      },
+      {
+        "id": 22309,
+        "ip": "10.0.32.19",
+        "type": "Server",
+        "services": [
+          {
+            "id": 22206,
+            "name": "Collaboration Platform",
+            "description": "Web platform for coordinating sustainability project teams and communications.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "collab.sustainability.university.edu"
+        ],
+        "owner": "Shannon Gordon"
+      },
+      {
+        "id": 22310,
+        "ip": "10.0.32.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Bernadette Rogers"
+      },
+      {
+        "id": 22311,
+        "ip": "10.0.32.21",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jason Berry"
+      },
+      {
+        "id": 22312,
+        "ip": "10.0.32.22",
+        "type": "Server",
+        "services": [
+          {
+            "id": 22207,
+            "name": "Environmental Sensors API",
+            "description": "REST API aggregating temperature, humidity, and air quality sensors campus-wide.",
+            "protocol": "http",
+            "port": 8088
+          }
+        ],
+        "domains": [
+          "env-sensors.university.edu"
+        ],
+        "owner": "Yvonne Morris"
+      },
+      {
+        "id": 22313,
+        "ip": "10.0.32.23",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 22208,
+            "name": "Rainwater Collection Monitor",
+            "description": "Monitors fill-levels of rainwater harvesting tanks.",
+            "protocol": "mqtt",
+            "port": 1884
+          }
+        ],
+        "domains": [],
+        "owner": "Gabriel Benson"
+      },
+      {
+        "id": 22314,
+        "ip": "10.0.32.24",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Hayden Figueroa"
+      },
+      {
+        "id": 22315,
+        "ip": "10.0.32.25",
+        "type": "PC",
+        "services": [
+          {
+            "id": 22209,
+            "name": "Eco Volunteer Scheduler",
+            "description": "Signup and scheduling service for student-led green initiatives.",
+            "protocol": "https",
+            "port": 9443
+          }
+        ],
+        "domains": [],
+        "owner": "Donna Oliver"
+      },
+      {
+        "id": 22316,
+        "ip": "10.0.32.26",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 22210,
+            "name": "Compost Bin Sensor",
+            "description": "IoT sensor for monitoring compost bin status and notifying for collection.",
+            "protocol": "coap",
+            "port": 5684
+          }
+        ],
+        "domains": [],
+        "owner": "Cecilia Aguilar"
+      },
+      {
+        "id": 22317,
+        "ip": "10.0.32.27",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lindsay Reynolds"
+      },
+      {
+        "id": 22318,
+        "ip": "10.0.32.28",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 22211,
+            "name": "Bike Rack Counter",
+            "description": "Tracks available bicycle spaces in campus bike racks.",
+            "protocol": "udp",
+            "port": 5600
+          }
+        ],
+        "domains": [],
+        "owner": "Josephine Mitchell"
+      },
+      {
+        "id": 22319,
+        "ip": "10.0.32.29",
+        "type": "PC",
+        "services": [
+          {
+            "id": 22212,
+            "name": "Green Events Logger",
+            "description": "Centralized log of campus green events, activities, and attendance.",
+            "protocol": "tcp",
+            "port": 9666
+          }
+        ],
+        "domains": [],
+        "owner": "Augustine Hicks"
+      }
+    ],
+    "network_prefix": "10.0.32.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 22100,
+      "name": "Franklin Leonard",
+      "roles": [
+        {
+          "name": "Data Visualization Lead",
+          "description": "Develops visual representations of sustainability analytics for project stakeholders."
+        }
+      ]
+    },
+    {
+      "id": 22101,
+      "name": "Antonia Montgomery",
+      "roles": [
+        {
+          "name": "Network Subnet Administrator",
+          "description": "Responsible for subnet security, administration, and uptime for the Sustainability Initiatives group."
+        },
+        {
+          "name": "Sustainability Program Manager",
+          "description": "Leads and coordinates all sustainability projects campus-wide."
+        }
+      ]
+    },
+    {
+      "id": 22102,
+      "name": "Gilbert Holland",
+      "roles": [
+        {
+          "name": "Data Analyst",
+          "description": "Collects, analyzes, and interprets sustainability data from various campus sources."
+        }
+      ]
+    },
+    {
+      "id": 22103,
+      "name": "Muriel Spencer",
+      "roles": [
+        {
+          "name": "Project Documentation Coordinator",
+          "description": "Oversees project documentation and collaboration for ongoing green initiatives."
+        }
+      ]
+    },
+    {
+      "id": 22104,
+      "name": "Ivan Jennings",
+      "roles": [
+        {
+          "name": "Solar Infrastructure Technician",
+          "description": "Manages solar panel maintenance and data reporting systems."
+        }
+      ]
+    },
+    {
+      "id": 22105,
+      "name": "Jamie Stanley",
+      "roles": [
+        {
+          "name": "Student Sustainability Fellow",
+          "description": "Engages students in sustainability-oriented research and action."
+        }
+      ]
+    },
+    {
+      "id": 22106,
+      "name": "Grant Wright",
+      "roles": [
+        {
+          "name": "Environmental Data Systems Lead",
+          "description": "Leads systems development for real-time environmental and carbon footprint tracking."
+        }
+      ]
+    },
+    {
+      "id": 22107,
+      "name": "Jared Willis",
+      "roles": [
+        {
+          "name": "IoT Deployment Specialist",
+          "description": "Installs and maintains IoT smart meters and energy tracking devices."
+        }
+      ]
+    },
+    {
+      "id": 22108,
+      "name": "Joann Hernandez",
+      "roles": [
+        {
+          "name": "Community Outreach Coordinator",
+          "description": "Organizes outreach and informational campaigns for campus sustainability efforts."
+        }
+      ]
+    },
+    {
+      "id": 22109,
+      "name": "Shannon Gordon",
+      "roles": [
+        {
+          "name": "Collaboration Systems Engineer",
+          "description": "Develops and supports online tools for sustainable team communication."
+        }
+      ]
+    },
+    {
+      "id": 22110,
+      "name": "Bernadette Rogers",
+      "roles": [
+        {
+          "name": "Student Engagement Officer",
+          "description": "Drives student participation in green projects and events."
+        }
+      ]
+    },
+    {
+      "id": 22111,
+      "name": "Jason Berry",
+      "roles": [
+        {
+          "name": "Green Technologies Intern",
+          "description": "Assists with implementation and monitoring of new sustainable technologies on campus."
+        }
+      ]
+    },
+    {
+      "id": 22112,
+      "name": "Yvonne Morris",
+      "roles": [
+        {
+          "name": "Environmental Sensing Platform Lead",
+          "description": "Develops scalable APIs for monitoring campus-wide environmental data."
+        }
+      ]
+    },
+    {
+      "id": 22113,
+      "name": "Gabriel Benson",
+      "roles": [
+        {
+          "name": "Hydrological Systems Analyst",
+          "description": "Responsible for collection and interpretation of rainwater and water use data."
+        }
+      ]
+    },
+    {
+      "id": 22114,
+      "name": "Hayden Figueroa",
+      "roles": [
+        {
+          "name": "Campus Recycling Coordinator",
+          "description": "Manages recycling logistics and awareness campaigns for the university."
+        }
+      ]
+    },
+    {
+      "id": 22115,
+      "name": "Donna Oliver",
+      "roles": [
+        {
+          "name": "Volunteering Platform Manager",
+          "description": "Oversees student engagement with eco-volunteer opportunities."
+        }
+      ]
+    },
+    {
+      "id": 22116,
+      "name": "Cecilia Aguilar",
+      "roles": [
+        {
+          "name": "Composting Systems Manager",
+          "description": "Implements and maintains IoT solutions for organic waste management."
+        }
+      ]
+    },
+    {
+      "id": 22117,
+      "name": "Lindsay Reynolds",
+      "roles": [
+        {
+          "name": "Sustainability Program Analyst",
+          "description": "Evaluates program metrics and aids in impact analysis for green initiatives."
+        }
+      ]
+    },
+    {
+      "id": 22118,
+      "name": "Josephine Mitchell",
+      "roles": [
+        {
+          "name": "Active Transport Advocate",
+          "description": "Promotes and helps implement cycling and non-car transit solutions."
+        }
+      ]
+    },
+    {
+      "id": 22119,
+      "name": "Augustine Hicks",
+      "roles": [
+        {
+          "name": "Green Events Coordinator",
+          "description": "Plans and documents green events and sustainability activities across campus."
+        }
+      ]
+    }
+  ]
+}

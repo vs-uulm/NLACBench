@@ -1,0 +1,501 @@
+{
+  "subnet": {
+    "name": "Alumni Network",
+    "description": "This subnet connects alumni with the university, offering networking opportunities, event information, and resources for continued engagement.",
+    "administrated_by": "Anthea Contreras",
+    "devices": [
+      {
+        "id": 4300,
+        "ip": "10.0.14.4",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jackson Vazquez"
+      },
+      {
+        "id": 4301,
+        "ip": "10.0.14.5",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Emily Fernandez"
+      },
+      {
+        "id": 4302,
+        "ip": "10.0.14.6",
+        "type": "Server",
+        "services": [
+          {
+            "id": 4200,
+            "name": "Alumni Portal Service",
+            "description": "Portal for alumni to update profiles, connect with peers, and receive university news.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "alumni.university.com"
+        ],
+        "owner": "Anthea Contreras"
+      },
+      {
+        "id": 4303,
+        "ip": "10.0.14.7",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Charles Garcia"
+      },
+      {
+        "id": 4304,
+        "ip": "10.0.14.8",
+        "type": "Server",
+        "services": [
+          {
+            "id": 4201,
+            "name": "Alumni Event Management Service",
+            "description": "Web interface to manage event sign-ups, reminders, and event streaming for alumni gatherings.",
+            "protocol": "http",
+            "port": 8080
+          },
+          {
+            "id": 4211,
+            "name": "Event Management Service - Streaming",
+            "description": "Dedicated backend for event livestream coordination and streaming sessions for alumni events.",
+            "protocol": "http",
+            "port": 8081
+          },
+          {
+            "id": 4212,
+            "name": "Alumni Event Management (Mobile Check-in) Service",
+            "description": "Mobile-focused component used for QR check-in and on-site attendance tracking at alumni events.",
+            "protocol": "http",
+            "port": 8082
+          }
+        ],
+        "domains": [
+          "events.alumni.university.com",
+          "stream.events.alumni.university.com",
+          "checkin.events.alumni.university.com"
+        ]
+      },
+      {
+        "id": 4305,
+        "ip": "10.0.14.9",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 4202,
+            "name": "Digital Signage Controller",
+            "description": "Updates info screens at alumni centers with current university messages and news.",
+            "protocol": "https",
+            "port": 1883
+          }
+        ],
+        "domains": []
+      },
+      {
+        "id": 4306,
+        "ip": "10.0.14.10",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Garfield Morris"
+      },
+      {
+        "id": 4307,
+        "ip": "10.0.14.11",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 4203,
+            "name": "Alumni ID Card Reader",
+            "description": "Manages access for alumni to university events and facilities.",
+            "protocol": "tcp",
+            "port": 6789
+          }
+        ],
+        "domains": [],
+        "owner": "Georgina Oliver"
+      },
+      {
+        "id": 4308,
+        "ip": "10.0.14.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Melissa Olson"
+      },
+      {
+        "id": 4309,
+        "ip": "10.0.14.13",
+        "type": "Server",
+        "services": [
+          {
+            "id": 4204,
+            "name": "Alumni Resource Library",
+            "description": "Hosts documents, research, and exclusive alumni resources.",
+            "protocol": "https",
+            "port": 4443
+          },
+          {
+            "id": 4210,
+            "name": "Alumni Media Library",
+            "description": "Hosts recorded talks, workshop videos, and archived livestreams for alumni events.",
+            "protocol": "https",
+            "port": 4453
+          }
+        ],
+        "domains": [
+          "resources.alumni.university.com",
+          "media.alumni.university.com"
+        ]
+      },
+      {
+        "id": 4310,
+        "ip": "10.0.14.14",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Larry Cooper"
+      },
+      {
+        "id": 4311,
+        "ip": "10.0.14.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Randy Lopez"
+      },
+      {
+        "id": 4312,
+        "ip": "10.0.14.16",
+        "type": "Server",
+        "services": [
+          {
+            "id": 4205,
+            "name": "Alumni Mentorship Platform",
+            "description": "Platform connecting current students with experienced alumni for mentorship.",
+            "protocol": "https",
+            "port": 8888
+          }
+        ],
+        "domains": [
+          "mentor.alumni.university.com"
+        ]
+      },
+      {
+        "id": 4313,
+        "ip": "10.0.14.17",
+        "type": "Server",
+        "services": [
+          {
+            "id": 4206,
+            "name": "Conference Room Scheduler",
+            "description": "Scheduling API for alumni-use meeting spaces. Can be used to reserve rooms and automatically open them.",
+            "protocol": "tcp",
+            "port": 5599
+          }
+        ],
+        "domains": []
+      },
+      {
+        "id": 4314,
+        "ip": "10.0.14.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Yasmine Perez"
+      },
+      {
+        "id": 4315,
+        "ip": "10.0.14.19",
+        "type": "Server",
+        "services": [
+          {
+            "id": 4207,
+            "name": "Alumni Newsletter Delivery",
+            "description": "Automated system distributing newsletters and updates to alumni.",
+            "protocol": "smtp",
+            "port": 25
+          }
+        ],
+        "domains": [
+          "newsletter.alumni.university.com"
+        ],
+        "owner": "Gregory Mendoza"
+      },
+      {
+        "id": 4316,
+        "ip": "10.0.14.20",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 4208,
+            "name": "Alumni Wall of Fame Display",
+            "description": "Dynamic display highlighting achievements of distinguished alumni.",
+            "protocol": "http",
+            "port": 8585
+          },
+          {
+            "id": 4213,
+            "name": "Alumni Hall of Fame Display",
+            "description": "Recognition display for award recipients and inductees; similar to the Wall of Fame screens but curated for annual honorees.",
+            "protocol": "http",
+            "port": 8686
+          }
+        ],
+        "domains": [],
+        "owner": "Leila Contreras"
+      },
+      {
+        "id": 4317,
+        "ip": "10.0.14.21",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lucian Bates"
+      },
+      {
+        "id": 4318,
+        "ip": "10.0.14.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Gail Jackson"
+      },
+      {
+        "id": 4319,
+        "ip": "10.0.14.23",
+        "type": "Server",
+        "services": [
+          {
+            "id": 4209,
+            "name": "Alumni Donation Platform",
+            "description": "Handles donations and fundraising campaigns for the alumni association.",
+            "protocol": "https",
+            "port": 9999
+          }
+        ],
+        "domains": [
+          "donate.alumni.university.com"
+        ],
+        "owner": "Joseph Holt"
+      }
+    ],
+    "network_prefix": "10.0.14.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 4100,
+      "name": "Jackson Vazquez",
+      "roles": [
+        {
+          "name": "Alumni Relations Officer",
+          "description": "Coordinates alumni outreach and communication initiatives."
+        }
+      ]
+    },
+    {
+      "id": 4101,
+      "name": "Emily Fernandez",
+      "roles": [
+        {
+          "name": "Recent Graduate",
+          "description": "Engages with alumni network for career opportunities."
+        }
+      ]
+    },
+    {
+      "id": 4102,
+      "name": "Anthea Contreras",
+      "roles": [
+        {
+          "name": "Alumni Network Administrator",
+          "description": "Manages the subnet and oversees all technical services for alumni."
+        }
+      ]
+    },
+    {
+      "id": 4103,
+      "name": "Charles Garcia",
+      "roles": [
+        {
+          "name": "Event Volunteer",
+          "description": "Supports organization and management of alumni events."
+        }
+      ]
+    },
+    {
+      "id": 4104,
+      "name": "Emily Figueroa",
+      "roles": [
+        {
+          "name": "Alumni Events Coordinator",
+          "description": "Plans and manages reunions, workshops, and alumni gatherings."
+        }
+      ]
+    },
+    {
+      "id": 4105,
+      "name": "Regina Matthews",
+      "roles": [
+        {
+          "name": "Digital Communications Specialist",
+          "description": "Maintains alumni-facing displays and digital signage."
+        }
+      ]
+    },
+    {
+      "id": 4106,
+      "name": "Garfield Morris",
+      "roles": [
+        {
+          "name": "Distinguished Alumnus",
+          "description": "Promotes the network to fellow graduates and supports mentorship. Employment contract terminates end of 2026."
+        }
+      ]
+    },
+    {
+      "id": 4107,
+      "name": "Georgina Oliver",
+      "roles": [
+        {
+          "name": "Facilities Coordinator",
+          "description": "Maintains campus facility access for alumni events."
+        }
+      ]
+    },
+    {
+      "id": 4108,
+      "name": "Melissa Olson",
+      "roles": [
+        {
+          "name": "Career Services Advisor",
+          "description": "Helps alumni connect with university-supported career services."
+        }
+      ]
+    },
+    {
+      "id": 4109,
+      "name": "Kari Davis",
+      "roles": [
+        {
+          "name": "Alumni Resource Librarian",
+          "description": "Manages exclusive digital resource access for alumni."
+        }
+      ]
+    },
+    {
+      "id": 4110,
+      "name": "Larry Cooper",
+      "roles": [
+        {
+          "name": "Networking Enthusiast",
+          "description": "Engages heavily with alumni networking opportunities."
+        }
+      ]
+    },
+    {
+      "id": 4111,
+      "name": "Randy Lopez",
+      "roles": [
+        {
+          "name": "Alumni Social Media Moderator",
+          "description": "Oversees online alumni community interactions."
+        }
+      ]
+    },
+    {
+      "id": 4112,
+      "name": "Adrian Sandoval",
+      "roles": [
+        {
+          "name": "Mentorship Platform Designer",
+          "description": "Develops tools that connect students and alumni for mentorship."
+        }
+      ]
+    },
+    {
+      "id": 4113,
+      "name": "Olga Estrada",
+      "roles": [
+        {
+          "name": "Event Space Manager",
+          "description": "Schedules and coordinates alumni-accessible venues."
+        }
+      ]
+    },
+    {
+      "id": 4114,
+      "name": "Yasmine Perez",
+      "roles": [
+        {
+          "name": "Alumni Volunteer",
+          "description": "Assists with administrative work for alumni events."
+        }
+      ]
+    },
+    {
+      "id": 4115,
+      "name": "Gregory Mendoza",
+      "roles": [
+        {
+          "name": "Newsletter Editor",
+          "description": "Prepares and manages distribution of alumni newsletters."
+        }
+      ]
+    },
+    {
+      "id": 4116,
+      "name": "Leila Contreras",
+      "roles": [
+        {
+          "name": "Alumni Historian",
+          "description": "Documents and shares alumni achievements on digital displays."
+        }
+      ]
+    },
+    {
+      "id": 4117,
+      "name": "Lucian Bates",
+      "roles": [
+        {
+          "name": "Business Networking Chair",
+          "description": "Leads business and professional networking events for alumni."
+        }
+      ]
+    },
+    {
+      "id": 4118,
+      "name": "Gail Jackson",
+      "roles": [
+        {
+          "name": "Fundraising Volunteer",
+          "description": "Supports fundraising efforts through outreach and campaigns."
+        }
+      ]
+    },
+    {
+      "id": 4119,
+      "name": "Joseph Holt",
+      "roles": [
+        {
+          "name": "Alumni Giving Platform Manager",
+          "description": "Manages the donation services and relationships with alumni donors."
+        }
+      ]
+    },
+    {
+      "id": 4120,
+      "name": "Jonas Kerbery",
+      "roles": [
+        {
+          "name": "Distinguished Alumnus",
+          "description": "Promotes the network to fellow graduates and supports mentorship. Also helps with thesis supervision."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+{
+  "subnet": {
+    "name": "Disaster Response",
+    "description": "This subnet supports the university's disaster response initiatives, providing access to emergency communication systems, data analysis tools, and collaboration platforms for coordinating relief efforts.",
+    "administrated_by": "Lois Salazar",
+    "devices": [
+      {
+        "id": 45300,
+        "ip": "10.0.55.4",
+        "type": "Server",
+        "services": [
+          {
+            "id": 45200,
+            "name": "Emergency Operations Center Portal",
+            "description": "Centralized dashboard for managing real-time data and response coordination.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "eoc.disaster.university.edu"
+        ],
+        "owner": "Lois Salazar"
+      },
+      {
+        "id": 45301,
+        "ip": "10.0.55.5",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ronald Anderson"
+      },
+      {
+        "id": 45302,
+        "ip": "10.0.55.6",
+        "type": "Server",
+        "services": [
+          {
+            "id": 45201,
+            "name": "Disaster Communication Relay",
+            "description": "VoIP and messaging relay for secure team communication.",
+            "protocol": "sip",
+            "port": 5060
+          }
+        ],
+        "domains": [
+          "commrel.disaster.university.edu"
+        ],
+        "owner": "Nina Harper"
+      },
+      {
+        "id": 45303,
+        "ip": "10.0.55.7",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 45202,
+            "name": "Seismic Sensor Feed",
+            "description": "Live seismic activity reporting from deployed sensors.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Tim Wade"
+      },
+      {
+        "id": 45304,
+        "ip": "10.0.55.8",
+        "type": "Server",
+        "services": [
+          {
+            "id": 45203,
+            "name": "Resource Inventory Database",
+            "description": "Tracks emergency resources and deployment across campus.",
+            "protocol": "postgresql",
+            "port": 5432
+          }
+        ],
+        "domains": [
+          "inventory.disaster.university.edu"
+        ],
+        "owner": "Richard Schneider"
+      },
+      {
+        "id": 45305,
+        "ip": "10.0.55.9",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Frances Palmer"
+      },
+      {
+        "id": 45306,
+        "ip": "10.0.55.10",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 45204,
+            "name": "Weather Station Service",
+            "description": "Real-time updates on weather conditions during a disaster.",
+            "protocol": "http",
+            "port": 8081
+          }
+        ],
+        "domains": [],
+        "owner": "Harold White"
+      },
+      {
+        "id": 45307,
+        "ip": "10.0.55.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jorge Sandoval"
+      },
+      {
+        "id": 45308,
+        "ip": "10.0.55.12",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 45205,
+            "name": "Mobile Drone Feed",
+            "description": "Live drone video and data streaming for situational awareness.",
+            "protocol": "rtsp",
+            "port": 554
+          }
+        ],
+        "domains": [],
+        "owner": "Emily Perkins"
+      },
+      {
+        "id": 45309,
+        "ip": "10.0.55.13",
+        "type": "PC",
+        "services": [
+          {
+            "id": 45206,
+            "name": "Secure Remote Access",
+            "description": "SSH access for off-site disaster response team members.",
+            "protocol": "ssh",
+            "port": 22
+          }
+        ],
+        "domains": [],
+        "owner": "Valerie Cruz"
+      },
+      {
+        "id": 45310,
+        "ip": "10.0.55.14",
+        "type": "Server",
+        "services": [
+          {
+            "id": 45207,
+            "name": "Geospatial Data Analysis Tool",
+            "description": "Maps and analyzes disaster-impacted areas.",
+            "protocol": "https",
+            "port": 8843
+          }
+        ],
+        "domains": [
+          "geo.disaster.university.edu"
+        ],
+        "owner": "Jessica Pierce"
+      },
+      {
+        "id": 45311,
+        "ip": "10.0.55.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Yvette Santiago"
+      },
+      {
+        "id": 45312,
+        "ip": "10.0.55.16",
+        "type": "Server",
+        "services": [
+          {
+            "id": 45208,
+            "name": "Emergency Notification Broadcast",
+            "description": "Pushes mass alerts to students and staff.",
+            "protocol": "https",
+            "port": 4443
+          }
+        ],
+        "domains": [
+          "alert.disaster.university.edu"
+        ],
+        "owner": "Jean Burns"
+      },
+      {
+        "id": 45313,
+        "ip": "10.0.55.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Geoffrey White"
+      },
+      {
+        "id": 45314,
+        "ip": "10.0.55.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Irma Burns"
+      },
+      {
+        "id": 45315,
+        "ip": "10.0.55.19",
+        "type": "Server",
+        "services": [
+          {
+            "id": 45209,
+            "name": "Medical Triage Platform",
+            "description": "Supports virtual triage and connects to campus health services.",
+            "protocol": "https",
+            "port": 9443
+          }
+        ],
+        "domains": [
+          "triage.disaster.university.edu"
+        ],
+        "owner": "Timothy Ross"
+      },
+      {
+        "id": 45316,
+        "ip": "10.0.55.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Molly Richards"
+      },
+      {
+        "id": 45317,
+        "ip": "10.0.55.21",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 45210,
+            "name": "Power Grid Monitoring",
+            "description": "Monitors interruptions and restoration in campus power supply.",
+            "protocol": "http",
+            "port": 8000
+          }
+        ],
+        "domains": [],
+        "owner": "Ishmael Jones"
+      },
+      {
+        "id": 45318,
+        "ip": "10.0.55.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Hilda Harrison"
+      },
+      {
+        "id": 45319,
+        "ip": "10.0.55.23",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 45211,
+            "name": "Flood Sensor Service",
+            "description": "Reports water levels in vulnerable campus zones.",
+            "protocol": "mqtt",
+            "port": 1885
+          }
+        ],
+        "domains": [],
+        "owner": "Desmond Morales"
+      },
+      {
+        "id": 45320,
+        "ip": "10.0.55.24",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 45212,
+            "name": "Building Access Control Monitor",
+            "description": "Ensures controlled access to shelters during disasters.",
+            "protocol": "https",
+            "port": 9444
+          }
+        ],
+        "domains": [],
+        "owner": "Jacques Li"
+      }
+    ],
+    "network_prefix": "10.0.55.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 45100,
+      "name": "Lois Salazar",
+      "roles": [
+        {
+          "name": "Disaster Response IT Lead",
+          "description": "Heads the coordination of IT resources for disaster preparedness and response."
+        },
+        {
+          "name": "Emergency Operations Portal Admin",
+          "description": "Maintains core response dashboard and analytics."
+        }
+      ]
+    },
+    {
+      "id": 45101,
+      "name": "Ronald Anderson",
+      "roles": [
+        {
+          "name": "Incident Response Coordinator",
+          "description": "Organizes field teams and manages the disaster logistics schedule."
+        }
+      ]
+    },
+    {
+      "id": 45102,
+      "name": "Nina Harper",
+      "roles": [
+        {
+          "name": "Disaster Communications Engineer",
+          "description": "Designs and maintains emergency communications infrastructure."
+        }
+      ]
+    },
+    {
+      "id": 45103,
+      "name": "Tim Wade",
+      "roles": [
+        {
+          "name": "Seismic Monitoring Specialist",
+          "description": "Monitors seismic activity and deployment of campus sensors."
+        }
+      ]
+    },
+    {
+      "id": 45104,
+      "name": "Richard Schneider",
+      "roles": [
+        {
+          "name": "Resource and Asset Analyst",
+          "description": "Oversees the inventory of disaster response resources."
+        }
+      ]
+    },
+    {
+      "id": 45105,
+      "name": "Frances Palmer",
+      "roles": [
+        {
+          "name": "Volunteer Coordination Officer",
+          "description": "Coordinates with student and staff volunteers during disaster events."
+        }
+      ]
+    },
+    {
+      "id": 45106,
+      "name": "Harold White",
+      "roles": [
+        {
+          "name": "Weather Data Specialist",
+          "description": "Operates campus weather stations for disaster preparedness."
+        }
+      ]
+    },
+    {
+      "id": 45107,
+      "name": "Jorge Sandoval",
+      "roles": [
+        {
+          "name": "Field Operations Commander",
+          "description": "Leads field operations to affected campus zones."
+        }
+      ]
+    },
+    {
+      "id": 45108,
+      "name": "Emily Perkins",
+      "roles": [
+        {
+          "name": "Drone Pilot & Data Technician",
+          "description": "Handles drone logistics and live feed during disaster assessment."
+        }
+      ]
+    },
+    {
+      "id": 45109,
+      "name": "Valerie Cruz",
+      "roles": [
+        {
+          "name": "Remote Response Liaison",
+          "description": "Ensures secure access for remote disaster response specialists."
+        }
+      ]
+    },
+    {
+      "id": 45110,
+      "name": "Jessica Pierce",
+      "roles": [
+        {
+          "name": "Geospatial Analyst",
+          "description": "Processes and interprets geospatial data to inform disaster response decisions."
+        }
+      ]
+    },
+    {
+      "id": 45111,
+      "name": "Yvette Santiago",
+      "roles": [
+        {
+          "name": "Humanitarian Logistics Support",
+          "description": "Manages distribution of aid and campus relief supplies."
+        }
+      ]
+    },
+    {
+      "id": 45112,
+      "name": "Jean Burns",
+      "roles": [
+        {
+          "name": "Public Alert Officer",
+          "description": "Drafts and manages system-wide emergency notifications."
+        }
+      ]
+    },
+    {
+      "id": 45113,
+      "name": "Geoffrey White",
+      "roles": [
+        {
+          "name": "Medical Response Logistics",
+          "description": "Coordinates supplies and logistics for campus medical response."
+        }
+      ]
+    },
+    {
+      "id": 45114,
+      "name": "Irma Burns",
+      "roles": [
+        {
+          "name": "Shelter Management Coordinator",
+          "description": "Supervises setup and operation of on-campus shelters."
+        }
+      ]
+    },
+    {
+      "id": 45115,
+      "name": "Timothy Ross",
+      "roles": [
+        {
+          "name": "Campus Medical Director",
+          "description": "Oversees triage and collaboration with health services during disasters."
+        }
+      ]
+    },
+    {
+      "id": 45116,
+      "name": "Molly Richards",
+      "roles": [
+        {
+          "name": "Data Entry & Documentation Specialist",
+          "description": "Manages incoming disaster data and incident documentation."
+        }
+      ]
+    },
+    {
+      "id": 45117,
+      "name": "Ishmael Jones",
+      "roles": [
+        {
+          "name": "Utilities Monitoring Technician",
+          "description": "Supervises the automated monitoring systems for campus utilities."
+        }
+      ]
+    },
+    {
+      "id": 45118,
+      "name": "Hilda Harrison",
+      "roles": [
+        {
+          "name": "First Responder Support",
+          "description": "Provides communication and technical support to campus responders."
+        }
+      ]
+    },
+    {
+      "id": 45119,
+      "name": "Desmond Morales",
+      "roles": [
+        {
+          "name": "Flood Risk Monitor",
+          "description": "Manages flood sensor deployments and reporting on campus."
+        }
+      ]
+    },
+    {
+      "id": 45120,
+      "name": "Jacques Li",
+      "roles": [
+        {
+          "name": "Security & Access Officer",
+          "description": "Maintains digital and physical access protocols under disaster response plans."
+        }
+      ]
+    }
+  ]
+}

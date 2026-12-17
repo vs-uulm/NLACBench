@@ -1,0 +1,457 @@
+{
+  "subnet": {
+    "name": "Community Engagement",
+    "description": "This subnet supports community service initiatives, providing resources for outreach programs, volunteer coordination, and communication.",
+    "administrated_by": "Maureen Jones",
+    "devices": [
+      {
+        "id": 21300,
+        "ip": "10.0.31.10",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jeff Young"
+      },
+      {
+        "id": 21301,
+        "ip": "10.0.31.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Gus Medina"
+      },
+      {
+        "id": 21302,
+        "ip": "10.0.31.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Maureen Jones"
+      },
+      {
+        "id": 21303,
+        "ip": "10.0.31.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jake Morgan"
+      },
+      {
+        "id": 21304,
+        "ip": "10.0.31.14",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Xena Williams"
+      },
+      {
+        "id": 21305,
+        "ip": "10.0.31.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Michael Long"
+      },
+      {
+        "id": 21306,
+        "ip": "10.0.31.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Josephine Newman"
+      },
+      {
+        "id": 21307,
+        "ip": "10.0.31.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Alexandra Sims"
+      },
+      {
+        "id": 21308,
+        "ip": "10.0.31.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Stephanie Bailey"
+      },
+      {
+        "id": 21309,
+        "ip": "10.0.31.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Susan Gibson"
+      },
+      {
+        "id": 21310,
+        "ip": "10.0.31.20",
+        "type": "Server",
+        "services": [
+          {
+            "id": 21200,
+            "name": "Volunteer Management Portal",
+            "description": "Web portal for coordinating volunteer registrations, events, and communications.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "volunteers.community.university.edu"
+        ],
+        "owner": "Bernadette Park"
+      },
+      {
+        "id": 21311,
+        "ip": "10.0.31.21",
+        "type": "Server",
+        "services": [
+          {
+            "id": 21201,
+            "name": "Community Outreach Scheduler",
+            "description": "Central scheduling tool for community outreach events and resource bookings.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "scheduler.community.university.edu"
+        ],
+        "owner": "Camilla May"
+      },
+      {
+        "id": 21312,
+        "ip": "10.0.31.22",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 21202,
+            "name": "Event Attendance QR Scanner",
+            "description": "IoT device at entry points, scans QR codes to log event participation.",
+            "protocol": "tcp",
+            "port": 55000
+          }
+        ],
+        "domains": [],
+        "owner": "Glen Barrett"
+      },
+      {
+        "id": 21313,
+        "ip": "10.0.31.23",
+        "type": "Server",
+        "services": [
+          {
+            "id": 21203,
+            "name": "Community Feedback Collection",
+            "description": "Collects and analyzes surveys and feedback from community event participants.",
+            "protocol": "https",
+            "port": 9443
+          }
+        ],
+        "domains": [
+          "feedback.community.university.edu"
+        ],
+        "owner": "Nydia Walker"
+      },
+      {
+        "id": 21314,
+        "ip": "10.0.31.24",
+        "type": "Server",
+        "services": [
+          {
+            "id": 21204,
+            "name": "Resource Donation Platform",
+            "description": "Manages physical and digital resource donations for community projects.",
+            "protocol": "https",
+            "port": 7443
+          }
+        ],
+        "domains": [
+          "donations.community.university.edu"
+        ],
+        "owner": "Horace Gonzales"
+      },
+      {
+        "id": 21315,
+        "ip": "10.0.31.25",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 21205,
+            "name": "Digital Notice Board",
+            "description": "IoT display board posting announcements and alerts for community events.",
+            "protocol": "tcp",
+            "port": 56000
+          }
+        ],
+        "domains": [],
+        "owner": "Beverley Leonard"
+      },
+      {
+        "id": 21316,
+        "ip": "10.0.31.26",
+        "type": "Server",
+        "services": [
+          {
+            "id": 21206,
+            "name": "Outreach Email Relay",
+            "description": "Manages emails sent to volunteers and community partners.",
+            "protocol": "smtp",
+            "port": 25
+          }
+        ],
+        "domains": [
+          "mail.community.university.edu"
+        ],
+        "owner": "Margaret Crawford"
+      },
+      {
+        "id": 21317,
+        "ip": "10.0.31.27",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 21207,
+            "name": "Weather Sensor",
+            "description": "IoT device reports weather updates for outdoor event planning.",
+            "protocol": "udp",
+            "port": 10500
+          }
+        ],
+        "domains": [],
+        "owner": "Byron Mendez"
+      },
+      {
+        "id": 21318,
+        "ip": "10.0.31.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Thomas Barrett"
+      },
+      {
+        "id": 21319,
+        "ip": "10.0.31.29",
+        "type": "Server",
+        "services": [
+          {
+            "id": 21208,
+            "name": "Community Photo Archive",
+            "description": "Stores and shares official photos from community projects and events.",
+            "protocol": "https",
+            "port": 9444
+          }
+        ],
+        "domains": [
+          "photos.community.university.edu"
+        ],
+        "owner": "Alonzo Soto"
+      }
+    ],
+    "network_prefix": "10.0.31.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 21100,
+      "name": "Jeff Young",
+      "roles": [
+        {
+          "name": "Student Volunteer",
+          "description": "Assists in various community outreach events and supports logistical operations."
+        }
+      ]
+    },
+    {
+      "id": 21101,
+      "name": "Gus Medina",
+      "roles": [
+        {
+          "name": "Community Partnership Liaison",
+          "description": "Manages partnerships between the university and external community organizations."
+        }
+      ]
+    },
+    {
+      "id": 21102,
+      "name": "Maureen Jones",
+      "roles": [
+        {
+          "name": "Community Engagement Coordinator",
+          "description": "Oversees all community engagement efforts and administrates the Community Engagement subnet."
+        }
+      ]
+    },
+    {
+      "id": 21103,
+      "name": "Jake Morgan",
+      "roles": [
+        {
+          "name": "Field Event Organizer",
+          "description": "Coordinates outdoor and off-campus outreach activities."
+        }
+      ]
+    },
+    {
+      "id": 21104,
+      "name": "Xena Williams",
+      "roles": [
+        {
+          "name": "Volunteer Training Lead",
+          "description": "Designs and conducts volunteer training programs."
+        }
+      ]
+    },
+    {
+      "id": 21105,
+      "name": "Michael Long",
+      "roles": [
+        {
+          "name": "Digital Communications Specialist",
+          "description": "Manages social media and online presence for community programs."
+        }
+      ]
+    },
+    {
+      "id": 21106,
+      "name": "Josephine Newman",
+      "roles": [
+        {
+          "name": "Data Analyst",
+          "description": "Analyzes volunteer and community survey data for impact reporting."
+        }
+      ]
+    },
+    {
+      "id": 21107,
+      "name": "Alexandra Sims",
+      "roles": [
+        {
+          "name": "Volunteer Coordinator",
+          "description": "Recruits and schedules volunteers for various outreach projects."
+        }
+      ]
+    },
+    {
+      "id": 21108,
+      "name": "Stephanie Bailey",
+      "roles": [
+        {
+          "name": "Community Outreach Intern",
+          "description": "Supports planning and execution of outreach activities as an intern."
+        }
+      ]
+    },
+    {
+      "id": 21109,
+      "name": "Susan Gibson",
+      "roles": [
+        {
+          "name": "Inclusivity Advocate",
+          "description": "Ensures accessibility and inclusivity in all community engagement efforts."
+        }
+      ]
+    },
+    {
+      "id": 21110,
+      "name": "Bernadette Park",
+      "roles": [
+        {
+          "name": "Volunteer Systems Administrator",
+          "description": "Maintains software and portal access for volunteer activity tracking."
+        }
+      ]
+    },
+    {
+      "id": 21111,
+      "name": "Camilla May",
+      "roles": [
+        {
+          "name": "Scheduling Officer",
+          "description": "Manages scheduling of events, spaces, and volunteer shifts."
+        }
+      ]
+    },
+    {
+      "id": 21112,
+      "name": "Glen Barrett",
+      "roles": [
+        {
+          "name": "Technical Support Volunteer",
+          "description": "Provides technical support, installs and manages IoT devices for events."
+        }
+      ]
+    },
+    {
+      "id": 21113,
+      "name": "Nydia Walker",
+      "roles": [
+        {
+          "name": "Feedback Analyst",
+          "description": "Oversees collection and analysis of community feedback data."
+        }
+      ]
+    },
+    {
+      "id": 21114,
+      "name": "Horace Gonzales",
+      "roles": [
+        {
+          "name": "Resource Donations Lead",
+          "description": "Coordinates the donation and distribution of community resources."
+        }
+      ]
+    },
+    {
+      "id": 21115,
+      "name": "Beverley Leonard",
+      "roles": [
+        {
+          "name": "Digital Announcements Manager",
+          "description": "Curates and publishes digital notice content for campus events."
+        }
+      ]
+    },
+    {
+      "id": 21116,
+      "name": "Margaret Crawford",
+      "roles": [
+        {
+          "name": "Communications Director",
+          "description": "Oversees communications and outreach email campaigns."
+        }
+      ]
+    },
+    {
+      "id": 21117,
+      "name": "Byron Mendez",
+      "roles": [
+        {
+          "name": "Event Planning Assistant",
+          "description": "Assists with logistics and environmental monitoring for outdoor initiatives."
+        }
+      ]
+    },
+    {
+      "id": 21118,
+      "name": "Thomas Barrett",
+      "roles": [
+        {
+          "name": "Community Journalism Student",
+          "description": "Covers stories, writes articles, and documents events for the program."
+        }
+      ]
+    },
+    {
+      "id": 21119,
+      "name": "Alonzo Soto",
+      "roles": [
+        {
+          "name": "Community Photo Archivist",
+          "description": "Organizes and preserves media collections from past and ongoing outreach programs."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "subnet": {
+    "name": "Mathematical Modeling",
+    "description": "This subnet supports mathematical modeling research, providing access to simulation software, data analysis tools, and collaboration platforms.",
+    "administrated_by": "Juliana Alexander",
+    "devices": [
+      {
+        "id": 30300,
+        "ip": "10.0.40.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 30200,
+            "name": "Matlab Compute Node",
+            "description": "Remote Matlab execution for simulation runs.",
+            "protocol": "tcp",
+            "port": 9001
+          }
+        ],
+        "domains": [],
+        "owner": "Jessie Palmer"
+      },
+      {
+        "id": 30301,
+        "ip": "10.0.40.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Toby White"
+      },
+      {
+        "id": 30302,
+        "ip": "10.0.40.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Tim Torres"
+      },
+      {
+        "id": 30303,
+        "ip": "10.0.40.13",
+        "type": "PC",
+        "services": [
+          {
+            "id": 30201,
+            "name": "Jupyter Notebook",
+            "description": "Notebook server for collaborative Python data analysis.",
+            "protocol": "tcp",
+            "port": 8888
+          }
+        ],
+        "domains": [
+          "notebooks.mathmodeling.university.com"
+        ],
+        "owner": "Ignatius Hughes"
+      },
+      {
+        "id": 30304,
+        "ip": "10.0.40.14",
+        "type": "Server",
+        "services": [
+          {
+            "id": 30202,
+            "name": "Cluster Job Scheduler",
+            "description": "Handles batch job scheduling across the modeling cluster.",
+            "protocol": "tcp",
+            "port": 8081
+          }
+        ],
+        "domains": [
+          "scheduler.mathmodeling.university.com"
+        ],
+        "owner": "Juliana Alexander"
+      },
+      {
+        "id": 30305,
+        "ip": "10.0.40.15",
+        "type": "PC",
+        "services": [
+          {
+            "id": 30203,
+            "name": "RStudio Server",
+            "description": "Remotely accessible RStudio environment for statistics and modeling.",
+            "protocol": "tcp",
+            "port": 8787
+          }
+        ],
+        "domains": [],
+        "owner": "Victoria Schmidt"
+      },
+      {
+        "id": 30306,
+        "ip": "10.0.40.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Sarah Russell"
+      },
+      {
+        "id": 30307,
+        "ip": "10.0.40.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Heidi Rios"
+      },
+      {
+        "id": 30308,
+        "ip": "10.0.40.18",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 30204,
+            "name": "Sensor Data Streamer",
+            "description": "Streams real-time data from lab sensors to the cluster.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Josh Pham"
+      },
+      {
+        "id": 30309,
+        "ip": "10.0.40.19",
+        "type": "Server",
+        "services": [
+          {
+            "id": 30205,
+            "name": "Results Repository",
+            "description": "Version-controlled storage of simulation results and scripts.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "repo.mathmodeling.university.com"
+        ],
+        "owner": "James Ford"
+      },
+      {
+        "id": 30310,
+        "ip": "10.0.40.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Deborah Wang"
+      },
+      {
+        "id": 30311,
+        "ip": "10.0.40.21",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Forrest Adams"
+      },
+      {
+        "id": 30312,
+        "ip": "10.0.40.22",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 30206,
+            "name": "Weather Sensor Gateway",
+            "description": "Collects and forwards meteorological sensor data for modeling.",
+            "protocol": "http",
+            "port": 8080
+          }
+        ],
+        "domains": [],
+        "owner": "Gail Frazier"
+      },
+      {
+        "id": 30313,
+        "ip": "10.0.40.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Evelyn Hudson"
+      },
+      {
+        "id": 30314,
+        "ip": "10.0.40.24",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Robin Owens"
+      },
+      {
+        "id": 30315,
+        "ip": "10.0.40.25",
+        "type": "Server",
+        "services": [
+          {
+            "id": 30207,
+            "name": "Collaboration Platform",
+            "description": "Wikis, document sharing, and project management for modeling teams.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "collab.mathmodeling.university.com"
+        ],
+        "owner": "Louise Warren"
+      },
+      {
+        "id": 30316,
+        "ip": "10.0.40.26",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Arisha Frazier"
+      },
+      {
+        "id": 30317,
+        "ip": "10.0.40.27",
+        "type": "Server",
+        "services": [
+          {
+            "id": 30208,
+            "name": "Simulation Web Portal",
+            "description": "Web interface for launching and monitoring simulation jobs.",
+            "protocol": "https",
+            "port": 9443
+          }
+        ],
+        "domains": [
+          "portal.mathmodeling.university.com"
+        ],
+        "owner": "Arnold Burton"
+      },
+      {
+        "id": 30318,
+        "ip": "10.0.40.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lea Phillips"
+      },
+      {
+        "id": 30319,
+        "ip": "10.0.40.29",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 30209,
+            "name": "Whiteboard Capture Module",
+            "description": "Streams live digital whiteboard notes to the collaboration platform.",
+            "protocol": "ws",
+            "port": 8010
+          }
+        ],
+        "domains": [],
+        "owner": "Gregg Wade"
+      }
+    ],
+    "network_prefix": "10.0.40.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 30100,
+      "name": "Jessie Palmer",
+      "roles": [
+        {
+          "name": "Numerical Simulation Specialist",
+          "description": "Focuses on developing and running numerical simulations for complex systems."
+        }
+      ]
+    },
+    {
+      "id": 30101,
+      "name": "Toby White",
+      "roles": [
+        {
+          "name": "Research Assistant",
+          "description": "Assists faculty with data analysis and simulation setup."
+        }
+      ]
+    },
+    {
+      "id": 30102,
+      "name": "Tim Torres",
+      "roles": [
+        {
+          "name": "Graduate Student",
+          "description": "Works on modeling ecological systems using advanced mathematical tools."
+        }
+      ]
+    },
+    {
+      "id": 30103,
+      "name": "Ignatius Hughes",
+      "roles": [
+        {
+          "name": "Data Science Lead",
+          "description": "Leads data preprocessing and visualization tasks for research teams."
+        }
+      ]
+    },
+    {
+      "id": 30104,
+      "name": "Juliana Alexander",
+      "roles": [
+        {
+          "name": "Network Administrator",
+          "description": "Manages the mathematical modeling subnet and maintains research servers."
+        },
+        {
+          "name": "Faculty Advisor",
+          "description": "Supervises research projects and mentors students."
+        }
+      ]
+    },
+    {
+      "id": 30105,
+      "name": "Victoria Schmidt",
+      "roles": [
+        {
+          "name": "Statistician",
+          "description": "Provides expertise in statistical methods for modeling projects."
+        }
+      ]
+    },
+    {
+      "id": 30106,
+      "name": "Sarah Russell",
+      "roles": [
+        {
+          "name": "Simulation Technician",
+          "description": "Supports simulation runs and helps maintain software environments."
+        }
+      ]
+    },
+    {
+      "id": 30107,
+      "name": "Heidi Rios",
+      "roles": [
+        {
+          "name": "Visualization Specialist",
+          "description": "Creates advanced visualizations for simulation results."
+        }
+      ]
+    },
+    {
+      "id": 30108,
+      "name": "Josh Pham",
+      "roles": [
+        {
+          "name": "Lab Engineer",
+          "description": "Maintains and configures IoT devices used for real-world data collection."
+        }
+      ]
+    },
+    {
+      "id": 30109,
+      "name": "James Ford",
+      "roles": [
+        {
+          "name": "Code Repository Maintainer",
+          "description": "Oversees version control and storage solutions for modeling scripts and outputs."
+        }
+      ]
+    },
+    {
+      "id": 30110,
+      "name": "Deborah Wang",
+      "roles": [
+        {
+          "name": "Model Verification Analyst",
+          "description": "Verifies the correctness and integrity of mathematical models produced."
+        }
+      ]
+    },
+    {
+      "id": 30111,
+      "name": "Forrest Adams",
+      "roles": [
+        {
+          "name": "Applied Mathematician",
+          "description": "Applies mathematical theory to model complex real-world processes."
+        }
+      ]
+    },
+    {
+      "id": 30112,
+      "name": "Gail Frazier",
+      "roles": [
+        {
+          "name": "Environmental Data Collector",
+          "description": "Operates and maintains IoT weather sensors feeding data to models."
+        }
+      ]
+    },
+    {
+      "id": 30113,
+      "name": "Evelyn Hudson",
+      "roles": [
+        {
+          "name": "Scientific Writer",
+          "description": "Drafts and edits research papers and documentation for modeling results."
+        }
+      ]
+    },
+    {
+      "id": 30114,
+      "name": "Robin Owens",
+      "roles": [
+        {
+          "name": "Workshop Organizer",
+          "description": "Coordinates workshops on modeling topics and new software tools."
+        }
+      ]
+    },
+    {
+      "id": 30115,
+      "name": "Louise Warren",
+      "roles": [
+        {
+          "name": "Collaboration Facilitator",
+          "description": "Maintains tools for project management and team communication."
+        }
+      ]
+    },
+    {
+      "id": 30116,
+      "name": "Arisha Frazier",
+      "roles": [
+        {
+          "name": "Graduate Student",
+          "description": "Researches optimization techniques in mathematical modeling."
+        }
+      ]
+    },
+    {
+      "id": 30117,
+      "name": "Arnold Burton",
+      "roles": [
+        {
+          "name": "Simulation Portal Developer",
+          "description": "Designs and develops web portals for simulation submissions."
+        }
+      ]
+    },
+    {
+      "id": 30118,
+      "name": "Lea Phillips",
+      "roles": [
+        {
+          "name": "PhD Candidate",
+          "description": "Studies numerical algorithms for high-performance simulation."
+        }
+      ]
+    },
+    {
+      "id": 30119,
+      "name": "Gregg Wade",
+      "roles": [
+        {
+          "name": "IoT Integrator",
+          "description": "Develops digital whiteboards and interactive devices for collaboration spaces."
+        }
+      ]
+    }
+  ]
+}

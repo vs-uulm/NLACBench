@@ -1,0 +1,469 @@
+{
+  "subnet": {
+    "name": "Distance Learning",
+    "description": "A subnet designed for online courses, offering robust video conferencing tools, learning management systems, and resources for remote students.",
+    "administrated_by": "Maria Wang",
+    "devices": [
+      {
+        "id": 15300,
+        "ip": "10.0.25.4",
+        "type": "PC",
+        "services": [
+          {
+            "id": 15200,
+            "name": "Video Conference Client",
+            "description": "Client for participating in live-streamed lectures.",
+            "protocol": "tcp",
+            "port": 5000
+          }
+        ],
+        "domains": [],
+        "owner": "Gregory Schwartz"
+      },
+      {
+        "id": 15301,
+        "ip": "10.0.25.5",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Salvador Rice"
+      },
+      {
+        "id": 15302,
+        "ip": "10.0.25.6",
+        "type": "Laptop",
+        "services": [],
+        "domains": [],
+        "owner": "Paula Thomas"
+      },
+      {
+        "id": 15303,
+        "ip": "10.0.25.7",
+        "type": "PC",
+        "services": [
+          {
+            "id": 15201,
+            "name": "Remote Proctoring Client",
+            "description": "Client software for monitoring during online exams.",
+            "protocol": "udp",
+            "port": 5600
+          }
+        ],
+        "domains": [],
+        "owner": "Brentley Douglas"
+      },
+      {
+        "id": 15304,
+        "ip": "10.0.25.8",
+        "type": "Tablet",
+        "services": [],
+        "domains": [],
+        "owner": "Rochelle Padilla"
+      },
+      {
+        "id": 15305,
+        "ip": "10.0.25.9",
+        "type": "PC",
+        "services": [
+          {
+            "id": 15202,
+            "name": "Screen Sharing Service",
+            "description": "Shares screen for group discussions.",
+            "protocol": "tcp",
+            "port": 5601
+          }
+        ],
+        "domains": [],
+        "owner": "Tara Dixon"
+      },
+      {
+        "id": 15306,
+        "ip": "10.0.25.10",
+        "type": "Smartboard",
+        "services": [
+          {
+            "id": 15203,
+            "name": "Interactive Whiteboard Server",
+            "description": "Collaborative whiteboard for online classes.",
+            "protocol": "tcp",
+            "port": 7000
+          }
+        ],
+        "domains": [
+          "whiteboard.dlearning.university.edu"
+        ],
+        "owner": "Shannon Hamilton"
+      },
+      {
+        "id": 15307,
+        "ip": "10.0.25.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jacqueline Washington"
+      },
+      {
+        "id": 15308,
+        "ip": "10.0.25.12",
+        "type": "PC",
+        "services": [
+          {
+            "id": 15204,
+            "name": "Document Collaboration",
+            "description": "Real-time document editing access.",
+            "protocol": "tcp",
+            "port": 8081
+          }
+        ],
+        "domains": [],
+        "owner": "Alonzo Arnold"
+      },
+      {
+        "id": 15309,
+        "ip": "10.0.25.13",
+        "type": "Laptop",
+        "services": [],
+        "domains": [],
+        "owner": "Hugo Gutierrez"
+      },
+      {
+        "id": 15310,
+        "ip": "10.0.25.14",
+        "type": "Server",
+        "services": [
+          {
+            "id": 15205,
+            "name": "Learning Management System",
+            "description": "Hosts courses, assignments, and resources for remote students.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "lms.distance.university.edu"
+        ],
+        "owner": "Maria Wang"
+      },
+      {
+        "id": 15311,
+        "ip": "10.0.25.15",
+        "type": "Server",
+        "services": [
+          {
+            "id": 15206,
+            "name": "Video Conference Server",
+            "description": "Enables live sessions for large online classrooms.",
+            "protocol": "tcp",
+            "port": 7443
+          }
+        ],
+        "domains": [
+          "video.dlearning.university.edu"
+        ],
+        "owner": "Brian Jordan"
+      },
+      {
+        "id": 15312,
+        "ip": "10.0.25.16",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 15207,
+            "name": "Attendance Beacon",
+            "description": "Registers users' virtual attendance via proximity.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Elise Leon"
+      },
+      {
+        "id": 15313,
+        "ip": "10.0.25.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Benjamin Vargas"
+      },
+      {
+        "id": 15314,
+        "ip": "10.0.25.18",
+        "type": "Lab PC",
+        "services": [],
+        "domains": [],
+        "owner": "Hayden Kennedy"
+      },
+      {
+        "id": 15315,
+        "ip": "10.0.25.19",
+        "type": "Server",
+        "services": [
+          {
+            "id": 15208,
+            "name": "Exam Portal",
+            "description": "Secure portal for conducting online tests.",
+            "protocol": "https",
+            "port": 4500
+          }
+        ],
+        "domains": [
+          "exams.distance.university.edu"
+        ],
+        "owner": "Eugene Lewis"
+      },
+      {
+        "id": 15316,
+        "ip": "10.0.25.20",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 15209,
+            "name": "Environmental Monitor",
+            "description": "Monitors room conditions in remote proctored exam spaces.",
+            "protocol": "http",
+            "port": 8000
+          }
+        ],
+        "domains": [],
+        "owner": "Rudy Contreras"
+      },
+      {
+        "id": 15317,
+        "ip": "10.0.25.21",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Emery Hunter"
+      },
+      {
+        "id": 15318,
+        "ip": "10.0.25.22",
+        "type": "Laptop",
+        "services": [],
+        "domains": [],
+        "owner": "Margaret Peterson"
+      },
+      {
+        "id": 15319,
+        "ip": "10.0.25.23",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 15210,
+            "name": "Lecture Recording Sensor",
+            "description": "Automatically triggers and uploads lecture recordings.",
+            "protocol": "http",
+            "port": 8100
+          }
+        ],
+        "domains": [],
+        "owner": "Ivy Day"
+      }
+    ],
+    "network_prefix": "10.0.25.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 15100,
+      "name": "Gregory Schwartz",
+      "roles": [
+        {
+          "name": "Remote Mathematics Undergraduate",
+          "description": "Attends live and recorded classes, submits assignments, and participates in online group discussions."
+        }
+      ]
+    },
+    {
+      "id": 15101,
+      "name": "Salvador Rice",
+      "roles": [
+        {
+          "name": "Online Pedagogy Instructor",
+          "description": "Teaches instructional techniques for distance education and facilitates workshops."
+        }
+      ]
+    },
+    {
+      "id": 15102,
+      "name": "Paula Thomas",
+      "roles": [
+        {
+          "name": "Science Course Developer",
+          "description": "Creates and manages science content for the university LMS."
+        }
+      ]
+    },
+    {
+      "id": 15103,
+      "name": "Brentley Douglas",
+      "roles": [
+        {
+          "name": "Remote Exam Proctor",
+          "description": "Monitors assessments and ensures academic integrity in online exams."
+        }
+      ]
+    },
+    {
+      "id": 15104,
+      "name": "Rochelle Padilla",
+      "roles": [
+        {
+          "name": "Distance Learning Student",
+          "description": "Accesses lectures, assignments, and online materials for humanities courses."
+        }
+      ]
+    },
+    {
+      "id": 15105,
+      "name": "Tara Dixon",
+      "roles": [
+        {
+          "name": "Online Study Group Leader",
+          "description": "Organizes and leads peer-to-peer learning sessions using video chat and shared materials."
+        }
+      ]
+    },
+    {
+      "id": 15106,
+      "name": "Shannon Hamilton",
+      "roles": [
+        {
+          "name": "Virtual Classroom Facilitator",
+          "description": "Manages live class interactions, provides collaborative whiteboard access, and supports remote engagement."
+        }
+      ]
+    },
+    {
+      "id": 15107,
+      "name": "Jacqueline Washington",
+      "roles": [
+        {
+          "name": "Distance Learning TA",
+          "description": "Assists instructors in managing online coursework and discussion forums."
+        }
+      ]
+    },
+    {
+      "id": 15108,
+      "name": "Alonzo Arnold",
+      "roles": [
+        {
+          "name": "Online Project Collaborator",
+          "description": "Works closely with team members on group projects using document collaboration tools."
+        }
+      ]
+    },
+    {
+      "id": 15109,
+      "name": "Hugo Gutierrez",
+      "roles": [
+        {
+          "name": "Remote Access Student",
+          "description": "Connects from off-campus to participate in digital library sessions and attend live classes."
+        }
+      ]
+    },
+    {
+      "id": 15110,
+      "name": "Maria Wang",
+      "roles": [
+        {
+          "name": "Distance Learning Network Administrator",
+          "description": "Manages all backend systems for the distance learning subnet and user support."
+        }
+      ]
+    },
+    {
+      "id": 15111,
+      "name": "Brian Jordan",
+      "roles": [
+        {
+          "name": "Streaming Infrastructure Engineer",
+          "description": "Maintains the university's video conference and streaming platforms."
+        }
+      ]
+    },
+    {
+      "id": 15112,
+      "name": "Elise Leon",
+      "roles": [
+        {
+          "name": "Attendance Monitor Coordinator",
+          "description": "Oversees virtual attendance verification and engagement analytics."
+        }
+      ]
+    },
+    {
+      "id": 15113,
+      "name": "Benjamin Vargas",
+      "roles": [
+        {
+          "name": "Postgraduate Student",
+          "description": "Attends advanced lectures and acts as peer mentor for undergraduate students."
+        }
+      ]
+    },
+    {
+      "id": 15114,
+      "name": "Hayden Kennedy",
+      "roles": [
+        {
+          "name": "Lab Demonstrator (Online)",
+          "description": "Provides demonstrations and support for remote laboratory activities."
+        }
+      ]
+    },
+    {
+      "id": 15115,
+      "name": "Eugene Lewis",
+      "roles": [
+        {
+          "name": "Distance Testing Manager",
+          "description": "Oversees design and secure operation of the online exam portal."
+        }
+      ]
+    },
+    {
+      "id": 15116,
+      "name": "Rudy Contreras",
+      "roles": [
+        {
+          "name": "Learning Environment Specialist",
+          "description": "Monitors and ensures optimal virtual and physical conditions in proctored environments."
+        }
+      ]
+    },
+    {
+      "id": 15117,
+      "name": "Emery Hunter",
+      "roles": [
+        {
+          "name": "Digital Accessibility Advocate",
+          "description": "Promotes inclusion and accessibility in online course materials and platforms."
+        }
+      ]
+    },
+    {
+      "id": 15118,
+      "name": "Margaret Peterson",
+      "roles": [
+        {
+          "name": "Mobile Learning Enthusiast",
+          "description": "Focuses on accessing course content and collaborating through mobile devices."
+        }
+      ]
+    },
+    {
+      "id": 15119,
+      "name": "Ivy Day",
+      "roles": [
+        {
+          "name": "Lecture Content Curator",
+          "description": "Coordinates the automatic recording and archival of lecture content."
+        }
+      ]
+    }
+  ]
+}

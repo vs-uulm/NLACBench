@@ -1,0 +1,489 @@
+{
+  "subnet": {
+    "name": "Research Lab",
+    "description": "This subnet supports various research labs across disciplines, providing high-speed connections for data analysis, collaboration tools, and access to specialized software.",
+    "administrated_by": "Elliott Welch",
+    "devices": [
+      {
+        "id": 10300,
+        "ip": "10.0.20.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 10200,
+            "name": "Jupyter Notebook Server",
+            "description": "Web-based interactive computational environment for research and teaching.",
+            "protocol": "tcp",
+            "port": 8888
+          }
+        ],
+        "domains": [],
+        "owner": "Trevor Castro"
+      },
+      {
+        "id": 10301,
+        "ip": "10.0.20.11",
+        "type": "Server",
+        "services": [
+          {
+            "id": 10201,
+            "name": "Central Research Data Repository",
+            "description": "Stores all research datasets and makes them available across the subnet.",
+            "protocol": "tcp",
+            "port": 2049
+          }
+        ],
+        "domains": [
+          "data.researchlab.university.edu"
+        ],
+        "owner": "Elliott Welch"
+      },
+      {
+        "id": 10302,
+        "ip": "10.0.20.12",
+        "type": "PC",
+        "services": [
+          {
+            "id": 10202,
+            "name": "SPSS Remote",
+            "description": "Remote access to licensed statistical software for data analysis.",
+            "protocol": "tcp",
+            "port": 9030
+          }
+        ],
+        "domains": [],
+        "owner": "Candace Parks"
+      },
+      {
+        "id": 10303,
+        "ip": "10.0.20.13",
+        "type": "Server",
+        "services": [
+          {
+            "id": 10203,
+            "name": "High Performance Computing Queue",
+            "description": "Provides job submissions for parallel computation jobs.",
+            "protocol": "tcp",
+            "port": 8020
+          }
+        ],
+        "domains": [
+          "hpc.researchlab.university.edu"
+        ],
+        "owner": "June Hail"
+      },
+      {
+        "id": 10304,
+        "ip": "10.0.20.14",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 10204,
+            "name": "Laboratory Environment Monitor",
+            "description": "IoT device streaming live temperature, humidity, and air quality data.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Jefferson Lawrence"
+      },
+      {
+        "id": 10305,
+        "ip": "10.0.20.15",
+        "type": "Server",
+        "services": [
+          {
+            "id": 10205,
+            "name": "Project Collaboration Platform",
+            "description": "Hosts GitLab for collaborative source code and research document management.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "gitlab.researchlab.university.edu"
+        ],
+        "owner": "Kenneth Hill"
+      },
+      {
+        "id": 10306,
+        "ip": "10.0.20.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Kayla Johnson"
+      },
+      {
+        "id": 10307,
+        "ip": "10.0.20.17",
+        "type": "PC",
+        "services": [
+          {
+            "id": 10206,
+            "name": "Remote Desktop",
+            "description": "Allows remote graphical access for collaborative research sessions.",
+            "protocol": "rdp",
+            "port": 3389
+          }
+        ],
+        "domains": [],
+        "owner": "Kathleen Howard"
+      },
+      {
+        "id": 10308,
+        "ip": "10.0.20.18",
+        "type": "Server",
+        "services": [
+          {
+            "id": 10207,
+            "name": "AI Model Training Scheduler",
+            "description": "Schedules and manages AI/ML training tasks for research groups.",
+            "protocol": "tcp",
+            "port": 5000
+          }
+        ],
+        "domains": [
+          "ai.researchlab.university.edu"
+        ],
+        "owner": "Spencer Wong"
+      },
+      {
+        "id": 10309,
+        "ip": "10.0.20.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Karina Curtis"
+      },
+      {
+        "id": 10310,
+        "ip": "10.0.20.20",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 10208,
+            "name": "Microscope Camera Controller",
+            "description": "Automates and streams microscope camera feed for experiments.",
+            "protocol": "http",
+            "port": 8081
+          }
+        ],
+        "domains": [],
+        "owner": "Yvonne Dixon"
+      },
+      {
+        "id": 10311,
+        "ip": "10.0.20.21",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Mary Carroll"
+      },
+      {
+        "id": 10312,
+        "ip": "10.0.20.22",
+        "type": "Server",
+        "services": [
+          {
+            "id": 10209,
+            "name": "Secure Research File Storage",
+            "description": "Encrypted storage service for sensitive research data.",
+            "protocol": "sftp",
+            "port": 22
+          }
+        ],
+        "domains": [
+          "files.researchlab.university.edu"
+        ],
+        "owner": "Elvira Rivera"
+      },
+      {
+        "id": 10313,
+        "ip": "10.0.20.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Derrick Wood"
+      },
+      {
+        "id": 10314,
+        "ip": "10.0.20.24",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 10210,
+            "name": "Spectrometer Data Uploader",
+            "description": "Uploads spectrometry data directly to the Research Lab storage.",
+            "protocol": "https",
+            "port": 9443
+          }
+        ],
+        "domains": [],
+        "owner": "Brentley Gomez"
+      },
+      {
+        "id": 10315,
+        "ip": "10.0.20.25",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Joanna Mason"
+      },
+      {
+        "id": 10316,
+        "ip": "10.0.20.26",
+        "type": "Server",
+        "services": [
+          {
+            "id": 10211,
+            "name": "Research Software Licensing Server",
+            "description": "Serves floating licenses for specialized research applications.",
+            "protocol": "tcp",
+            "port": 27000
+          }
+        ],
+        "domains": [
+          "license.researchlab.university.edu"
+        ],
+        "owner": "Isaiah Schneider"
+      },
+      {
+        "id": 10317,
+        "ip": "10.0.20.27",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Cecilia Palmer"
+      },
+      {
+        "id": 10318,
+        "ip": "10.0.20.28",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 10212,
+            "name": "Automated Liquid Handler",
+            "description": "Allows remote control and monitoring for biology experiments.",
+            "protocol": "http",
+            "port": 8082
+          }
+        ],
+        "domains": [],
+        "owner": "Nolan Steele"
+      },
+      {
+        "id": 10319,
+        "ip": "10.0.20.29",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Pamela Davis"
+      }
+    ],
+    "network_prefix": "10.0.20.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 10100,
+      "name": "Trevor Castro",
+      "roles": [
+        {
+          "name": "Computational Science Researcher",
+          "description": "Conducts algorithmic data analyses, supports computational projects, and manages Jupyter resources."
+        }
+      ]
+    },
+    {
+      "id": 10101,
+      "name": "Elliott Welch",
+      "roles": [
+        {
+          "name": "Systems Administrator",
+          "description": "Leads the IT administration of the research lab subnet, and is responsible for data repository maintenance and uptime."
+        }
+      ]
+    },
+    {
+      "id": 10102,
+      "name": "Candace Parks",
+      "roles": [
+        {
+          "name": "Statistical Analyst",
+          "description": "Uses SPSS and other tools for advanced statistical analysis of research data."
+        }
+      ]
+    },
+    {
+      "id": 10103,
+      "name": "June Hail",
+      "roles": [
+        {
+          "name": "HPC Resource Manager",
+          "description": "Manages access and job scheduling for the lab's high performance computing resources."
+        }
+      ]
+    },
+    {
+      "id": 10104,
+      "name": "Jefferson Lawrence",
+      "roles": [
+        {
+          "name": "Environmental Sensor Specialist",
+          "description": "Maintains laboratory IoT sensor infrastructure for real-time environment monitoring."
+        }
+      ]
+    },
+    {
+      "id": 10105,
+      "name": "Kenneth Hill",
+      "roles": [
+        {
+          "name": "DevOps Engineer",
+          "description": "Maintains collaboration platforms and supports research software deployments."
+        }
+      ]
+    },
+    {
+      "id": 10106,
+      "name": "Kayla Johnson",
+      "roles": [
+        {
+          "name": "Graduate Student (Biology)",
+          "description": "Performs computational analyses in biology and collaborates on wet-lab digital records."
+        }
+      ]
+    },
+    {
+      "id": 10107,
+      "name": "Kathleen Howard",
+      "roles": [
+        {
+          "name": "Remote Collaboration Coordinator",
+          "description": "Facilitates inter-lab collaboration and remote research meetings."
+        }
+      ]
+    },
+    {
+      "id": 10108,
+      "name": "Spencer Wong",
+      "roles": [
+        {
+          "name": "AI/ML Infrastructure Lead",
+          "description": "Builds and manages cloud and on-premise resources for AI/ML research."
+        }
+      ]
+    },
+    {
+      "id": 10109,
+      "name": "Karina Curtis",
+      "roles": [
+        {
+          "name": "Chemistry Lab Analyst",
+          "description": "Conducts chemical experiments and processes instrument outputs."
+        }
+      ]
+    },
+    {
+      "id": 10110,
+      "name": "Yvonne Dixon",
+      "roles": [
+        {
+          "name": "Digital Microscopy Specialist",
+          "description": "Controls and automates microscopy cameras and imaging setup."
+        }
+      ]
+    },
+    {
+      "id": 10111,
+      "name": "Mary Carroll",
+      "roles": [
+        {
+          "name": "Physics Graduate Assistant",
+          "description": "Supports experiments, maintains lab equipment, and performs data collection."
+        }
+      ]
+    },
+    {
+      "id": 10112,
+      "name": "Elvira Rivera",
+      "roles": [
+        {
+          "name": "Research Data Protection Officer",
+          "description": "Ensures secure storage and transfer of confidential research material."
+        }
+      ]
+    },
+    {
+      "id": 10113,
+      "name": "Derrick Wood",
+      "roles": [
+        {
+          "name": "Physical Lab Technician",
+          "description": "Handles hardware installation and laboratory physical maintenance."
+        }
+      ]
+    },
+    {
+      "id": 10114,
+      "name": "Brentley Gomez",
+      "roles": [
+        {
+          "name": "Spectrometry Specialist",
+          "description": "Operates IoT-enabled spectrometers and uploads experimental data."
+        }
+      ]
+    },
+    {
+      "id": 10115,
+      "name": "Joanna Mason",
+      "roles": [
+        {
+          "name": "Graduate Researcher (Materials Science)",
+          "description": "Investigates properties of materials using lab instruments and computational tools."
+        }
+      ]
+    },
+    {
+      "id": 10116,
+      "name": "Isaiah Schneider",
+      "roles": [
+        {
+          "name": "Software Licensing Manager",
+          "description": "Manages software license distribution and oversees compliance for the lab."
+        }
+      ]
+    },
+    {
+      "id": 10117,
+      "name": "Cecilia Palmer",
+      "roles": [
+        {
+          "name": "Research Assistant",
+          "description": "Assists faculty and students in experiment setup and troubleshooting."
+        }
+      ]
+    },
+    {
+      "id": 10118,
+      "name": "Nolan Steele",
+      "roles": [
+        {
+          "name": "Automated Lab Robotics Engineer",
+          "description": "Develops and maintains IoT-connected robotic equipment for bio-lab automation."
+        }
+      ]
+    },
+    {
+      "id": 10119,
+      "name": "Pamela Davis",
+      "roles": [
+        {
+          "name": "Senior Experimental Scientist",
+          "description": "Designs experiments and oversees multiple research projects in the lab."
+        }
+      ]
+    }
+  ]
+}

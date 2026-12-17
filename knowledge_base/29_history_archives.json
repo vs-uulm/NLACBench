@@ -1,0 +1,477 @@
+{
+  "subnet": {
+    "name": "History Archives",
+    "description": "A subnet dedicated to historical research, providing access to digital archives, databases, and collaboration tools for historians.",
+    "administrated_by": "Sandra Byrd",
+    "devices": [
+      {
+        "id": 29300,
+        "ip": "10.0.39.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 29200,
+            "name": "Remote Archival Access",
+            "description": "SSH service for secure file transfer and access to digital archives.",
+            "protocol": "ssh",
+            "port": 22
+          }
+        ],
+        "domains": [],
+        "owner": "Jacques Harper"
+      },
+      {
+        "id": 29301,
+        "ip": "10.0.39.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Don Weaver"
+      },
+      {
+        "id": 29302,
+        "ip": "10.0.39.12",
+        "type": "Archive Server",
+        "services": [
+          {
+            "id": 29201,
+            "name": "Digital Archives Repository",
+            "description": "Primary server hosting digitized historical documents and manuscripts.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "archives.history.university.edu"
+        ],
+        "owner": "Sandra Byrd"
+      },
+      {
+        "id": 29303,
+        "ip": "10.0.39.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Berry Stevens"
+      },
+      {
+        "id": 29304,
+        "ip": "10.0.39.14",
+        "type": "PC",
+        "services": [
+          {
+            "id": 29202,
+            "name": "Research Notes Sync",
+            "description": "WebDAV server for synchronizing research notes and data.",
+            "protocol": "webdav",
+            "port": 5005
+          }
+        ],
+        "domains": [],
+        "owner": "Francis Ramirez"
+      },
+      {
+        "id": 29305,
+        "ip": "10.0.39.15",
+        "type": "IoT Document Scanner",
+        "services": [
+          {
+            "id": 29203,
+            "name": "Scan Upload",
+            "description": "REST API for uploading scanned documents directly to the archive.",
+            "protocol": "http",
+            "port": 8080
+          }
+        ],
+        "domains": [],
+        "owner": "Homer Lopez"
+      },
+      {
+        "id": 29306,
+        "ip": "10.0.39.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Eva Bryant"
+      },
+      {
+        "id": 29307,
+        "ip": "10.0.39.17",
+        "type": "PC",
+        "services": [
+          {
+            "id": 29204,
+            "name": "Historical Timeline Generator",
+            "description": "Web-based tool for generating collaborative historical timelines.",
+            "protocol": "http",
+            "port": 3000
+          }
+        ],
+        "domains": [
+          "timeline.history.university.edu"
+        ],
+        "owner": "Kent Gilbert"
+      },
+      {
+        "id": 29308,
+        "ip": "10.0.39.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ida Horton"
+      },
+      {
+        "id": 29309,
+        "ip": "10.0.39.19",
+        "type": "Book Scanner",
+        "services": [
+          {
+            "id": 29205,
+            "name": "PDF Generation Service",
+            "description": "Service for converting scanned images to PDF for archival.",
+            "protocol": "http",
+            "port": 6070
+          }
+        ],
+        "domains": [],
+        "owner": "Shannon Hill"
+      },
+      {
+        "id": 29310,
+        "ip": "10.0.39.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Catherine Pham"
+      },
+      {
+        "id": 29311,
+        "ip": "10.0.39.21",
+        "type": "Collaboration Server",
+        "services": [
+          {
+            "id": 29206,
+            "name": "Historian Chat Platform",
+            "description": "Collaborative real-time chat for historians working on joint projects.",
+            "protocol": "https",
+            "port": 4443
+          }
+        ],
+        "domains": [
+          "collab.history.university.edu"
+        ],
+        "owner": "Selena Haynes"
+      },
+      {
+        "id": 29312,
+        "ip": "10.0.39.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Heidi Padilla"
+      },
+      {
+        "id": 29313,
+        "ip": "10.0.39.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Luke Martin"
+      },
+      {
+        "id": 29314,
+        "ip": "10.0.39.24",
+        "type": "Metadata Server",
+        "services": [
+          {
+            "id": 29207,
+            "name": "Archival Metadata Index",
+            "description": "Searchable index of metadata for all archived resources.",
+            "protocol": "http",
+            "port": 9200
+          }
+        ],
+        "domains": [
+          "meta.history.university.edu"
+        ],
+        "owner": "Flora Schmidt"
+      },
+      {
+        "id": 29315,
+        "ip": "10.0.39.25",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ernest Haynes"
+      },
+      {
+        "id": 29316,
+        "ip": "10.0.39.26",
+        "type": "PC",
+        "services": [
+          {
+            "id": 29208,
+            "name": "Historical Maps Server",
+            "description": "Hosts digitized historical maps for research.",
+            "protocol": "https",
+            "port": 8043
+          }
+        ],
+        "domains": [
+          "maps.history.university.edu"
+        ],
+        "owner": "Dale Watts"
+      },
+      {
+        "id": 29317,
+        "ip": "10.0.39.27",
+        "type": "Book Checkout Kiosk",
+        "services": [
+          {
+            "id": 29209,
+            "name": "Archive Book Loan System",
+            "description": "Self-service book checkout system connected to archive inventory.",
+            "protocol": "https",
+            "port": 5555
+          }
+        ],
+        "domains": [],
+        "owner": "Lucia Vaughn"
+      },
+      {
+        "id": 29318,
+        "ip": "10.0.39.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Herman Davidson"
+      },
+      {
+        "id": 29319,
+        "ip": "10.0.39.29",
+        "type": "Backup Server",
+        "services": [
+          {
+            "id": 29210,
+            "name": "Archive Backup",
+            "description": "Nightly backup service for digital archive datasets.",
+            "protocol": "rsync",
+            "port": 873
+          }
+        ],
+        "domains": [
+          "backup.history.university.edu"
+        ],
+        "owner": "Kenneth Phillips"
+      }
+    ],
+    "network_prefix": "10.0.39.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 29100,
+      "name": "Jacques Harper",
+      "roles": [
+        {
+          "name": "Senior Archivist",
+          "description": "Oversees the organization and curation of digitized collections."
+        }
+      ]
+    },
+    {
+      "id": 29101,
+      "name": "Don Weaver",
+      "roles": [
+        {
+          "name": "Archival Research Associate",
+          "description": "Conducts research in historical records and supports digitization projects."
+        }
+      ]
+    },
+    {
+      "id": 29102,
+      "name": "Sandra Byrd",
+      "roles": [
+        {
+          "name": "History Archives Network Administrator",
+          "description": "Maintains and administers all network services and access."
+        },
+        {
+          "name": "Digitization Specialist",
+          "description": "Leads the technical efforts for digitizing historical content."
+        }
+      ]
+    },
+    {
+      "id": 29103,
+      "name": "Berry Stevens",
+      "roles": [
+        {
+          "name": "Postdoctoral Researcher",
+          "description": "Researches early modern history and utilizes the digital archives."
+        }
+      ]
+    },
+    {
+      "id": 29104,
+      "name": "Francis Ramirez",
+      "roles": [
+        {
+          "name": "Research Data Manager",
+          "description": "Maintains digital research notes and data synchronization protocols."
+        }
+      ]
+    },
+    {
+      "id": 29105,
+      "name": "Homer Lopez",
+      "roles": [
+        {
+          "name": "Digitization Assistant",
+          "description": "Operates IoT scanning devices and supports archive uploads."
+        }
+      ]
+    },
+    {
+      "id": 29106,
+      "name": "Eva Bryant",
+      "roles": [
+        {
+          "name": "Graduate Student - Medieval Studies",
+          "description": "Uses the archives for thesis research on medieval manuscripts."
+        }
+      ]
+    },
+    {
+      "id": 29107,
+      "name": "Kent Gilbert",
+      "roles": [
+        {
+          "name": "Timeline Visualization Developer",
+          "description": "Develops and manages the historical timeline generator application."
+        }
+      ]
+    },
+    {
+      "id": 29108,
+      "name": "Ida Horton",
+      "roles": [
+        {
+          "name": "Archival Volunteer",
+          "description": "Assists with indexing and cataloging archive additions."
+        }
+      ]
+    },
+    {
+      "id": 29109,
+      "name": "Shannon Hill",
+      "roles": [
+        {
+          "name": "Scanning Technician",
+          "description": "Operates book scanners and maintains conversion workflows."
+        }
+      ]
+    },
+    {
+      "id": 29110,
+      "name": "Catherine Pham",
+      "roles": [
+        {
+          "name": "Visiting Scholar",
+          "description": "Conducts research on Asian history using the digital archives."
+        }
+      ]
+    },
+    {
+      "id": 29111,
+      "name": "Selena Haynes",
+      "roles": [
+        {
+          "name": "Collaboration Platform Coordinator",
+          "description": "Administers the historian chat platform and joint project tools."
+        }
+      ]
+    },
+    {
+      "id": 29112,
+      "name": "Heidi Padilla",
+      "roles": [
+        {
+          "name": "Digital Exhibit Curator",
+          "description": "Designs digital history exhibits for educational outreach."
+        }
+      ]
+    },
+    {
+      "id": 29113,
+      "name": "Luke Martin",
+      "roles": [
+        {
+          "name": "Undergraduate Intern",
+          "description": "Assists with daily administration and digitization efforts."
+        }
+      ]
+    },
+    {
+      "id": 29114,
+      "name": "Flora Schmidt",
+      "roles": [
+        {
+          "name": "Metadata Manager",
+          "description": "Oversees the creation and maintenance of archival metadata indexes."
+        }
+      ]
+    },
+    {
+      "id": 29115,
+      "name": "Ernest Haynes",
+      "roles": [
+        {
+          "name": "History Professor",
+          "description": "Coordinates archive-based coursework and supervises student research."
+        }
+      ]
+    },
+    {
+      "id": 29116,
+      "name": "Dale Watts",
+      "roles": [
+        {
+          "name": "Maps Specialist",
+          "description": "Responsible for curating and digitizing historical maps."
+        }
+      ]
+    },
+    {
+      "id": 29117,
+      "name": "Lucia Vaughn",
+      "roles": [
+        {
+          "name": "Library Systems Liaison",
+          "description": "Manages the link between archive inventory and loan systems."
+        }
+      ]
+    },
+    {
+      "id": 29118,
+      "name": "Herman Davidson",
+      "roles": [
+        {
+          "name": "Archivist",
+          "description": "Handles daily maintenance and organization of the collections."
+        }
+      ]
+    },
+    {
+      "id": 29119,
+      "name": "Kenneth Phillips",
+      "roles": [
+        {
+          "name": "Backup and Disaster Recovery Officer",
+          "description": "Ensures regular backups of all archival datasets."
+        }
+      ]
+    }
+  ]
+}

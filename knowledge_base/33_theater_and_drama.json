@@ -1,0 +1,465 @@
+{
+  "subnet": {
+    "name": "Theater and Drama",
+    "description": "A subnet for theater and drama students, offering access to rehearsal spaces, production resources, and collaboration tools.",
+    "administrated_by": "Phyllis Chen",
+    "devices": [
+      {
+        "id": 33300,
+        "ip": "10.0.43.4",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Joshua Benson"
+      },
+      {
+        "id": 33301,
+        "ip": "10.0.43.5",
+        "type": "Server",
+        "services": [
+          {
+            "id": 33200,
+            "name": "Production Management Portal",
+            "description": "Coordinates scheduling, prop inventory, and production workflow.",
+            "protocol": "tcp",
+            "port": 8082
+          }
+        ],
+        "domains": [
+          "prodmgmt.theater.university.com"
+        ],
+        "owner": "Phyllis Chen"
+      },
+      {
+        "id": 33302,
+        "ip": "10.0.43.6",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Deborah Arnold"
+      },
+      {
+        "id": 33303,
+        "ip": "10.0.43.7",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Herbert Haynes"
+      },
+      {
+        "id": 33304,
+        "ip": "10.0.43.8",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Kendall Armstrong"
+      },
+      {
+        "id": 33305,
+        "ip": "10.0.43.9",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Declan Stone"
+      },
+      {
+        "id": 33306,
+        "ip": "10.0.43.10",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Juan Torres"
+      },
+      {
+        "id": 33307,
+        "ip": "10.0.43.11",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 33201,
+            "name": "Lighting Control Service",
+            "description": "Automates and schedules lighting scenes in rehearsal spaces.",
+            "protocol": "tcp",
+            "port": 9890
+          }
+        ],
+        "domains": [],
+        "owner": "Stanley Mcdonald"
+      },
+      {
+        "id": 33308,
+        "ip": "10.0.43.12",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 33202,
+            "name": "Stage Curtain Automation",
+            "description": "Allows digital control of opening and closing the main curtain.",
+            "protocol": "tcp",
+            "port": 9902
+          }
+        ],
+        "domains": [],
+        "owner": "Felix Wood"
+      },
+      {
+        "id": 33309,
+        "ip": "10.0.43.13",
+        "type": "Server",
+        "services": [
+          {
+            "id": 33203,
+            "name": "Script Sharing Service",
+            "description": "Hosts digital copies of scripts for actors and staff.",
+            "protocol": "tcp",
+            "port": 7070
+          }
+        ],
+        "domains": [
+          "scripts.theater.university.com"
+        ],
+        "owner": "Lloyd Silva"
+      },
+      {
+        "id": 33310,
+        "ip": "10.0.43.14",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 33204,
+            "name": "Rehearsal Room Audio Mixer Control",
+            "description": "Remote interface for switching input/output channels in room audio mixer.",
+            "protocol": "tcp",
+            "port": 8800
+          }
+        ],
+        "domains": [],
+        "owner": "Ishmael Evans"
+      },
+      {
+        "id": 33311,
+        "ip": "10.0.43.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jill Holt"
+      },
+      {
+        "id": 33312,
+        "ip": "10.0.43.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Tom Evans"
+      },
+      {
+        "id": 33313,
+        "ip": "10.0.43.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Eddie Rodriguez"
+      },
+      {
+        "id": 33314,
+        "ip": "10.0.43.18",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 33205,
+            "name": "Prop Tracking Sensor",
+            "description": "Tracks props leaving and entering storage rooms.",
+            "protocol": "tcp",
+            "port": 9910
+          }
+        ],
+        "domains": [],
+        "owner": "Thomas Holt"
+      },
+      {
+        "id": 33315,
+        "ip": "10.0.43.19",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 33206,
+            "name": "Costume Inventory Kiosk",
+            "description": "Self-service station to check in/out costumes for actors.",
+            "protocol": "tcp",
+            "port": 9915
+          }
+        ],
+        "domains": [],
+        "owner": "Holly Wallace"
+      },
+      {
+        "id": 33316,
+        "ip": "10.0.43.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Faith Yang"
+      },
+      {
+        "id": 33317,
+        "ip": "10.0.43.21",
+        "type": "Server",
+        "services": [
+          {
+            "id": 33207,
+            "name": "Collaboration Workspace",
+            "description": "Provides shared schedules, notices, and chat for the cast and crew.",
+            "protocol": "tcp",
+            "port": 8090
+          }
+        ],
+        "domains": [
+          "workspace.theater.university.com"
+        ],
+        "owner": "Jessie Hill"
+      },
+      {
+        "id": 33318,
+        "ip": "10.0.43.22",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 33208,
+            "name": "Green Room Occupancy Sensor",
+            "description": "Monitors the occupancy of the green room and displays availability online.",
+            "protocol": "tcp",
+            "port": 9905
+          }
+        ],
+        "domains": [],
+        "owner": "Jason Newman"
+      },
+      {
+        "id": 33319,
+        "ip": "10.0.43.23",
+        "type": "Server",
+        "services": [
+          {
+            "id": 33209,
+            "name": "Performance Archive Service",
+            "description": "Hosts video recordings of past plays for cast review and study.",
+            "protocol": "tcp",
+            "port": 9000
+          }
+        ],
+        "domains": [
+          "archive.theater.university.com"
+        ],
+        "owner": "Roland Reyes"
+      }
+    ],
+    "network_prefix": "10.0.43.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 33100,
+      "name": "Joshua Benson",
+      "roles": [
+        {
+          "name": "Lead Actor",
+          "description": "Plays main roles in major plays, responsible for bringing lead characters to life."
+        }
+      ]
+    },
+    {
+      "id": 33101,
+      "name": "Phyllis Chen",
+      "roles": [
+        {
+          "name": "Network Administrator",
+          "description": "Maintains and administers the Theater and Drama subnet and manages IT resources."
+        },
+        {
+          "name": "Production Manager",
+          "description": "Oversees the production process for department performances."
+        }
+      ]
+    },
+    {
+      "id": 33102,
+      "name": "Deborah Arnold",
+      "roles": [
+        {
+          "name": "Stage Manager",
+          "description": "Coordinates rehearsals and ensures smooth execution during performances."
+        }
+      ]
+    },
+    {
+      "id": 33103,
+      "name": "Herbert Haynes",
+      "roles": [
+        {
+          "name": "Set Designer",
+          "description": "Designs and builds scenery for department productions."
+        }
+      ]
+    },
+    {
+      "id": 33104,
+      "name": "Kendall Armstrong",
+      "roles": [
+        {
+          "name": "Lighting Technician",
+          "description": "Operates and maintains lighting systems for rehearsals and performances."
+        }
+      ]
+    },
+    {
+      "id": 33105,
+      "name": "Declan Stone",
+      "roles": [
+        {
+          "name": "Sound Engineer",
+          "description": "Handles audio mixing, effects, and sound design for productions."
+        }
+      ]
+    },
+    {
+      "id": 33106,
+      "name": "Juan Torres",
+      "roles": [
+        {
+          "name": "Supporting Actor",
+          "description": "Performs various supporting roles in productions and rehearsals."
+        }
+      ]
+    },
+    {
+      "id": 33107,
+      "name": "Stanley Mcdonald",
+      "roles": [
+        {
+          "name": "Lighting Automation Specialist",
+          "description": "Programs and configures intelligent lighting systems for theater spaces."
+        }
+      ]
+    },
+    {
+      "id": 33108,
+      "name": "Felix Wood",
+      "roles": [
+        {
+          "name": "Stage Automation Engineer",
+          "description": "Implements and manages automated stage systems and equipment."
+        }
+      ]
+    },
+    {
+      "id": 33109,
+      "name": "Lloyd Silva",
+      "roles": [
+        {
+          "name": "Script Supervisor",
+          "description": "Distributes scripts, manages script revisions, and provides script resources digitally."
+        }
+      ]
+    },
+    {
+      "id": 33110,
+      "name": "Ishmael Evans",
+      "roles": [
+        {
+          "name": "Audio Specialist",
+          "description": "Specializes in configuring room audio and remote audio solutions for rehearsals."
+        }
+      ]
+    },
+    {
+      "id": 33111,
+      "name": "Jill Holt",
+      "roles": [
+        {
+          "name": "Costume Designer",
+          "description": "Designs and manages costume inventory for all department productions."
+        }
+      ]
+    },
+    {
+      "id": 33112,
+      "name": "Tom Evans",
+      "roles": [
+        {
+          "name": "Choreographer",
+          "description": "Creates and directs movement routines for stage performances."
+        }
+      ]
+    },
+    {
+      "id": 33113,
+      "name": "Eddie Rodriguez",
+      "roles": [
+        {
+          "name": "Prop Master",
+          "description": "Manages all stage props, inventory, and retrieval systems."
+        }
+      ]
+    },
+    {
+      "id": 33114,
+      "name": "Thomas Holt",
+      "roles": [
+        {
+          "name": "Prop Inventory Technician",
+          "description": "Maintains prop tracking systems and assists the Prop Master."
+        }
+      ]
+    },
+    {
+      "id": 33115,
+      "name": "Holly Wallace",
+      "roles": [
+        {
+          "name": "Costume Inventory Assistant",
+          "description": "Assists with digital check-in and check-out of costumes through inventory kiosks."
+        }
+      ]
+    },
+    {
+      "id": 33116,
+      "name": "Faith Yang",
+      "roles": [
+        {
+          "name": "Makeup Artist",
+          "description": "Designs and applies makeup for actors during rehearsals and performances."
+        }
+      ]
+    },
+    {
+      "id": 33117,
+      "name": "Jessie Hill",
+      "roles": [
+        {
+          "name": "Collaboration Platform Facilitator",
+          "description": "Manages the digital workspace and facilitates communications among cast and crew."
+        }
+      ]
+    },
+    {
+      "id": 33118,
+      "name": "Jason Newman",
+      "roles": [
+        {
+          "name": "Facilities Monitor",
+          "description": "Responsible for ensuring the usability and readiness of performance spaces; manages green room sensors."
+        }
+      ]
+    },
+    {
+      "id": 33119,
+      "name": "Roland Reyes",
+      "roles": [
+        {
+          "name": "Performance Archivist",
+          "description": "Maintains the department's digital archive of performances for cast review."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "subnet": {
+    "name": "Engineering Workshop",
+    "description": "This subnet supports engineering students with access to CAD software, simulation tools, and resources for hands-on projects and workshops.",
+    "administrated_by": "Kendra Patel",
+    "devices": [
+      {
+        "id": 7300,
+        "ip": "10.0.17.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 7200,
+            "name": "CAD Workstation Service",
+            "description": "Personal workstation for advanced mechanical design using SolidWorks.",
+            "protocol": "tcp",
+            "port": 5900
+          }
+        ],
+        "domains": [],
+        "owner": "Helen Rodriguez"
+      },
+      {
+        "id": 7301,
+        "ip": "10.0.17.11",
+        "type": "PC",
+        "services": [
+          {
+            "id": 7201,
+            "name": "Simulation Service",
+            "description": "Finite element analysis service for student coursework.",
+            "protocol": "tcp",
+            "port": 7878
+          }
+        ],
+        "domains": [],
+        "owner": "Ankita Morrison"
+      },
+      {
+        "id": 7302,
+        "ip": "10.0.17.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Zelda Grant"
+      },
+      {
+        "id": 7303,
+        "ip": "10.0.17.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Beverley Luna"
+      },
+      {
+        "id": 7304,
+        "ip": "10.0.17.14",
+        "type": "PC",
+        "services": [
+          {
+            "id": 7202,
+            "name": "3D Printing Queue Client",
+            "description": "Job submission tool for the workshop's 3D printers.",
+            "protocol": "tcp",
+            "port": 3099
+          }
+        ],
+        "domains": [],
+        "owner": "Donna Wagner"
+      },
+      {
+        "id": 7305,
+        "ip": "10.0.17.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Johnathan Mendoza"
+      },
+      {
+        "id": 7306,
+        "ip": "10.0.17.20",
+        "type": "Server",
+        "services": [
+          {
+            "id": 7203,
+            "name": "Simulation Cluster Head Node",
+            "description": "Entry point and scheduler for parallel simulation jobs.",
+            "protocol": "tcp",
+            "port": 5050
+          },
+          {
+            "id": 7204,
+            "name": "License Server",
+            "description": "Manages licenses for engineering software such as MATLAB and SolidWorks.",
+            "protocol": "tcp",
+            "port": 27000
+          }
+        ],
+        "domains": [
+          "cluster.engworkshop.university.edu",
+          "license.engworkshop.university.edu"
+        ],
+        "owner": "Harvey Dunn"
+      },
+      {
+        "id": 7307,
+        "ip": "10.0.17.21",
+        "type": "Server",
+        "services": [
+          {
+            "id": 7205,
+            "name": "Resource Booking System",
+            "description": "Web interface for reserving lab time and devices.",
+            "protocol": "tcp",
+            "port": 8080
+          }
+        ],
+        "domains": [
+          "booking.engworkshop.university.edu"
+        ],
+        "owner": "Tina Le"
+      },
+      {
+        "id": 7308,
+        "ip": "10.0.17.30",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 7206,
+            "name": "Temperature Sensor API",
+            "description": "Collects and publishes environmental sensor data for the workshop.",
+            "protocol": "http",
+            "port": 5000
+          }
+        ],
+        "domains": [
+          "temp-sensor.engworkshop.university.edu"
+        ],
+        "owner": "William Vargas"
+      },
+      {
+        "id": 7309,
+        "ip": "10.0.17.31",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 7207,
+            "name": "3D Printer Interface",
+            "description": "Web control interface for Ultimaker S5 printer.",
+            "protocol": "http",
+            "port": 8090
+          }
+        ],
+        "domains": [
+          "3dprint1.engworkshop.university.edu"
+        ],
+        "owner": "Marian Cook"
+      },
+      {
+        "id": 7310,
+        "ip": "10.0.17.32",
+        "type": "Server",
+        "services": [
+          {
+            "id": 7208,
+            "name": "Workshop File Server",
+            "description": "Central storage for project files and simulation outputs.",
+            "protocol": "smb",
+            "port": 445
+          }
+        ],
+        "domains": [
+          "fs.engworkshop.university.edu"
+        ],
+        "owner": "Kendra Patel"
+      },
+      {
+        "id": 7311,
+        "ip": "10.0.17.33",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Hannah Fox"
+      },
+      {
+        "id": 7312,
+        "ip": "10.0.17.34",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Angus Nichols"
+      },
+      {
+        "id": 7313,
+        "ip": "10.0.17.35",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Angela Castro"
+      },
+      {
+        "id": 7314,
+        "ip": "10.0.17.36",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 7209,
+            "name": "Laser Cutter Web Controller",
+            "description": "Web dashboard for submitting and monitoring laser cutter jobs.",
+            "protocol": "http",
+            "port": 8866
+          }
+        ],
+        "domains": [
+          "lasercut.engworkshop.university.edu"
+        ],
+        "owner": "Shelby Pierce"
+      },
+      {
+        "id": 7315,
+        "ip": "10.0.17.40",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Oscar Long"
+      },
+      {
+        "id": 7316,
+        "ip": "10.0.17.41",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 7210,
+            "name": "Raspberry Pi Robotics Controller",
+            "description": "Control unit for the robotics testing station.",
+            "protocol": "tcp",
+            "port": 9999
+          }
+        ],
+        "domains": [
+          "robotics.engworkshop.university.edu"
+        ],
+        "owner": "Graham Carter"
+      },
+      {
+        "id": 7317,
+        "ip": "10.0.17.42",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Rosa Williams"
+      },
+      {
+        "id": 7318,
+        "ip": "10.0.17.43",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Georgia Benson"
+      },
+      {
+        "id": 7319,
+        "ip": "10.0.17.44",
+        "type": "Server",
+        "services": [
+          {
+            "id": 7211,
+            "name": "Workshop Wiki Server",
+            "description": "Collaborative wiki for sharing project documentation and guides.",
+            "protocol": "http",
+            "port": 8181
+          }
+        ],
+        "domains": [
+          "wiki.engworkshop.university.edu"
+        ],
+        "owner": "Adam Carter"
+      }
+    ],
+    "network_prefix": "10.0.17.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 7100,
+      "name": "Helen Rodriguez",
+      "roles": [
+        {
+          "name": "Senior Mechanical Engineering Student",
+          "description": "Specializes in computer-aided design for mechanical projects, mentoring juniors on CAD techniques."
+        }
+      ]
+    },
+    {
+      "id": 7101,
+      "name": "Ankita Morrison",
+      "roles": [
+        {
+          "name": "Simulation Specialist",
+          "description": "Assists with advanced simulation projects and helps students run structural analysis."
+        }
+      ]
+    },
+    {
+      "id": 7102,
+      "name": "Zelda Grant",
+      "roles": [
+        {
+          "name": "Electrical Engineering Junior",
+          "description": "Works on PCB prototyping and circuit simulation in the workshop."
+        }
+      ]
+    },
+    {
+      "id": 7103,
+      "name": "Beverley Luna",
+      "roles": [
+        {
+          "name": "Student Workshop Coordinator",
+          "description": "Organizes student projects, equipment schedules, and helps with hands-on safety."
+        }
+      ]
+    },
+    {
+      "id": 7104,
+      "name": "Donna Wagner",
+      "roles": [
+        {
+          "name": "Additive Manufacturing Enthusiast",
+          "description": "Manages and monitors the 3D printing resources and assists peers with print jobs."
+        }
+      ]
+    },
+    {
+      "id": 7105,
+      "name": "Johnathan Mendoza",
+      "roles": [
+        {
+          "name": "Undergraduate Project Lead",
+          "description": "Leads robotics projects and coordinates between team members."
+        }
+      ]
+    },
+    {
+      "id": 7106,
+      "name": "Harvey Dunn",
+      "roles": [
+        {
+          "name": "HPC Cluster Administrator",
+          "description": "Administers simulation cluster and manages parallel computing resources."
+        }
+      ]
+    },
+    {
+      "id": 7107,
+      "name": "Tina Le",
+      "roles": [
+        {
+          "name": "Lab Booking System Developer",
+          "description": "Maintains the resource reservation web service for workshop equipment."
+        }
+      ]
+    },
+    {
+      "id": 7108,
+      "name": "William Vargas",
+      "roles": [
+        {
+          "name": "IoT System Integrator",
+          "description": "Develops and manages embedded sensor networks throughout the workshop."
+        }
+      ]
+    },
+    {
+      "id": 7109,
+      "name": "Marian Cook",
+      "roles": [
+        {
+          "name": "3D Printer Technician",
+          "description": "Keeps 3D printers operational and creates training materials for student use."
+        }
+      ]
+    },
+    {
+      "id": 7110,
+      "name": "Kendra Patel",
+      "roles": [
+        {
+          "name": "Workshop IT Administrator",
+          "description": "Administrates the workshop subnet, manages user accounts, and controls server access."
+        }
+      ]
+    },
+    {
+      "id": 7111,
+      "name": "Hannah Fox",
+      "roles": [
+        {
+          "name": "Senior Design Team Member",
+          "description": "Designs prototypes for capstone projects and mentors design teams."
+        }
+      ]
+    },
+    {
+      "id": 7112,
+      "name": "Angus Nichols",
+      "roles": [
+        {
+          "name": "Automations and Controls Student",
+          "description": "Programs automation for lab equipment and tests control systems."
+        }
+      ]
+    },
+    {
+      "id": 7113,
+      "name": "Angela Castro",
+      "roles": [
+        {
+          "name": "Materials Testing Assistant",
+          "description": "Assists in preparation and running of lab materials experiments."
+        }
+      ]
+    },
+    {
+      "id": 7114,
+      "name": "Shelby Pierce",
+      "roles": [
+        {
+          "name": "Fabrication Lab Operator",
+          "description": "Monitors the laser cutter and assists students with fabrication tasks."
+        }
+      ]
+    },
+    {
+      "id": 7115,
+      "name": "Oscar Long",
+      "roles": [
+        {
+          "name": "Control Systems Enthusiast",
+          "description": "Specializes in PLC programming for student automation projects."
+        }
+      ]
+    },
+    {
+      "id": 7116,
+      "name": "Graham Carter",
+      "roles": [
+        {
+          "name": "Robotics Club President",
+          "description": "Leads the robotics club and oversees the robotics testing IoT controller."
+        }
+      ]
+    },
+    {
+      "id": 7117,
+      "name": "Rosa Williams",
+      "roles": [
+        {
+          "name": "Safety Training Instructor",
+          "description": "Guides students through safety protocols and equipment handling."
+        }
+      ]
+    },
+    {
+      "id": 7118,
+      "name": "Georgia Benson",
+      "roles": [
+        {
+          "name": "Software Tools Tutor",
+          "description": "Teaches students to use engineering software efficiently."
+        }
+      ]
+    },
+    {
+      "id": 7119,
+      "name": "Adam Carter",
+      "roles": [
+        {
+          "name": "Workshop Documentation Lead",
+          "description": "Maintains the workshop's internal wiki and writes troubleshooting guides."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,535 @@
+{
+  "subnet": {
+    "name": "Augmented Reality Lab",
+    "description": "This subnet supports the university's augmented reality research and development, providing access to AR development tools, testing environments, and collaboration platforms.",
+    "administrated_by": "Stacey Robertson",
+    "devices": [
+      {
+        "id": 47300,
+        "ip": "10.0.57.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 47200,
+            "name": "AR Simulation Toolkit",
+            "description": "Workstation software for simulating AR environments before deployment.",
+            "protocol": "tcp",
+            "port": 5000
+          }
+        ],
+        "domains": [],
+        "owner": "Monica Alexander"
+      },
+      {
+        "id": 47301,
+        "ip": "10.0.57.11",
+        "type": "Server",
+        "services": [
+          {
+            "id": 47201,
+            "name": "Unity Build Server",
+            "description": "Automated build server for compiling and distributing AR app builds.",
+            "protocol": "http",
+            "port": 8082
+          }
+        ],
+        "domains": [
+          "unitybuild.arlab.university.edu"
+        ],
+        "owner": "Stacey Robertson"
+      },
+      {
+        "id": 47302,
+        "ip": "10.0.57.12",
+        "type": "PC",
+        "services": [
+          {
+            "id": 47202,
+            "name": "SSH",
+            "description": "Secure shell access for remote collaboration.",
+            "protocol": "ssh",
+            "port": 22
+          }
+        ],
+        "domains": [],
+        "owner": "Marian Morgan"
+      },
+      {
+        "id": 47303,
+        "ip": "10.0.57.13",
+        "type": "AR Headset",
+        "services": [
+          {
+            "id": 47203,
+            "name": "Live AR Scene Streaming",
+            "description": "Streams live AR testing scenarios to observers.",
+            "protocol": "rtsp",
+            "port": 8554
+          }
+        ],
+        "domains": [],
+        "owner": "Bailey Castillo"
+      },
+      {
+        "id": 47304,
+        "ip": "10.0.57.14",
+        "type": "PC",
+        "services": [
+          {
+            "id": 47204,
+            "name": "3D Model Preview",
+            "description": "Preview application for 3D AR assets.",
+            "protocol": "tcp",
+            "port": 6000
+          }
+        ],
+        "domains": [],
+        "owner": "Marsha Williams"
+      },
+      {
+        "id": 47305,
+        "ip": "10.0.57.15",
+        "type": "IoT Sensor",
+        "services": [
+          {
+            "id": 47205,
+            "name": "Spatial Mapping Server",
+            "description": "Provides real-time spatial data for AR devices.",
+            "protocol": "http",
+            "port": 9000
+          }
+        ],
+        "domains": [
+          "spatialmap.arlab.university.edu"
+        ],
+        "owner": "Lloyd Weber"
+      },
+      {
+        "id": 47306,
+        "ip": "10.0.57.16",
+        "type": "PC",
+        "services": [
+          {
+            "id": 47206,
+            "name": "Asset Repository Client",
+            "description": "Client for centralized AR asset management.",
+            "protocol": "http",
+            "port": 7070
+          }
+        ],
+        "domains": [],
+        "owner": "Denise Jennings"
+      },
+      {
+        "id": 47307,
+        "ip": "10.0.57.17",
+        "type": "PC",
+        "services": [
+          {
+            "id": 47207,
+            "name": "Remote Debugging Service",
+            "description": "Enables debugging of AR applications on test devices.",
+            "protocol": "tcp",
+            "port": 49152
+          }
+        ],
+        "domains": [],
+        "owner": "Yasmine Collins"
+      },
+      {
+        "id": 47308,
+        "ip": "10.0.57.18",
+        "type": "3D Printer",
+        "services": [
+          {
+            "id": 47208,
+            "name": "3D Print Queue Service",
+            "description": "Queue and manage prototype print jobs for AR equipment.",
+            "protocol": "http",
+            "port": 631
+          }
+        ],
+        "domains": [
+          "print.arlab.university.edu"
+        ],
+        "owner": "Juliet Neal"
+      },
+      {
+        "id": 47309,
+        "ip": "10.0.57.19",
+        "type": "Server",
+        "services": [
+          {
+            "id": 47209,
+            "name": "Collaboration Platform",
+            "description": "Internal platform for AR team document sharing and messaging.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "collab.arlab.university.edu"
+        ],
+        "owner": "Eleanor Bailey"
+      },
+      {
+        "id": 47310,
+        "ip": "10.0.57.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lily Alexander"
+      },
+      {
+        "id": 47311,
+        "ip": "10.0.57.21",
+        "type": "AR Workstation",
+        "services": [
+          {
+            "id": 47210,
+            "name": "HoloLens Dev Portal",
+            "description": "Service for managing and deploying applications to HoloLens devices.",
+            "protocol": "http",
+            "port": 5010
+          }
+        ],
+        "domains": [],
+        "owner": "Morgan Rios"
+      },
+      {
+        "id": 47312,
+        "ip": "10.0.57.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Theodore Peters"
+      },
+      {
+        "id": 47313,
+        "ip": "10.0.57.23",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 47211,
+            "name": "Marker Tracking Service",
+            "description": "Provides marker tracking data to AR projects.",
+            "protocol": "udp",
+            "port": 8765
+          }
+        ],
+        "domains": [],
+        "owner": "Judith Armstrong"
+      },
+      {
+        "id": 47314,
+        "ip": "10.0.57.24",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Martin Dunn"
+      },
+      {
+        "id": 47315,
+        "ip": "10.0.57.25",
+        "type": "Server",
+        "services": [
+          {
+            "id": 47212,
+            "name": "AR User Feedback Analyzer",
+            "description": "Collects and analyzes AR usage feedback from lab members.",
+            "protocol": "http",
+            "port": 8080
+          }
+        ],
+        "domains": [
+          "feedback.arlab.university.edu"
+        ],
+        "owner": "Chester Welch"
+      },
+      {
+        "id": 47316,
+        "ip": "10.0.57.26",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Tiffany Nelson"
+      },
+      {
+        "id": 47317,
+        "ip": "10.0.57.27",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 47213,
+            "name": "Room Occupancy Sensor",
+            "description": "Monitors occupancy in AR lab zones for smart environment adaptation.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Enid Leon"
+      },
+      {
+        "id": 47318,
+        "ip": "10.0.57.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Elizabeth Alvarez"
+      },
+      {
+        "id": 47319,
+        "ip": "10.0.57.29",
+        "type": "AR Glasses",
+        "services": [
+          {
+            "id": 47214,
+            "name": "AR Glasses Sync Service",
+            "description": "Synchronizes AR glasses with team content and live feedback.",
+            "protocol": "tcp",
+            "port": 6005
+          }
+        ],
+        "domains": [],
+        "owner": "Maria Schneider"
+      },
+      {
+        "id": 47320,
+        "ip": "10.0.57.30",
+        "type": "Server",
+        "services": [
+          {
+            "id": 47215,
+            "name": "Lab Resource Scheduler",
+            "description": "Web-based scheduler for AR lab equipment reservations.",
+            "protocol": "http",
+            "port": 9090
+          }
+        ],
+        "domains": [
+          "scheduler.arlab.university.edu"
+        ],
+        "owner": "Daniel Guzman"
+      }
+    ],
+    "network_prefix": "10.0.57.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 47100,
+      "name": "Monica Alexander",
+      "roles": [
+        {
+          "name": "AR Senior Developer",
+          "description": "Leads core AR software development and mentors new developers."
+        }
+      ]
+    },
+    {
+      "id": 47101,
+      "name": "Stacey Robertson",
+      "roles": [
+        {
+          "name": "Lab Network Administrator",
+          "description": "Ensures reliable operation and security of the AR Lab subnet."
+        },
+        {
+          "name": "Build System Engineer",
+          "description": "Maintains the automated build infrastructure for AR project delivery."
+        }
+      ]
+    },
+    {
+      "id": 47102,
+      "name": "Marian Morgan",
+      "roles": [
+        {
+          "name": "Remote Collaboration Specialist",
+          "description": "Coordinates remote AR research collaborations with external institutions."
+        }
+      ]
+    },
+    {
+      "id": 47103,
+      "name": "Bailey Castillo",
+      "roles": [
+        {
+          "name": "Lead AR Tester",
+          "description": "Oversees hands-on testing of AR prototypes and manages AR headset devices."
+        }
+      ]
+    },
+    {
+      "id": 47104,
+      "name": "Marsha Williams",
+      "roles": [
+        {
+          "name": "3D Content Designer",
+          "description": "Creates and previews 3D assets for AR applications."
+        }
+      ]
+    },
+    {
+      "id": 47105,
+      "name": "Lloyd Weber",
+      "roles": [
+        {
+          "name": "Spatial Systems Engineer",
+          "description": "Maintains and upgrades spatial mapping hardware and software."
+        }
+      ]
+    },
+    {
+      "id": 47106,
+      "name": "Denise Jennings",
+      "roles": [
+        {
+          "name": "Asset Manager",
+          "description": "Oversees and curates AR asset library for student and faculty use."
+        }
+      ]
+    },
+    {
+      "id": 47107,
+      "name": "Yasmine Collins",
+      "roles": [
+        {
+          "name": "Debugging Lead",
+          "description": "Provides advanced remote debugging support for AR projects."
+        }
+      ]
+    },
+    {
+      "id": 47108,
+      "name": "Juliet Neal",
+      "roles": [
+        {
+          "name": "Prototyping Technician",
+          "description": "Manages the 3D printer and assists in physical AR equipment prototyping."
+        }
+      ]
+    },
+    {
+      "id": 47109,
+      "name": "Eleanor Bailey",
+      "roles": [
+        {
+          "name": "Collaboration Platform Manager",
+          "description": "Administers the internal document sharing and communication platform."
+        }
+      ]
+    },
+    {
+      "id": 47110,
+      "name": "Lily Alexander",
+      "roles": [
+        {
+          "name": "Graduate Research Assistant",
+          "description": "Supports AR projects and assists with experiment preparations."
+        }
+      ]
+    },
+    {
+      "id": 47111,
+      "name": "Morgan Rios",
+      "roles": [
+        {
+          "name": "HoloLens Application Engineer",
+          "description": "Specializes in deploying and maintaining AR applications on HoloLens hardware."
+        }
+      ]
+    },
+    {
+      "id": 47112,
+      "name": "Theodore Peters",
+      "roles": [
+        {
+          "name": "Junior Developer",
+          "description": "Assists with AR application coding and device testing."
+        }
+      ]
+    },
+    {
+      "id": 47113,
+      "name": "Judith Armstrong",
+      "roles": [
+        {
+          "name": "Computer Vision Specialist",
+          "description": "Develops and maintains marker-tracking algorithms for AR projects."
+        }
+      ]
+    },
+    {
+      "id": 47114,
+      "name": "Martin Dunn",
+      "roles": [
+        {
+          "name": "User Experience Tester",
+          "description": "Evaluates usability and comfort of AR equipment in user studies."
+        }
+      ]
+    },
+    {
+      "id": 47115,
+      "name": "Chester Welch",
+      "roles": [
+        {
+          "name": "Feedback Systems Analyst",
+          "description": "Collects and analyzes user feedback to improve AR lab services."
+        }
+      ]
+    },
+    {
+      "id": 47116,
+      "name": "Tiffany Nelson",
+      "roles": [
+        {
+          "name": "Workshop Organizer",
+          "description": "Plans and coordinates AR development workshops for students."
+        }
+      ]
+    },
+    {
+      "id": 47117,
+      "name": "Enid Leon",
+      "roles": [
+        {
+          "name": "Smart Environment Specialist",
+          "description": "Implements IoT sensor integration for intelligent AR lab adaptation."
+        }
+      ]
+    },
+    {
+      "id": 47118,
+      "name": "Elizabeth Alvarez",
+      "roles": [
+        {
+          "name": "Documentation Lead",
+          "description": "Manages technical documentation for AR software and lab workflow."
+        }
+      ]
+    },
+    {
+      "id": 47119,
+      "name": "Maria Schneider",
+      "roles": [
+        {
+          "name": "AR Glasses Developer",
+          "description": "Develops custom software for AR smart glasses used by the lab."
+        }
+      ]
+    },
+    {
+      "id": 47120,
+      "name": "Daniel Guzman",
+      "roles": [
+        {
+          "name": "Resource Scheduler",
+          "description": "Maintains the booking system for AR lab resources and manages reservations."
+        }
+      ]
+    }
+  ]
+}

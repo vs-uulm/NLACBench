@@ -1,0 +1,508 @@
+{
+  "subnet": {
+    "name": "Physics Research",
+    "description": "A subnet dedicated to physics research, equipped with high-performance computing resources, simulation tools, and data analysis software.",
+    "administrated_by": "Isaiah Berry",
+    "devices": [
+      {
+        "id": 2300,
+        "ip": "10.0.12.10",
+        "type": "Lab PC",
+        "services": [
+          {
+            "id": 2200,
+            "name": "Scientific Computing IDE",
+            "description": "Integrated development environment for physics simulations and data analysis.",
+            "protocol": "tcp",
+            "port": 9000
+          }
+        ],
+        "domains": [],
+        "owner": "Dale Jimenez"
+      },
+      {
+        "id": 2301,
+        "ip": "10.0.12.11",
+        "type": "PC",
+        "services": [
+          {
+            "id": 2201,
+            "name": "SSH",
+            "description": "Remote terminal access for running experiments and accessing computing resources.",
+            "protocol": "ssh",
+            "port": 22
+          }
+        ],
+        "domains": [],
+        "owner": "Rose Duran"
+      },
+      {
+        "id": 2302,
+        "ip": "10.0.12.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Rachel Rios"
+      },
+      {
+        "id": 2303,
+        "ip": "10.0.12.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jorge Henry"
+      },
+      {
+        "id": 2304,
+        "ip": "10.0.12.14",
+        "type": "Server",
+        "services": [
+          {
+            "id": 2202,
+            "name": "Remote Plotting Service (Interactive)",
+            "description": "Interactive remote plotting session service for creating and sharing plots and graphs for simulation output.",
+            "protocol": "tcp",
+            "port": 7777
+          },
+          {
+            "id": 2213,
+            "name": "Remote Plotting Service (Batch Export)",
+            "description": "Batch renderer for exporting plots and graphs from queued simulation outputs (non-interactive).",
+            "protocol": "tcp",
+            "port": 7788
+          }
+        ],
+        "domains": []
+      },
+      {
+        "id": 2305,
+        "ip": "10.0.12.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Oswald Daniels"
+      },
+      {
+        "id": 2306,
+        "ip": "10.0.12.16",
+        "type": "Server",
+        "services": [
+          {
+            "id": 2203,
+            "name": "MATLAB License Proxy (Concurrent Use)",
+            "description": "Network license manager/proxy for MATLAB concurrent (floating) license checkout.",
+            "protocol": "tcp",
+            "port": 27000
+          },
+          {
+            "id": 2214,
+            "name": "MATLAB License Proxy (Individual Activation)",
+            "description": "Proxy service used for MATLAB individual activation/entitlement workflows (non-floating).",
+            "protocol": "tcp",
+            "port": 27010
+          }
+        ],
+        "domains": [
+          "matlab-lic.physics.university.edu",
+          "matlab-activate.physics.university.edu"
+        ]
+      },
+      {
+        "id": 2307,
+        "ip": "10.0.12.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Frances Cortez"
+      },
+      {
+        "id": 2308,
+        "ip": "10.0.12.18",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 2204,
+            "name": "Environmental Sensor API (Telemetry)",
+            "description": "Read-only telemetry endpoint for lab temperature, humidity, and radiation data.",
+            "protocol": "http",
+            "port": 8088
+          },
+          {
+            "id": 2220,
+            "name": "Environmental Sensor API (Device Management)",
+            "description": "Management endpoint for sensor enrollment, calibration, and configuration (non-telemetry).",
+            "protocol": "http",
+            "port": 8089
+          }
+        ],
+        "domains": [
+          "env-sensor.physics.university.edu",
+          "env-sensor-mgmt.physics.university.edu"
+        ]
+      },
+      {
+        "id": 2309,
+        "ip": "10.0.12.19",
+        "type": "Server",
+        "services": [
+          {
+            "id": 2205,
+            "name": "HPC Cluster Frontend",
+            "description": "Frontend for submitting and managing high-performance computation jobs.",
+            "protocol": "tcp",
+            "port": 5000
+          }
+        ],
+        "domains": [
+          "hpc.physics.university.edu"
+        ]
+      },
+      {
+        "id": 2310,
+        "ip": "10.0.12.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lorraine Riley"
+      },
+      {
+        "id": 2311,
+        "ip": "10.0.12.21",
+        "type": "Server",
+        "services": [
+          {
+            "id": 2206,
+            "name": "Physics Visualization Dashboard",
+            "description": "Web dashboard for physics simulation results visualization.",
+            "protocol": "http",
+            "port": 5001
+          },
+          {
+            "id": 2212,
+            "name": "Environmental Visualization Dashboard",
+            "description": "Web dashboard for lab environmental telemetry visualization (temperature, humidity, radiation).",
+            "protocol": "http",
+            "port": 5002
+          }
+        ],
+        "domains": [
+          "dashboard.physics.university.edu",
+          "env-dashboard.physics.university.edu"
+        ]
+      },
+      {
+        "id": 2312,
+        "ip": "10.0.12.22",
+        "type": "Server",
+        "services": [
+          {
+            "id": 2207,
+            "name": "Physics Data Repository (Primary)",
+            "description": "Primary repository for experimental and simulation datasets used for active projects.",
+            "protocol": "https",
+            "port": 443
+          },
+          {
+            "id": 2211,
+            "name": "Physics Data Repository (Archive)",
+            "description": "Archive repository for older/curated datasets and long-term retention.",
+            "protocol": "https",
+            "port": 444
+          }
+        ],
+        "domains": [
+          "data.physics.university.edu",
+          "archive-data.physics.university.edu"
+        ]
+      },
+      {
+        "id": 2313,
+        "ip": "10.0.12.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "John Powers"
+      },
+      {
+        "id": 2314,
+        "ip": "10.0.12.24",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 2208,
+            "name": "Accelerator Controller",
+            "description": "Controls small-scale linear accelerator for academic experiments.",
+            "protocol": "tcp",
+            "port": 7300
+          }
+        ],
+        "domains": [
+          "accelerator.physics.university.edu"
+        ],
+        "owner": "Johnny Luna"
+      },
+      {
+        "id": 2315,
+        "ip": "10.0.12.25",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Felicia Austin"
+      },
+      {
+        "id": 2316,
+        "ip": "10.0.12.26",
+        "type": "Server",
+        "services": [
+          {
+            "id": 2209,
+            "name": "Quantum Simulation Server",
+            "description": "Service for running quantum mechanical simulation tools.",
+            "protocol": "tcp",
+            "port": 9100
+          }
+        ],
+        "domains": [
+          "quantum.physics.university.edu"
+        ],
+        "owner": "Hilda Miller"
+      },
+      {
+        "id": 2317,
+        "ip": "10.0.12.27",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 2210,
+            "name": "Laser Laboratory Monitor",
+            "description": "Monitors laser equipment metrics and safety interlocks.",
+            "protocol": "http",
+            "port": 8123
+          }
+        ],
+        "domains": [
+          "laserlab.physics.university.edu"
+        ]
+      },
+      {
+        "id": 2318,
+        "ip": "10.0.12.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Valerie Warren"
+      },
+      {
+        "id": 2319,
+        "ip": "10.0.12.29",
+        "type": "Server",
+        "services": [
+          {
+            "id": 2215,
+            "name": "HPC Cluster Load Balancer",
+            "description": "Autonomous service that schedules processes from the queue to certain hardware when the hardware is free.",
+            "protocol": "tcp",
+            "port": 5005
+          }
+        ],
+        "domains": [
+          "load-balancing.hpc.physics.university.edu"
+        ]
+      }
+    ],
+    "network_prefix": "10.0.12.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 2100,
+      "name": "Dale Jimenez",
+      "roles": [
+        {
+          "name": "PhD Student - Computational Physics",
+          "description": "Focuses on simulation of quantum systems and high-performance software development."
+        }
+      ]
+    },
+    {
+      "id": 2101,
+      "name": "Rose Duran",
+      "roles": [
+        {
+          "name": "Laboratory Technician",
+          "description": "Maintains laboratory workstations and provides technical support for research computing."
+        }
+      ]
+    },
+    {
+      "id": 2102,
+      "name": "Rachel Rios",
+      "roles": [
+        {
+          "name": "Postdoctoral Researcher - Experimental Physics",
+          "description": "Conducts lab experiments, collecting and interpreting physical data."
+        }
+      ]
+    },
+    {
+      "id": 2103,
+      "name": "Jorge Henry",
+      "roles": [
+        {
+          "name": "Graduate Student - Particle Physics",
+          "description": "Performs data analysis for high-energy physics experiments."
+        }
+      ]
+    },
+    {
+      "id": 2104,
+      "name": "Sabrina Brewer",
+      "roles": [
+        {
+          "name": "Visualization Specialist",
+          "description": "Designs and manages tools for data visualization and presentation."
+        }
+      ]
+    },
+    {
+      "id": 2105,
+      "name": "Oswald Daniels",
+      "roles": [
+        {
+          "name": "Master\u0019s Student - Materials Science",
+          "description": "Simulates and analyzes physical properties of novel materials."
+        }
+      ]
+    },
+    {
+      "id": 2106,
+      "name": "Neil Le",
+      "roles": [
+        {
+          "name": "Software Administrator",
+          "description": "Manages software licenses and access for specialized physics applications."
+        }
+      ]
+    },
+    {
+      "id": 2107,
+      "name": "Frances Cortez",
+      "roles": [
+        {
+          "name": "Graduate Student - Plasma Physics",
+          "description": "Studies and simulates plasma behavior in laboratory conditions."
+        }
+      ]
+    },
+    {
+      "id": 2108,
+      "name": "Laurence Sanders",
+      "roles": [
+        {
+          "name": "Lab Environment Engineer",
+          "description": "Oversees IoT deployment for monitoring environmental parameters."
+        }
+      ]
+    },
+    {
+      "id": 2109,
+      "name": "Isaiah Berry",
+      "roles": [
+        {
+          "name": "IT and Systems Administrator",
+          "description": "Administers high-performance computing, user access, and research infrastructure for the physics department."
+        }
+      ]
+    },
+    {
+      "id": 2110,
+      "name": "Lorraine Riley",
+      "roles": [
+        {
+          "name": "Undergraduate Intern",
+          "description": "Assists with experimental setups and maintains data logs."
+        }
+      ]
+    },
+    {
+      "id": 2111,
+      "name": "Elijah Nguyen",
+      "roles": [
+        {
+          "name": "Research Assistant - Visualization",
+          "description": "Implements custom web dashboards for result diagnostics. Office hours 7am to 3pm"
+        }
+      ]
+    },
+    {
+      "id": 2112,
+      "name": "Bartholomew Morrison",
+      "roles": [
+        {
+          "name": "Physics Data Curator",
+          "description": "Manages the collection and archival of research datasets. Office hours 08:00-16:00."
+        }
+      ]
+    },
+    {
+      "id": 2113,
+      "name": "John Powers",
+      "roles": [
+        {
+          "name": "Masters Student - Simulation Methods",
+          "description": "Supports simulation workflows and helps with post-processing and plotting of simulation outputs."
+        }
+      ]
+    },
+    {
+      "id": 2114,
+      "name": "Johnny Luna",
+      "roles": [
+        {
+          "name": "Accelerator Operator",
+          "description": "Operates and maintains particle accelerator control systems. Employment contract terminates 2027 September 30th."
+        }
+      ]
+    },
+    {
+      "id": 2115,
+      "name": "Felicia Austin",
+      "roles": [
+        {
+          "name": "Masters Student - Computational Methods",
+          "description": "Works on numerical methods for physics simulations."
+        }
+      ]
+    },
+    {
+      "id": 2116,
+      "name": "Hilda Miller",
+      "roles": [
+        {
+          "name": "Quantum Computing Researcher",
+          "description": "Runs and maintains quantum simulation workflows."
+        }
+      ]
+    },
+    {
+      "id": 2117,
+      "name": "Marlene Murray",
+      "roles": [
+        {
+          "name": "Laser Lab Safety Officer",
+          "description": "Monitors safety and environmental metrics in the laser laboratory."
+        }
+      ]
+    },
+    {
+      "id": 2118,
+      "name": "Valerie Warren",
+      "roles": [
+        {
+          "name": "Scientific Writer",
+          "description": "Documents and publishes research findings from the department."
+        }
+      ]
+    }
+  ]
+}

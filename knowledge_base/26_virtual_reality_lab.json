@@ -1,0 +1,495 @@
+{
+  "subnet": {
+    "name": "Virtual Reality Lab",
+    "description": "This subnet supports virtual reality research and projects, equipped with VR hardware, development tools, and collaboration resources.",
+    "administrated_by": "Xander Edwards",
+    "devices": [
+      {
+        "id": 26300,
+        "ip": "10.0.36.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 26200,
+            "name": "VR Development Environment",
+            "description": "Pre-configured workstation for Unity and Unreal Engine VR projects.",
+            "protocol": "tcp",
+            "port": 3389
+          }
+        ],
+        "domains": [],
+        "owner": "Esther Brewer"
+      },
+      {
+        "id": 26301,
+        "ip": "10.0.36.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lottie Chen"
+      },
+      {
+        "id": 26302,
+        "ip": "10.0.36.12",
+        "type": "PC",
+        "services": [
+          {
+            "id": 26201,
+            "name": "3D Model Repository Sync",
+            "description": "Synchronizes local 3D assets with the lab's central model repository.",
+            "protocol": "http",
+            "port": 8081
+          }
+        ],
+        "domains": [],
+        "owner": "Phyllis Ramos"
+      },
+      {
+        "id": 26303,
+        "ip": "10.0.36.13",
+        "type": "PC",
+        "services": [
+          {
+            "id": 26202,
+            "name": "VR Collaboration Platform",
+            "description": "Hosts collaborative VR whiteboarding sessions for group work.",
+            "protocol": "tcp",
+            "port": 9443
+          }
+        ],
+        "domains": [
+          "collab.vrlab.university.com"
+        ],
+        "owner": "Joy Sandoval"
+      },
+      {
+        "id": 26304,
+        "ip": "10.0.36.14",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Carter Deleon"
+      },
+      {
+        "id": 26305,
+        "ip": "10.0.36.15",
+        "type": "PC",
+        "services": [
+          {
+            "id": 26203,
+            "name": "Motion Capture Streaming",
+            "description": "Streams live motion capture data for experiments.",
+            "protocol": "udp",
+            "port": 5500
+          }
+        ],
+        "domains": [],
+        "owner": "Joanne Nichols"
+      },
+      {
+        "id": 26306,
+        "ip": "10.0.36.16",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 26204,
+            "name": "VR Headset Array Monitor",
+            "description": "Monitors and logs statuses of networked headsets.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Ford Brooks"
+      },
+      {
+        "id": 26307,
+        "ip": "10.0.36.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Leo Williamson"
+      },
+      {
+        "id": 26308,
+        "ip": "10.0.36.18",
+        "type": "PC",
+        "services": [
+          {
+            "id": 26205,
+            "name": "VR Simulation Server",
+            "description": "Runs physics-intensive VR simulations for projects.",
+            "protocol": "tcp",
+            "port": 9001
+          }
+        ],
+        "domains": [
+          "sim.vrlab.university.com"
+        ],
+        "owner": "Vicky Stephens"
+      },
+      {
+        "id": 26309,
+        "ip": "10.0.36.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Mabel James"
+      },
+      {
+        "id": 26310,
+        "ip": "10.0.36.20",
+        "type": "Server",
+        "services": [
+          {
+            "id": 26206,
+            "name": "Lab Authentication Server",
+            "description": "Handles user authentication and access control in the VR lab.",
+            "protocol": "tcp",
+            "port": 389
+          }
+        ],
+        "domains": [
+          "auth.vrlab.university.com"
+        ],
+        "owner": "Xander Edwards"
+      },
+      {
+        "id": 26311,
+        "ip": "10.0.36.21",
+        "type": "Server",
+        "services": [
+          {
+            "id": 26207,
+            "name": "Asset Management Server",
+            "description": "Stores and manages all VR asset files and version histories.",
+            "protocol": "http",
+            "port": 8080
+          }
+        ],
+        "domains": [
+          "assets.vrlab.university.com"
+        ],
+        "owner": "Carolyn Weber"
+      },
+      {
+        "id": 26312,
+        "ip": "10.0.36.22",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 26208,
+            "name": "Room Environment Sensor",
+            "description": "Monitors temperature, humidity, and lighting in VR spaces.",
+            "protocol": "mqtt",
+            "port": 1884
+          }
+        ],
+        "domains": [],
+        "owner": "Guinevere Nunez"
+      },
+      {
+        "id": 26313,
+        "ip": "10.0.36.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Dominic Hart"
+      },
+      {
+        "id": 26314,
+        "ip": "10.0.36.24",
+        "type": "PC",
+        "services": [
+          {
+            "id": 26209,
+            "name": "VR Analytics Dashboard",
+            "description": "Displays session and performance analytics for ongoing VR projects.",
+            "protocol": "https",
+            "port": 4430
+          }
+        ],
+        "domains": [
+          "analytics.vrlab.university.com"
+        ],
+        "owner": "Flora Simpson"
+      },
+      {
+        "id": 26315,
+        "ip": "10.0.36.25",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Kent Payne"
+      },
+      {
+        "id": 26316,
+        "ip": "10.0.36.26",
+        "type": "Server",
+        "services": [
+          {
+            "id": 26210,
+            "name": "VR Streaming Server",
+            "description": "Streams VR experiences to remote participants.",
+            "protocol": "rtsp",
+            "port": 554
+          }
+        ],
+        "domains": [
+          "stream.vrlab.university.com"
+        ],
+        "owner": "Victor James"
+      },
+      {
+        "id": 26317,
+        "ip": "10.0.36.27",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 26211,
+            "name": "Haptic Feedback Controller",
+            "description": "Controls and logs haptic response devices in lab setups.",
+            "protocol": "mqtt",
+            "port": 1885
+          }
+        ],
+        "domains": [],
+        "owner": "Judy Contreras"
+      },
+      {
+        "id": 26318,
+        "ip": "10.0.36.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jeremy Matthews"
+      },
+      {
+        "id": 26319,
+        "ip": "10.0.36.29",
+        "type": "PC",
+        "services": [
+          {
+            "id": 26212,
+            "name": "VR Experiment Scheduler",
+            "description": "Schedules and manages booking for VR hardware and rooms.",
+            "protocol": "http",
+            "port": 8010
+          }
+        ],
+        "domains": [
+          "booking.vrlab.university.com"
+        ],
+        "owner": "Peter Ramirez"
+      }
+    ],
+    "network_prefix": "10.0.36.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 26100,
+      "name": "Esther Brewer",
+      "roles": [
+        {
+          "name": "Lead VR Developer",
+          "description": "Oversees technical direction and complex development tasks in the lab."
+        }
+      ]
+    },
+    {
+      "id": 26101,
+      "name": "Lottie Chen",
+      "roles": [
+        {
+          "name": "VR Graphics Specialist",
+          "description": "Expert in optimizing graphics and rendering for VR hardware."
+        }
+      ]
+    },
+    {
+      "id": 26102,
+      "name": "Phyllis Ramos",
+      "roles": [
+        {
+          "name": "3D Asset Designer",
+          "description": "Designs and manages 3D content for VR applications."
+        }
+      ]
+    },
+    {
+      "id": 26103,
+      "name": "Joy Sandoval",
+      "roles": [
+        {
+          "name": "Collaboration Facilitator",
+          "description": "Coordinates team collaboration and shared virtual workspaces."
+        }
+      ]
+    },
+    {
+      "id": 26104,
+      "name": "Carter Deleon",
+      "roles": [
+        {
+          "name": "VR Application Tester",
+          "description": "Tests VR applications for quality assurance and usability."
+        }
+      ]
+    },
+    {
+      "id": 26105,
+      "name": "Joanne Nichols",
+      "roles": [
+        {
+          "name": "Motion Capture Engineer",
+          "description": "Manages and calibrates mocap equipment for VR experiments."
+        }
+      ]
+    },
+    {
+      "id": 26106,
+      "name": "Ford Brooks",
+      "roles": [
+        {
+          "name": "IoT Device Administrator",
+          "description": "Maintains and monitors connected VR lab IoT devices."
+        }
+      ]
+    },
+    {
+      "id": 26107,
+      "name": "Leo Williamson",
+      "roles": [
+        {
+          "name": "VR Software Engineer",
+          "description": "Develops and debugs VR software modules."
+        }
+      ]
+    },
+    {
+      "id": 26108,
+      "name": "Vicky Stephens",
+      "roles": [
+        {
+          "name": "Simulation Specialist",
+          "description": "Creates complex VR simulations and environments for research."
+        }
+      ]
+    },
+    {
+      "id": 26109,
+      "name": "Mabel James",
+      "roles": [
+        {
+          "name": "VR Usability Analyst",
+          "description": "Conducts and analyzes UX evaluations in VR projects."
+        }
+      ]
+    },
+    {
+      "id": 26110,
+      "name": "Xander Edwards",
+      "roles": [
+        {
+          "name": "VR Lab Administrator",
+          "description": "Responsible for overall management and security of the VR lab subnet."
+        },
+        {
+          "name": "Authentication Systems Specialist",
+          "description": "Maintains lab access and identity management infrastructure."
+        }
+      ]
+    },
+    {
+      "id": 26111,
+      "name": "Carolyn Weber",
+      "roles": [
+        {
+          "name": "Asset Manager",
+          "description": "Maintains digital asset repositories and manages file versioning."
+        }
+      ]
+    },
+    {
+      "id": 26112,
+      "name": "Guinevere Nunez",
+      "roles": [
+        {
+          "name": "Environmental Control Specialist",
+          "description": "Monitors and manages lab environmental conditions to optimize VR experiences."
+        }
+      ]
+    },
+    {
+      "id": 26113,
+      "name": "Dominic Hart",
+      "roles": [
+        {
+          "name": "Research Assistant",
+          "description": "Assists in conducting VR-based research and collects data."
+        }
+      ]
+    },
+    {
+      "id": 26114,
+      "name": "Flora Simpson",
+      "roles": [
+        {
+          "name": "Data Analyst",
+          "description": "Analyzes VR project data and maintains interactive dashboards."
+        }
+      ]
+    },
+    {
+      "id": 26115,
+      "name": "Kent Payne",
+      "roles": [
+        {
+          "name": "VR Content Reviewer",
+          "description": "Evaluates VR content for educational and research suitability."
+        }
+      ]
+    },
+    {
+      "id": 26116,
+      "name": "Victor James",
+      "roles": [
+        {
+          "name": "Streaming Coordinator",
+          "description": "Operates VR streaming services and manages participation permissions."
+        }
+      ]
+    },
+    {
+      "id": 26117,
+      "name": "Judy Contreras",
+      "roles": [
+        {
+          "name": "Haptics Technician",
+          "description": "Maintains feedback devices and sensory controllers for VR setups."
+        }
+      ]
+    },
+    {
+      "id": 26118,
+      "name": "Jeremy Matthews",
+      "roles": [
+        {
+          "name": "VR Software Tester",
+          "description": "Tests and documents bugs in VR software builds."
+        }
+      ]
+    },
+    {
+      "id": 26119,
+      "name": "Peter Ramirez",
+      "roles": [
+        {
+          "name": "Scheduling Coordinator",
+          "description": "Manages booking system for lab resources and VR hardware."
+        }
+      ]
+    }
+  ]
+}

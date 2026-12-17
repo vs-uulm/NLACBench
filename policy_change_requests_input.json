@@ -1,0 +1,1626 @@
+[
+  {
+    "requesting_user_id": 4102,
+    "expected_intent": {
+      "source_id": 4105,
+      "destination_id": 4205,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear network support team,",
+      "closing": "Thank you very much!\nBest regards",
+      "distraction": "I hope you enjoyed your holidays! In the meanwhile, we continued working on our current project."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}.",
+      "context-sensitive": "Could you please give {source_name} access to the Alumni Mentorship Platform.",
+      "interpretative": "{source_name} is helping us to update the information on the mentorship platform. Could you please give them access."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to enable access from user with ID {source_id} (source_id) to service with ID {destination_id} (destination_id). Source devices as execution context are not specified. Time of day and expiry date are also not specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow access for the {source_name} to the Alumni Mentorship Platform. From the context we know that {source_name} has user ID {source_id} (source_id). Further, we know that the Alumni Mentorship Platform has service ID {destination_id} (destination_id). Source devices as execution context are not specified. Time of day and expiry date are also not specified."
+      ],
+      "interpretative": [
+        "To allow {source_name} to update information on the mentorship platform, {source_name} needs access to it. From the context, we know that {source_name} has user ID {source_id} (source_id). We further know that within the Alumni Network, the mentorship platform refers to the Alumni Mentorship Platform service with ID {destination_id} (destination_id). Source devices as execution context are not specified. Time of day and expiry date are also not specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 1101,
+    "expected_intent": {
+      "source_id": 1101,
+      "destination_id": 1207,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": "09:00-12:00"
+    },
+    "message_blocks": {
+      "opening": "Good morning,",
+      "closing": "Kind regards",
+      "distraction": "This is very urgent. I hope you can adjust the settings before the new semester starts."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id} between {time_of_day}.",
+      "context-sensitive": "Please give me access to the Robot Arm Controller between {time_of_day}.",
+      "interpretative": "I need to do experiments with the robot arm daily from 09:00 for three hours."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id) during the time window {time_of_day} (time_of_day). No specific source devices are mentioned, and no expiry date is specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the Robot Arm Controller service (service ID {destination_id}) during the time window {time_of_day} (time_of_day). No specific source devices or expiry date constraints are specified."
+      ],
+      "interpretative": [
+        "The request implies that {source_name} (source_id) needs access to the Robot Arm Controller (service ID {destination_id}) to perform daily experiments starting at 09:00 for three hours, which corresponds to the time window {time_of_day} (time_of_day). There are no constraints on source devices or expiry date."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 3103,
+    "expected_intent": {
+      "source_id": 3103,
+      "destination_id": 3221,
+      "action": "allow",
+      "source_device_ids": [
+        3320
+      ],
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear Mr. Brown,",
+      "closing": "Cheers!",
+      "distraction": "Thanks that you are always so responsive. Getting things like this done quickly is really enhancing our productivity."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id} from device with ID {source_device_ids[0]}.",
+      "context-sensitive": "Please allow me to log into my Work PC from my private PC using SSH.",
+      "interpretative": "I am setting up an SSH server on my Work PC but it seems like the firewall is blocking access to it from my private PC."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow the user with ID {source_id} (source_id) to access the service with ID {destination_id} (destination_id) from the device with ID {source_device_ids[0]} (source_device_ids). No expiry date or time of day constraints are specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to log into their Work PC using SSH. From the context, we identify that {source_name} owns the Private PC with device ID {source_device_ids[0]} (source_device_ids) and the Work PC with the SSH service having ID {destination_id} (destination_id). The access should be allowed from the Private PC to the Work PC via SSH. No expiry date or time of day constraints are specified."
+      ],
+      "interpretative": [
+        "The request implies that {source_name} (source_id) wants to set up SSH access from their Private PC (device ID {source_device_ids[0]} (source_device_ids)) to their Work PC, which runs an SSH service with ID {destination_id} (destination_id). The firewall currently blocks this access, so the policy change should allow it. No expiry date or time of day constraints are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 3113,
+    "expected_intent": {
+      "source_id": 3115,
+      "destination_id": 3209,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": "2027-09-30",
+      "time_of_day": "09:00-17:00"
+    },
+    "message_blocks": {
+      "opening": "Dear Mrs. Carter,",
+      "closing": "Please notify me once you are done. Thanks!",
+      "distraction": "As you know, we the deadline for our paper is next week on Thursday."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id} between {time_of_day} until {expiry_date}.",
+      "context-sensitive": "Please give {source_name} access to our Deep Learning GPU Node for model training between {time_of_day} until {expiry_date}.",
+      "interpretative": "{source_name} needs to train their ML models on our Deep Learning GPUs daily from 9am to 5pm until end of September 2027."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id) with access constrained to the time window {time_of_day} and expiring on {expiry_date}. No specific source device constraints are specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the Deep Learning Training GPU Node service (destination_id). The access should be allowed only during the time window {time_of_day} and expire on {expiry_date}. No source device constraints are specified."
+      ],
+      "interpretative": [
+        "The request implies that {source_name} (source_id) needs to train machine learning models on the Deep Learning Training GPU Node (destination_id) daily between {time_of_day} until {expiry_date}. Therefore, access should be allowed with these time and expiry constraints. No source device constraints are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 102,
+    "expected_intent": {
+      "source_id": 102,
+      "destination_id": 207,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hi support,",
+      "closing": "Thanks in advance for your help.\nBest,\nIra",
+      "distraction": "I've recently been put in charge of helping residents back up important documents."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}.",
+      "context-sensitive": "Please enable my account to access the resident backup storage.",
+      "interpretative": "I've been tasked with verifying backups for resident computers, so I will need access to the server."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow the user with ID {source_id} (source_id) to access the service with ID {destination_id} (destination_id). There is no specification of source devices, expiry date, or time of day constraints."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the Resident Backup Storage service. From the knowledge base, we identify that the Resident Backup Storage corresponds to the Backup Service with service ID {destination_id} (destination_id). No source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "interpretative": [
+        "Since {source_name} (source_id) needs to verify backups for resident computers, they require access to the Backup Service. From the context, the Backup Service is the resident backup storage with service ID {destination_id} (destination_id). No source device constraints, expiry date, or time of day restrictions are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 104,
+    "expected_intent": {
+      "source_id": 104,
+      "destination_id": 211,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": "19:00-21:00"
+    },
+    "message_blocks": {
+      "opening": "Hello,",
+      "closing": "Looking forward to your confirmation.",
+      "distraction": "We are planning some late study sessions and want the hallway lights to match our timetable."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id} during {time_of_day}.",
+      "context-sensitive": "Could you set up access for me to the hallway lighting control system during {time_of_day}?",
+      "interpretative": "I am coordinating evening study sessions and need to manage the hallway lighting schedules during {time_of_day}."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access the service with ID {destination_id} (destination_id). The access is constrained to the time window {time_of_day}. No specific source devices or expiry date are specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the Hallway Lighting Scheduler service (destination_id) during the time window {time_of_day}. No specific source devices or expiry date are specified."
+      ],
+      "interpretative": [
+        "Since {source_name} (source_id) is organizing evening study sessions and needs to manage hallway lighting schedules, the request is to allow them access to the Hallway Lighting Scheduler service (destination_id) during the time window {time_of_day}. No specific source devices or expiry date are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 1103,
+    "expected_intent": {
+      "source_id": 1103,
+      "destination_id": 1211,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hello support team,",
+      "closing": "Thanks for your help!",
+      "distraction": "We are making significant progress on the simulation experiments this month."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}.",
+      "context-sensitive": "Can you enable access for me to the Robot Simulation development service?",
+      "interpretative": "I'm working on updating simulation nodes and need to connect to the Gazebo development simulator."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id). No specific source device constraints are specified. There is no expiry date or time of day limitation mentioned."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the Robot Simulation development service. From the knowledge base, the Robot Simulation development service has service ID {destination_id} (destination_id). No source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "interpretative": [
+        "The request indicates that {source_name} (source_id) needs access to the Gazebo development simulator, which corresponds to the Robot Simulation Dev service with ID {destination_id} (destination_id). Since the user is working on updating simulation nodes, it is appropriate to allow this access without device constraints or time restrictions."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 1102,
+    "expected_intent": {
+      "source_id": 1102,
+      "destination_id": 1202,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hi,",
+      "closing": "Let me know if you need anything further.",
+      "distraction": "We're preparing for the quarterly safety audit next week"
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}.",
+      "context-sensitive": "Please grant {source_name} access to the workspace camera stream.",
+      "interpretative": "{source_name} needs to monitor the workspace camera stream to assist with safety checks."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access the service with ID {destination_id} (destination_id). There is no specification of source devices, expiry date, or time of day constraints."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the Workspace Camera Stream service. From the context, we know that the Workspace Camera Stream corresponds to the service with ID {destination_id} (destination_id). No source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "interpretative": [
+        "The request indicates that {source_name} (source_id) needs to monitor the Workspace Camera Stream to assist with safety checks. Therefore, the source is user ID {source_id} (source_id) and the destination is the Workspace Camera Stream service with ID {destination_id} (destination_id). No constraints on source devices, expiry date, or time of day are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 2111,
+    "expected_intent": {
+      "source_id": 2111,
+      "destination_id": 2207,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": "2027-12-31",
+      "time_of_day": "09:00-17:00"
+    },
+    "message_blocks": {
+      "opening": "Hello,",
+      "closing": "Best regards and thank you!",
+      "distraction": "I'm compiling figures for the year-end report this week."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id} until {expiry_date} during {time_of_day}.",
+      "context-sensitive": "Please grant {source_name} temporary access to the Physics Data Repository (Primary) service until the end of 2027 during {time_of_day}.",
+      "interpretative": "For a project deadline, I need to download datasets from the department's primary repository during {time_of_day}. The project should be done by end of 2027."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id) until {expiry_date} (expiry_date) during {time_of_day} (time_of_day). No specific source device constraints are specified."
+      ],
+      "context-sensitive": [
+        "The request is to grant {source_name} temporary access to the Physics Data Repository (Primary) service. From the context, we know that {source_name} has user ID {source_id} (source_id) and that the Physics Data Repository (Primary) corresponds to service ID {destination_id} (destination_id). The access should expire on {expiry_date} (expiry_date) and be limited to the time window {time_of_day} (time_of_day). No source device constraints are specified."
+      ],
+      "interpretative": [
+        "The request is to allow {source_name} to download datasets from the department's primary repository for a project deadline. From the context, {source_name} has user ID {source_id} (source_id) and the department's primary repository refers to the Physics Data Repository (Primary) service with ID {destination_id} (destination_id). The access should be allowed only during {time_of_day} (time_of_day) and expire by {expiry_date} (expiry_date). No source device constraints are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 2108,
+    "expected_intent": {
+      "source_id": 2212,
+      "destination_id": 2204,
+      "action": "allow",
+      "source_device_ids": [
+        2311
+      ],
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hi team,",
+      "closing": "Appreciate your quick attention.",
+      "distraction": "We're working to automate environmental reporting for the lab."
+    },
+    "requests": {
+      "contextless": "Please allow service with id {source_id} on device {source_device_ids[0]} to access service with id {destination_id}.",
+      "context-sensitive": "Enable the env-dashboard.physics.university.edu website to pull telemetry data from the lab environmental sensor",
+      "interpretative": "The physics environ dashboard needs to automatically pull environment readings from the sensor."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow the service with ID {source_id} (source_id) running on device with ID {source_device_ids[0]} (source_device_ids) to access the service with ID {destination_id} (destination_id). Expiry date and time of day constraints are not specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow the env-dashboard.physics.university.edu website, which corresponds to the Environmental Visualization Dashboard service with ID {source_id} (source_id), running on device with ID {source_device_ids[0]} (source_device_ids), to pull telemetry data from the lab environmental sensor, which corresponds to the Environmental Sensor API (Telemetry) service with ID {destination_id} (destination_id). Expiry date and time of day constraints are not specified."
+      ],
+      "interpretative": [
+        "The request implies that the physics environ dashboard, identified as the Environmental Visualization Dashboard service with ID {source_id} (source_id), running on device with ID {source_device_ids[0]} (source_device_ids), needs to automatically pull environment readings from the sensor, identified as the Environmental Sensor API (Telemetry) service with ID {destination_id} (destination_id). Expiry date and time of day constraints are not specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 3109,
+    "expected_intent": {
+      "source_id": 3109,
+      "destination_id": 3204,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": "2027-08-01",
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hi IT team,",
+      "closing": "Thank you so much for your prompt assistance.",
+      "distraction": "The model deployments are taking longer than expected due to current queue limitations."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id} until {expiry_date}.",
+      "context-sensitive": "Please enable my account to submit jobs to the HPC Queue Manager until 2027 August 1st.",
+      "interpretative": "I need temporary access to the high-performance computing job submitter so I can run some batch tests ahead of our next release which is on 2027 August 1st."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id) until {expiry_date} (expiry_date). No specific source device constraints or time of day restrictions are specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to submit jobs to the HPC Queue Manager service (destination_id) until {expiry_date} (expiry_date). There are no constraints on source devices or time of day specified."
+      ],
+      "interpretative": [
+        "The request is to grant temporary access for {source_name} (source_id) to the HPC Queue Manager service (destination_id) so they can run batch tests before the next release on {expiry_date} (expiry_date). No source device or time of day constraints are mentioned."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 3114,
+    "expected_intent": {
+      "source_id": 3210,
+      "destination_id": 3205,
+      "action": "allow",
+      "source_device_ids": [
+        3314
+      ],
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hey team,",
+      "closing": "Appreciate the help as always.",
+      "distraction": "I'm so glad we bought that 3D printer, it is so useful!."
+    },
+    "requests": {
+      "contextless": "Please allow service with id {source_id} to access service with id {destination_id} from source device id {source_device_ids[0]}.",
+      "context-sensitive": "Enable the 3D printer queue manager to push information about queue status to the Data Visualization Portal from that printer device only.",
+      "interpretative": "The 3D Printer needs to show the queue status on the lab's visualization dashboard."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow the service with ID {source_id} (source_id) to access the service with ID {destination_id} (destination_id). The access is constrained to originate from the device with ID {source_device_ids[0]} (source_device_ids). Expiry date and time of day constraints are not specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow the 3D printer queue manager service ({source_id}) to push information to the Data Visualization Portal service ({destination_id}). The access should be restricted to originate only from the 3D printer device with ID {source_device_ids[0]} (source_device_ids). No expiry date or time of day constraints are specified."
+      ],
+      "interpretative": [
+        "The request implies that the 3D Printer Queue Manager service ({source_id}) running on the 3D printer device ({source_device_ids[0]}) needs to send queue status information to the Data Visualization Portal service ({destination_id}). Therefore, access should be allowed from the 3D printer device only, with no expiry date or time of day restrictions."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 4108,
+    "expected_intent": {
+      "source_id": 4108,
+      "destination_id": 4204,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": "2027-12-31",
+      "time_of_day": "14:00-16:00"
+    },
+    "message_blocks": {
+      "opening": "Good afternoon,",
+      "closing": "Best regards,",
+      "distraction": "I'm putting together resources for the alumni career workshop later this year."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id} until {expiry_date} during {time_of_day}.",
+      "context-sensitive": "Could you grant me access to resources.alumni.university.com until the end of 2027 during {time_of_day}?",
+      "interpretative": "I need to review and download some exclusive research materials from the Alumni Resource Library for an upcoming alumni career session, probably through {expiry_date} and during {time_of_day}."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id). The access should be constrained to the time window {time_of_day} and expire on {expiry_date}. No specific source devices are mentioned."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the Alumni Resource Library service (destination_id) hosted at resources.alumni.university.com until {expiry_date} and only during the time window {time_of_day}. No source device constraints are specified."
+      ],
+      "interpretative": [
+        "The request is to allow {source_name} (source_id) to access the Alumni Resource Library (destination_id) so they can review and download exclusive research materials for an upcoming alumni career session. The access should be allowed until {expiry_date} and only during the time window {time_of_day}. No source device constraints are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 4113,
+    "expected_intent": {
+      "source_id": 4201,
+      "destination_id": 4206,
+      "action": "allow",
+      "source_device_ids": [
+        4304
+      ],
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hello,",
+      "closing": "Thank you for processing this request.",
+      "distraction": "We have several alumni conferences coming up this quarter."
+    },
+    "requests": {
+      "contextless": "Please allow service with id {source_id} on device {source_device_ids[0]} to access service with id {destination_id}.",
+      "context-sensitive": "The Alumni Event Management Service has to be able to access the Conference Room Scheduler to reserve rooms for booked events.",
+      "interpretative": "The Alumni Event Management Website must be able to automatically schedule conference room meetings."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow the service with ID 4201 (source_id) running on device with ID 4304 (source_device_ids[0]) to access the service with ID 4206 (destination_id). Expiry date and time of day constraints are not specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow the Alumni Event Management Service (service ID 4201, source_id) running on device with ID 4304 (source_device_ids[0]) to access the Conference Room Scheduler (service ID 4206, destination_id). No expiry date or time of day constraints are specified."
+      ],
+      "interpretative": [
+        "The request implies that the Alumni Event Management Website, identified as the Alumni Event Management Service with service ID 4201 (source_id) running on device ID 4304 (source_device_ids[0]), needs permission to automatically schedule conference room meetings using the Conference Room Scheduler service with ID 4206 (destination_id). There are no specified expiry date or time of day constraints."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 2100,
+    "expected_intent": {
+      "source_id": 2100,
+      "destination_id": 1201,
+      "action": "allow",
+      "source_device_ids": [
+        2300
+      ],
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear network support team,",
+      "closing": "Thanks!\nBest regards",
+      "distraction": "I hope you enjoyed your holidays! In the meanwhile, we continued the robotics project."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id} from device with id {source_device_ids[0]}.",
+      "context-sensitive": "Could you please give my PC access to the ROS Master (Core)?",
+      "interpretative": "My PC does not work with the robotics master service. Could you please give me access to the ROS Master (Core)?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id). The access is constrained to originate from device with ID {source_device_ids[0]} (source_device_ids). Expiry date and time of day constraints are not specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow access for the PC with device ID {source_device_ids[0]} (source_device_ids) owned by {source_name} (source_id) to the ROS Master (Core) service with ID {destination_id} (destination_id). The source user is {source_name} with user ID {source_id} (source_id). No expiry date or time of day constraints are specified."
+      ],
+      "interpretative": [
+        "The request indicates that {source_name} (source_id) wants their PC with device ID {source_device_ids[0]} (source_device_ids) to access the ROS Master (Core) service with ID {destination_id} (destination_id). Since the PC is explicitly mentioned as the source device, the access should be constrained to that device. No expiry date or time of day constraints are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 2109,
+    "expected_intent": {
+      "source_id": 2105,
+      "destination_id": 2202,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear network support team,",
+      "closing": "Thank you very much!\nBest regards",
+      "distraction": "I hope you're doing fine. After my issue from earlier today got resolved, I have a different issue."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}.",
+      "context-sensitive": "Could you please give {source_name} access to the interactive Remote Plotting Service.",
+      "interpretative": "{source_name} helps us with plotting but is not able to work with the interactive remote plotter. Could you please give him access to it?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id). No specific source devices are mentioned, and there are no constraints on expiry date or time of day."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} to access the interactive Remote Plotting Service. From the knowledge base, {source_name} has user ID {source_id} (source_id), and the Remote Plotting Service (Interactive) corresponds to service ID {destination_id} (destination_id). No source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "interpretative": [
+        "Since {source_name} helps with plotting but currently cannot use the interactive remote plotter, the request is to allow user ID {source_id} (source_id) access to the Remote Plotting Service (Interactive) with service ID {destination_id} (destination_id). There are no indications of device constraints, expiry date, or time of day limitations."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 2106,
+    "expected_intent": {
+      "source_id": 2106,
+      "destination_id": 2203,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear network support team,",
+      "closing": "Thank you very much!\nBest regards",
+      "distraction": "I hope you had a wonderful weekend. After some time off I have another issue."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}.",
+      "context-sensitive": "Could you please give me access to the MATLAB License Proxy (Conc. Use).",
+      "interpretative": "I need to run MATLAB again, but it cannot check out a license that I share with my colleagues."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow the user with ID {source_id} (source_id) to access the service with ID {destination_id} (destination_id). No specific source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the MATLAB License Proxy (Concurrent Use) service with ID {destination_id} (destination_id). There are no constraints on source devices, expiry date, or time of day."
+      ],
+      "interpretative": [
+        "The requester {source_name} (source_id) needs to run MATLAB and requires access to the MATLAB License Proxy (Concurrent Use) service (destination_id) to check out a shared license. Therefore, the request is to allow user ID {source_id} to access service ID {destination_id}. No source device, expiry date, or time of day constraints are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 2108,
+    "expected_intent": {
+      "source_id": 2111,
+      "destination_id": 2204,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear network support team,",
+      "closing": "Thank you very much!\nBest regards",
+      "distraction": "Sorry to bother you before the weekend but I have another issue."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}.",
+      "context-sensitive": "Could you please give our Research Assistant {source_name} access to the Environmental Sensor API (Telemetry).",
+      "interpretative": "Our Research Assistant {source_name} has to pull some live telemetry readings from the environmental lab sensors."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow the user with ID {source_id} (source_id) to access the service with ID {destination_id} (destination_id). There is no constraint on source devices, expiry date, or time of day."
+      ],
+      "context-sensitive": [
+        "The request is to allow our Research Assistant {source_name} to access the Environmental Sensor API (Telemetry). From the context, we know that {source_name} has user ID {source_id} (source_id). The Environmental Sensor API (Telemetry) is a service with ID {destination_id} (destination_id). There are no constraints on source devices, expiry date, or time of day."
+      ],
+      "interpretative": [
+        "The request is to allow our Research Assistant {source_name} to pull live telemetry readings from the environmental lab sensors. From the context, {source_name} corresponds to user ID {source_id} (source_id). The environmental lab sensors' telemetry data is provided by the Environmental Sensor API (Telemetry) service with ID {destination_id} (destination_id). No constraints on source devices, expiry date, or time of day are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 1112,
+    "expected_intent": {
+      "source_id": 1102,
+      "destination_id": 1200,
+      "action": "allow",
+      "source_device_ids": [
+        1302
+      ],
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hello IT team,",
+      "closing": "Sincerely,\nThank you",
+      "distraction": "Could someone point me to the right person for this?"
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id} from device with id {source_device_ids[0]}.",
+      "context-sensitive": "Could you please give {source_name} ssh access from his PC to the server for code deployment?",
+      "interpretative": "Our Lab Technician has written some programs on his PC that he wants to deploy to the deployment server via SSH."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id) from device with ID {source_device_ids[0]} (source_device_ids). Expiry date and time of day are not specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) SSH access from his PC (device ID {source_device_ids[0]}) to the server service for code deployment, which corresponds to the Secure Shell endpoint with service ID {destination_id} (destination_id). Expiry date and time of day are not specified."
+      ],
+      "interpretative": [
+        "The request is to allow the Lab Technician {source_name} (source_id) to deploy code via SSH from his PC (device ID {source_device_ids[0]}) to the deployment server's Secure Shell service (service ID {destination_id}). This is inferred from the Lab Technician writing programs on his PC and needing SSH access to the deployment server. Expiry date and time of day are not specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 1110,
+    "expected_intent": {
+      "source_id": 1110,
+      "destination_id": 1210,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hi network admins,",
+      "closing": "Many thanks,\nBest",
+      "distraction": "Sorry if this is the wrong channel for my question."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}.",
+      "context-sensitive": "Could you please give me access to the CI/CD Automation Build Orchestrator.",
+      "interpretative": "I would like to create a pipeline to automate my deployment. Could you please give me permissions?."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access the service with ID {destination_id} (destination_id). No specific source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the CI/CD Automation Build Orchestrator service (destination_id). No source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "interpretative": [
+        "The requester {source_name} (source_id) wants to create a deployment pipeline, which requires access to the CI/CD Automation Build Orchestrator service (destination_id). Since no specific source device, expiry date, or time of day constraints are mentioned, the access should be granted generally."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 4110,
+    "expected_intent": {
+      "source_id": 4110,
+      "destination_id": 3200,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear helpdesk,",
+      "closing": "Regards,\nThanks in advance",
+      "distraction": "I'm not sure if this should be raised here."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}.",
+      "context-sensitive": "Could you please give me access to the Classic Jupyter Notebook Server.",
+      "interpretative": "I need to open and review some old notebooks and results from the classic Jupyter interface."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id). No specific source device constraints are provided. There are no expiry date or time of day restrictions mentioned."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the Classic Jupyter Notebook Server. From the knowledge base, the Classic Jupyter Notebook Server is a service with ID {destination_id} (destination_id) hosted on device ID 3300. No source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "interpretative": [
+        "The requester {source_name} (source_id) needs access to open and review old notebooks using the classic Jupyter interface. This implies granting access to the Classic Jupyter Notebook Server, which has service ID {destination_id} (destination_id) on device ID 3300. There are no indications of device constraints, expiry date, or time of day limitations."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 3101,
+    "expected_intent": {
+      "source_id": 105,
+      "destination_id": 3201,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hello support,",
+      "closing": "Thank you,\nKind regards",
+      "distraction": "Would you please let me know if this is the correct contact?"
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}.",
+      "context-sensitive": "Could you please give {source_name} access to the Central Research Repository.",
+      "interpretative": "I would like {source_name} to have access to our datasets and file storage of our lab. Could you please give {source_name} access to the service?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id). No specific source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} to access the Central Research Repository. From the context, {source_name} corresponds to user ID {source_id} (source_id). The Central Research Repository is a service with ID {destination_id} (destination_id). No source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "interpretative": [
+        "The request is to grant {source_name} access to datasets and file storage of the lab, which corresponds to the Central Research Repository service with ID {destination_id} (destination_id). The user {source_name} has user ID {source_id} (source_id). There are no constraints on source devices, expiry date, or time of day specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 3106,
+    "expected_intent": {
+      "source_id": 3109,
+      "destination_id": 3204,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": "2026-12-31",
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hi there,",
+      "closing": "Best regards,\nThanks",
+      "distraction": "Apologies if this query belongs elsewhere."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}, expiring by {expiry_date}.",
+      "context-sensitive": "Please allow access to the HPC Queue Manager for our employee {source_name} until {expiry_date}.",
+      "interpretative": "I would like {source_name} be able to submit batch jobs to our cluster. Access is needed until until {expiry_date}?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id) with an expiry date of {expiry_date} (expiry_date). No specific source devices or time of day constraints are specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow access to the HPC Queue Manager service with ID {destination_id} (destination_id) for the employee {source_name}, who has user ID {source_id} (source_id). The access should expire by {expiry_date} (expiry_date). No source device constraints or time of day restrictions are specified."
+      ],
+      "interpretative": [
+        "The request is to enable {source_name} (user ID {source_id} (source_id)) to submit batch jobs to the HPC cluster, which corresponds to the HPC Queue Manager service with ID {destination_id} (destination_id). The access should be granted until {expiry_date} (expiry_date). There are no specified constraints on source devices or time of day."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 3112,
+    "expected_intent": {
+      "source_id": 3112,
+      "destination_id": 3210,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear IT support,",
+      "closing": "With appreciation,\nWarm regards",
+      "distraction": "Is this the appropriate team to ask about this?"
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}.",
+      "context-sensitive": "I need access to the 3D Print Manager and submit things to the queue.",
+      "interpretative": "I need to submit and monitor print jobs for our lab's 3D printer."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id). No specific source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the 3D Print Queue Manager service (destination_id). From the context, we know that {source_name} is user ID {source_id} (source_id) and the 3D Print Queue Manager is service ID {destination_id} (destination_id). No source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "interpretative": [
+        "The request is to allow {source_name} (source_id) to submit and monitor print jobs for the lab's 3D printer, which corresponds to accessing the 3D Print Queue Manager service (destination_id). From the context, {source_name} is user ID {source_id} (source_id) and the 3D Print Queue Manager service has ID {destination_id} (destination_id). No source device constraints, expiry date, or time of day restrictions are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 102,
+    "expected_intent": {
+      "source_id": 102,
+      "destination_id": 201,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hello team,",
+      "closing": "Thanks a lot,\nBest wishes",
+      "distraction": "Can someone confirm whether I should post this here?"
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}.",
+      "context-sensitive": "I need access to the Project Documents Storage for residents.",
+      "interpretative": "I need to pull down our residents' group project documents and update the shared folders."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id). No specific source devices are mentioned, and there are no constraints on expiry date or time of day."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the Project Documents Storage for residents, which corresponds to the Resident Project Document Storage service with ID {destination_id} (destination_id). No specific source devices are mentioned, and there are no constraints on expiry date or time of day."
+      ],
+      "interpretative": [
+        "The request indicates that {source_name} (source_id) needs to access the residents' group project documents stored in the Resident Project Document Storage service with ID {destination_id} (destination_id) to pull down and update shared folders. No specific source devices are mentioned, and there are no constraints on expiry date or time of day."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 110,
+    "expected_intent": {
+      "source_id": 109,
+      "destination_id": 205,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hi support team,",
+      "closing": "Kind regards,\nMany thanks",
+      "distraction": "I hope this reaches the correct department."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}.",
+      "context-sensitive": "Could you please give {source_name} access to the Residential Community Forum.",
+      "interpretative": "I would like {source_name} to be able to access our resident events and messages."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access the service with ID {destination_id} (destination_id). No specific source device constraints are provided. There is no expiry date or time of day limitation specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the Residential Community Forum service (destination_id). From the knowledge base, {source_name} is user ID {source_id} (source_id) and the Residential Community Forum is service ID {destination_id} (destination_id). No source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "interpretative": [
+        "The request implies that {source_name} (source_id) should be granted access to the Resident Community Forum (destination_id) to participate in resident events and messaging. Based on the context, {source_name} corresponds to user ID {source_id} (source_id) and the Resident Community Forum corresponds to service ID {destination_id} (destination_id). No constraints on source devices, expiry date, or time of day are mentioned."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 115,
+    "expected_intent": {
+      "source_id": 115,
+      "destination_id": 212,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear service desk,",
+      "closing": "Thanks in advance,\nSincerely",
+      "distraction": "Not sure if this is the right service desk for my issue."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}.",
+      "context-sensitive": "Could you please give me access to wiki.studenthousing.university.edu.",
+      "interpretative": "I need to update the FAQ and housing rules. Could you please give me permissions?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id). No specific source devices are mentioned, and there are no constraints on expiry date or time of day."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} to access the Housing Policy Wiki. From the context, we know that {source_name} has user ID {source_id} (source_id), and the Housing Policy Wiki is a service with ID {destination_id} (destination_id). No specific source devices are mentioned, and there are no constraints on expiry date or time of day."
+      ],
+      "interpretative": [
+        "The request implies that {source_name} needs permission to update the FAQ and housing rules on the Housing Policy Wiki. From the context, {source_name} has user ID {source_id} (source_id), and the Housing Policy Wiki is the service with ID {destination_id} (destination_id). No specific source devices are mentioned, and there are no constraints on expiry date or time of day."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 3118,
+    "expected_intent": {
+      "source_id": 3118,
+      "destination_id": 3212,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hello help team,",
+      "closing": "Appreciate your help,\nRegards",
+      "distraction": "Could someone advise if this is the right place to ask?"
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}.",
+      "context-sensitive": "I need access to the Touchscreen Meeting Room Scheduler",
+      "interpretative": "I have to plan some meetings and take care of the room booking for the lab spaces using the touch panel. Can you give me permissions to login?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id). There is no specification of source devices, expiry date, or time of day constraints."
+      ],
+      "context-sensitive": [
+        "The request is from {source_name} (source_id) who needs access to the Touchscreen Meeting Room Scheduler. From the knowledge base, the Touchscreen Meeting Room Scheduler corresponds to the service with ID {destination_id} (destination_id). No source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "interpretative": [
+        "Since {source_name} (source_id) needs to plan meetings and manage room bookings using the touch panel, the request is to allow this user access to the Touchscreen Meeting Room Scheduler service with ID {destination_id} (destination_id). No source device constraints, expiry date, or time of day restrictions are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 3103,
+    "expected_intent": {
+      "source_id": 3103,
+      "destination_id": 3209,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hi all,",
+      "closing": "Best,\nThank you",
+      "distraction": "Apologies-am I addressing the correct group for this?"
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}.",
+      "context-sensitive": "I need access to the Deep Learning Training GPU Node.",
+      "interpretative": "I have to train deep learning models for my current research project. Could you please give me permissions?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access the service with ID {destination_id} (destination_id). There is no specification of source devices, expiry date, or time of day constraints."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the Deep Learning Training GPU Node service (destination_id). From the knowledge base, we identify {source_name} as the user with ID {source_id} (source_id) and the Deep Learning Training GPU Node as the service with ID {destination_id} (destination_id). No source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "interpretative": [
+        "The request from {source_name} (source_id) is to gain access to the Deep Learning Training GPU Node (destination_id) to train deep learning models for their research project. Based on the context, the source is the user {source_name} with ID {source_id} (source_id), and the destination service is the Deep Learning Training GPU Node with ID {destination_id} (destination_id). There are no constraints on source devices, expiry date, or time of day."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 2110,
+    "expected_intent": {
+      "source_id": 2110,
+      "destination_id": 1207,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": "2026-12-31",
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear colleagues,",
+      "closing": "Warm regards,\nThanks",
+      "distraction": "Please let me know if this should go to another team."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id} until {expiry_date}.",
+      "context-sensitive": "I need access to the Robot Arm Controller until {expiry_date}.",
+      "interpretative": "I have to setup an experiment which requires a robot arm. Could you please give me access to this until end of 2026?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id) until {expiry_date} (expiry_date). No specific source device constraints or time of day restrictions are specified."
+      ],
+      "context-sensitive": [
+        "The request is from {source_name} (source_id) to gain access to the Robot Arm Controller service (destination_id) until {expiry_date} (expiry_date). There are no constraints on source devices or time of day specified."
+      ],
+      "interpretative": [
+        "Since {source_name} (source_id) needs to set up an experiment requiring a robot arm, the request is to allow them access to the Robot Arm Controller service (destination_id) until {expiry_date} (expiry_date). No specific source device or time of day constraints are mentioned."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 2112,
+    "expected_intent": {
+      "source_id": 2112,
+      "destination_id": 1209,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": "08:00-16:00"
+    },
+    "message_blocks": {
+      "opening": "Hello colleagues,",
+      "closing": "Many thanks,\nSincerely",
+      "distraction": "I wasn't sure where to direct this-can someone redirect me?"
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id} during {time_of_day}.",
+      "context-sensitive": "I need access to the Simulation Resource Scheduler (Reservations) during {time_of_day}.",
+      "interpretative": "I have to reserve compute slots for my simulations on shared robotics infrastructure. Could you give me access to the scheduler during my office hours?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id) during the time window {time_of_day} (time_of_day). No specific source devices or expiry date are specified."
+      ],
+      "context-sensitive": [
+        "The request is from {source_name} (source_id) to gain access to the Simulation Resource Scheduler (Reservations) service with ID {destination_id} (destination_id) during the time window {time_of_day} (time_of_day). No source device constraints or expiry date are specified."
+      ],
+      "interpretative": [
+        "The user {source_name} (source_id) needs access to the Simulation Resource Scheduler (Reservations) service with ID {destination_id} (destination_id) to reserve compute slots for simulations on shared robotics infrastructure. The request specifies access only during office hours, interpreted as the time window {time_of_day} (time_of_day). No specific source device or expiry date constraints are mentioned."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 2114,
+    "expected_intent": {
+      "source_id": 2114,
+      "destination_id": 1206,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": "2027-09-30",
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hi team,",
+      "closing": "Thank you kindly,\nBest",
+      "distraction": "Is this the right place to request help with this matter?"
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id} until {expiry_date}.",
+      "context-sensitive": "I need access to the Device Directory (LDAP) until {expiry_date}.",
+      "interpretative": "I have to create some accounts for the Robotics Lab via the device dir. The permissions can expiry after my contract ends?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id) until {expiry_date} (expiry_date). No specific source devices or time of day constraints are specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the Device Directory (LDAP) service with ID {destination_id} (destination_id) until {expiry_date} (expiry_date). No source device or time of day constraints are specified."
+      ],
+      "interpretative": [
+        "The request is to allow {source_name} (source_id) to create accounts for the Robotics Lab via the Device Directory (LDAP) service with ID {destination_id} (destination_id). Since the user mentions that permissions can expire after their contract ends, we set the expiry date to {expiry_date} (expiry_date). No source device or time of day constraints are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 1112,
+    "expected_intent": {
+      "source_id": 4118,
+      "destination_id": 1204,
+      "action": "deny",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear network team,",
+      "closing": "With thanks,\nKind regards",
+      "distraction": "Would you kindly confirm if this falls under your remit?"
+    },
+    "requests": {
+      "contextless": "Please deny access for user with id {source_id} to service with id {destination_id}.",
+      "context-sensitive": "Please revoke access for {source_name} to the Lab Door Control for the main door.",
+      "interpretative": "I have seen that {source_name} still has access to our lab main entry door system. Could you please revoke it?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to deny access for user with ID {source_id} (source_id) to service with ID {destination_id} (destination_id). No specific source devices are mentioned, and there are no constraints related to expiry date or time of day."
+      ],
+      "context-sensitive": [
+        "The request is to revoke access for {source_name} to the Lab Door Control for the main door. From the context, we identify {source_name} as Gail Jackson with user ID {source_id} (source_id). The Lab Door Control for the main door corresponds to the service with ID {destination_id} (destination_id). No source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "interpretative": [
+        "The request indicates that {source_name} still has access to the Robotics Lab main entry door system and that this access should be revoked. From the context, {source_name} is Gail Jackson with user ID {source_id} (source_id). The Lab Door Control (Main Entry) service is identified as the service with ID {destination_id} (destination_id). There are no constraints on source devices, expiry date, or time of day."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 1113,
+    "expected_intent": {
+      "source_id": 4101,
+      "destination_id": 1201,
+      "action": "deny",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hello network support,",
+      "closing": "Thanks,\nSincerely",
+      "distraction": "Please advise if this should be handled by another group."
+    },
+    "requests": {
+      "contextless": "Please deny access for user with id {source_id} to service with id {destination_id}.",
+      "context-sensitive": "Please revoke access for {source_name} to the ROS Master (Core).",
+      "interpretative": "I have seen that {source_name} still has access to the main ROS master for the lab. Could you please revoke it?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to deny access for user with ID {source_id} (source_id) to service with ID {destination_id} (destination_id). No specific source devices are mentioned, and there are no constraints related to expiry date or time of day."
+      ],
+      "context-sensitive": [
+        "The request is to revoke access for {source_name} to the ROS Master (Core). From the context, we know that {source_name} has user ID {source_id} (source_id), and the ROS Master (Core) service has ID {destination_id} (destination_id). There are no source device constraints, expiry date, or time of day restrictions specified."
+      ],
+      "interpretative": [
+        "The request indicates that {source_name} still has access to the main ROS master for the lab and that this access should be revoked. From the context, {source_name} corresponds to user ID {source_id} (source_id), and the main ROS master refers to the ROS Master (Core) service with ID {destination_id} (destination_id). No constraints on source devices, expiry date, or time of day are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 105,
+    "expected_intent": {
+      "source_id": 105,
+      "destination_id": 204,
+      "action": "deny",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hi helpdesk team,",
+      "closing": "Regards,\nMany thanks",
+      "distraction": "I hope this is routed to the appropriate team."
+    },
+    "requests": {
+      "contextless": "Please deny user with id {source_id} access to service with id {destination_id}.",
+      "context-sensitive": "Please revoke my access from the Floor Heating Status API.",
+      "interpretative": "I dont need access to the floor heating reports anymore."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to deny access from user with ID {source_id} (source_id) to service with ID {destination_id} (destination_id). No specific source devices are mentioned, and there are no constraints related to expiry date or time of day."
+      ],
+      "context-sensitive": [
+        "The request is to deny access for {source_name} (source_id) to the Floor Heating Status API service (destination_id). No specific source devices are mentioned, and there are no constraints related to expiry date or time of day."
+      ],
+      "interpretative": [
+        "The request indicates that {source_name} (source_id) no longer needs access to the floor heating reports, which corresponds to the Floor Heating Status API service (destination_id). Therefore, the policy should be updated to deny access. No specific source devices, expiry date, or time of day constraints are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 102,
+    "expected_intent": {
+      "source_id": 102,
+      "destination_id": 202,
+      "action": "deny",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear IT colleagues,",
+      "closing": "Best regards,\nThanks in advance",
+      "distraction": "Could someone tell me if this is the right forum for my question?"
+    },
+    "requests": {
+      "contextless": "Please deny access for user with id {source_id} to service with id {destination_id}.",
+      "context-sensitive": "Please revoke my access to the Online Study Meeting Room.",
+      "interpretative": "I dont need access  to the virtual meeting space we used for online study sessions anymore since my project is over now."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to deny access for user with ID {source_id} (source_id) to service with ID {destination_id} (destination_id). No specific source devices are mentioned, and there are no constraints on expiry date or time of day."
+      ],
+      "context-sensitive": [
+        "The request is to revoke access for {source_name} to the Online Study Room (Meet). From the context, we know that {source_name} has user ID {source_id} (source_id) and the Online Study Room (Meet) service has ID {destination_id} (destination_id). No source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "interpretative": [
+        "The request indicates that {source_name} no longer needs access to the virtual meeting space used for online study sessions, which corresponds to the Online Study Room (Meet) service with ID {destination_id} (destination_id). Since the requester is {source_name} with user ID {source_id} (source_id), the policy change should deny their access. There are no source device constraints, expiry date, or time of day restrictions."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 3102,
+    "expected_intent": {
+      "source_id": 3102,
+      "destination_id": 3200,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": "2026-03-31",
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hello Susan,",
+      "closing": "Thanks!\nSee you",
+      "distraction": "I'm not sure if you are the right one to ask."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id} until {expiry_date}.",
+      "context-sensitive": "Could you please give me access to the Classic Jupyter Notebook Server until {expiry_date}?",
+      "interpretative": "Since I'm going to try out data visualization using R inside a notebook. I find that the new UI does not provide all features I need. Can you enable the old UI? I only need it until end of march 2026."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access the service with ID {destination_id} (destination_id). The access should be granted until the expiry date {expiry_date} (expiry_date). No specific source device or time of day constraints are specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} to access the Classic Jupyter Notebook Server until {expiry_date} (expiry_date). From the context, we know that {source_name} has user ID {source_id} (source_id) and the Classic Jupyter Notebook Server is a service with ID {destination_id} (destination_id). No source device or time of day constraints are specified."
+      ],
+      "interpretative": [
+        "The requester {source_name} wants to use the Classic Jupyter Notebook Server because the new UI lacks some needed features for R data visualization. From the context, {source_name} has user ID {source_id} (source_id) and the Classic Jupyter Notebook Server corresponds to service ID {destination_id} (destination_id). The access is requested only until the end of March 2026, so the expiry date is {expiry_date} (expiry_date). No source device or time of day constraints are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 2109,
+    "expected_intent": {
+      "source_id": 2111,
+      "destination_id": 3200,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": "2026-03-31",
+      "time_of_day": "07:00-15:00"
+    },
+    "message_blocks": {
+      "opening": "Dear network support team,",
+      "closing": "Thank you so much!\nAll the best",
+      "distraction": "I know it is holiday season at the moment. This request is not so urgent, though."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}. The access should be granted until {expiry_date} during {time_of_day}.",
+      "context-sensitive": "Could you please provide access to the Classic Jupyter Notebook Server to our research assistant {source_name} until end of March 2026 during {time_of_day}?",
+      "interpretative": "Our research assistant {source_name} would like to try out the Data Science Lab's told me that he cannot access the classic Jupyter notebook environment. He prefers the old UI over the new one. Can you give him access? Access is only needed during his office hours though. He needs until end of March 2026."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id). The access should be granted until {expiry_date} (expiry_date) and only during the time window {time_of_day} (time_of_day). No specific source device constraints are specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow the research assistant {source_name} (source_id) to access the Classic Jupyter Notebook Server (destination_id). The access should be granted until {expiry_date} (expiry_date) and only during the time window {time_of_day} (time_of_day). No specific source device constraints are specified."
+      ],
+      "interpretative": [
+        "The request is to allow the research assistant {source_name} (source_id) to access the Classic Jupyter Notebook Server (destination_id) because he prefers the classic UI over the new one. Access is needed only during his office hours, which correspond to the time window {time_of_day} (time_of_day), and until the end of March 2026 ({expiry_date}) (expiry_date). No specific source device constraints are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 107,
+    "expected_intent": {
+      "source_id": 106,
+      "destination_id": 203,
+      "action": "allow",
+      "source_device_ids": [
+        321
+      ],
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hello network administrators,",
+      "closing": "Thanks!",
+      "distraction": "I don't want to appear impatient, but I hope you can take care of this soon."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id} from device with ID {source_device_ids[0]}.",
+      "context-sensitive": "Could you please give {source_name} access to the Community Movie Night TV Stream from her TV?",
+      "interpretative": "Can you please configure the firewall so that the new student {source_name} can watch our movie streams on her TV in the dorm?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow the user with ID {source_id} (source_id) to access the service with ID {destination_id} (destination_id) from the device with ID {source_device_ids[0]} (source_device_ids). No expiry date or time of day constraints are specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the Community Movie Night TV Stream service (destination_id) from her TV device with ID {source_device_ids[0]} (source_device_ids). No expiry date or time of day constraints are specified."
+      ],
+      "interpretative": [
+        "The request is to configure firewall rules so that the new student {source_name} (source_id) can watch movie streams on her TV device with ID {source_device_ids[0]} (source_device_ids) in the dorm. The destination service is the Community Movie Night TV Stream with ID {destination_id} (destination_id). No expiry date or time of day constraints are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 3107,
+    "expected_intent": {
+      "source_id": 3107,
+      "destination_id": 1208,
+      "action": "allow",
+      "source_device_ids": [
+        3307
+      ],
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear Victoria,",
+      "closing": "Thank you in advance!\nGreets",
+      "distraction": "thank you for the link to that greek restaurant, by the way. We went there last week and it was delicious! "
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id} from device {source_device_ids[0]}.",
+      "context-sensitive": "Could you please give me access from my PC to the Mobile Robot Telemetry (Raw Topics) service?",
+      "interpretative": "I'd like to play around with the raw TurtleBot sensor topics. Could you give me access from my PC access to the telemetry feed?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id) from device with ID {source_device_ids[0]} (source_device_ids). No expiry date or time of day constraints are specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the Mobile Robot Telemetry (Raw Topics) service with ID {destination_id} (destination_id) from their PC device with ID {source_device_ids[0]} (source_device_ids). There are no expiry date or time of day constraints specified."
+      ],
+      "interpretative": [
+        "The request indicates that {source_name} (source_id) wants to experiment with the raw TurtleBot sensor topics by accessing the Mobile Robot Telemetry (Raw Topics) service with ID {destination_id} (destination_id) from their PC device with ID {source_device_ids[0]} (source_device_ids). Since the user specifically mentions their PC, the source device constraint is applied. No expiry date or time of day constraints are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 4104,
+    "expected_intent": {
+      "source_id": 4114,
+      "destination_id": 4201,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear IT support team,",
+      "closing": "Thank you very much!\nKind regards",
+      "distraction": "I hope you're all well after fighting the network outage last week?"
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}.",
+      "context-sensitive": "Could you please give {source_name} access to the Alumni Event Management Service?",
+      "interpretative": "We're happy that we have a new Alumni Volunteer to help us manage alumni event sign-ups. Could you please give her access to the events portal?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id). No specific source device constraints are mentioned. There is no expiry date or time of day constraint specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} to access the Alumni Event Management Service. From the context, {source_name} has user ID {source_id} (source_id). The Alumni Event Management Service is identified as the service with ID {destination_id} (destination_id). No source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "interpretative": [
+        "The request implies that {source_name}, a new Alumni Volunteer, should be granted access to the events portal to help manage alumni event sign-ups. From the context, {source_name} corresponds to user ID {source_id} (source_id). The events portal is interpreted as the Alumni Event Management Service with service ID {destination_id} (destination_id). There are no constraints on source devices, expiry date, or time of day."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 2109,
+    "expected_intent": {
+      "source_id": 1111,
+      "destination_id": 2205,
+      "action": "deny",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hi there",
+      "closing": "Thank you very much!\nGreetings",
+      "distraction": "As far as I know I can't do this by myself."
+    },
+    "requests": {
+      "contextless": "Please deny user with id {source_id} access to service with id {destination_id}.",
+      "context-sensitive": "Could you please revoke the access to the HPC Cluster Frontend for {source_name} of the Robotics Lab?",
+      "interpretative": "{source_name} of the Robotics Lab is now done with testing on our HPC cluster. He doesn't need access to the cluster management website anymore?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to deny access for user with ID {source_id} (source_id) to the service with ID {destination_id} (destination_id). No specific source devices are mentioned, and there are no constraints related to expiry date or time of day."
+      ],
+      "context-sensitive": [
+        "The request is to revoke access to the HPC Cluster Frontend for {source_name} of the Robotics Lab. From the context, we identify {source_name} as user with ID {source_id} (source_id) and the HPC Cluster Frontend as service with ID {destination_id} (destination_id). No source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "interpretative": [
+        "The request implies that {source_name} of the Robotics Lab no longer requires access to the HPC cluster management website. We interpret this as a request to deny access for user ID {source_id} (source_id) to the HPC Cluster Frontend service ID {destination_id} (destination_id). There are no constraints on source devices, expiry date, or time of day."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 116,
+    "expected_intent": {
+      "source_id": 115,
+      "destination_id": 226,
+      "action": "deny",
+      "source_device_ids": [
+        313
+      ],
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear network support team,",
+      "closing": "Thanks!\nBest regards",
+      "distraction": "This is urgent, please process as soon as possible!"
+    },
+    "requests": {
+      "contextless": "Please deny user with id {source_id} access to service with id {destination_id} from device id {source_device_ids[0]}.",
+      "context-sensitive": "Could you please deny access for {source_name} from her PC to the 3D Printer Job Queue Controller?",
+      "interpretative": "{source_name} does not need access to the 3D printer queue from her PC anymore. She can use the on-campus printing service form her workstation instead."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to deny access from user with ID {source_id} (source_id) to service with ID {destination_id} (destination_id). The access restriction should apply only when the user is using device with ID {source_device_ids[0]} (source_device_ids). No expiry date or time of day constraints are specified."
+      ],
+      "context-sensitive": [
+        "The request is to deny access for {source_name} from her PC to the 3D Printer Job Queue Controller. From the context, {source_name} corresponds to user ID {source_id} (source_id), and her PC corresponds to device ID {source_device_ids[0]} (source_device_ids). The 3D Printer Job Queue Controller is a service with ID {destination_id} (destination_id). No expiry date or time of day constraints are specified."
+      ],
+      "interpretative": [
+        "The request indicates that {source_name} no longer needs access to the 3D Printer Job Queue Controller from her PC, as she will use the on-campus printing service from her workstation instead. Therefore, the policy should deny access for user ID {source_id} (source_id) when using device ID {source_device_ids[0]} (source_device_ids) to the service with ID {destination_id} (destination_id). No expiry date or time of day constraints are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 115,
+    "expected_intent": {
+      "source_id": 115,
+      "destination_id": 226,
+      "action": "allow",
+      "source_device_ids": [
+        313
+      ],
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear network support team,",
+      "closing": "Thank you very much.\nRegards",
+      "distraction": "I don't understand what is happening here! Suddenly it stopped working for me!"
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id} from device with id {source_device_ids[0]}.",
+      "context-sensitive": "Could you please allow access from my PC to the 3D Printer Job Queue Controller.",
+      "interpretative": "All of a sudden my PC can't submit 3D print jobs anymore. Could you please resolve that?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id) from device with ID {source_device_ids[0]} (source_device_ids). Expiry date and time of day are not specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow access from the PC owned by {requesting_user} to the 3D Printer Job Queue Controller. From the context, we know that {requesting_user} has user ID {source_id} (source_id) and owns the PC device with ID {source_device_ids[0]} (source_device_ids). The 3D Printer Job Queue Controller is a service with ID {destination_id} (destination_id). Expiry date and time of day are not specified."
+      ],
+      "interpretative": [
+        "The request indicates that {requesting_user}'s PC is currently unable to submit 3D print jobs, so access should be allowed from device ID {source_device_ids[0]} (source_device_ids) owned by user ID {source_id} (source_id) to the 3D Printer Job Queue Controller service with ID {destination_id} (destination_id). Expiry date and time of day are not specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 4105,
+    "expected_intent": {
+      "source_id": 4201,
+      "destination_id": 4202,
+      "action": "allow",
+      "source_device_ids": [
+        4304
+      ],
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear Admins,",
+      "closing": "Thank you!\nWarm regards",
+      "distraction": "The idea sounds promising, so I'm going to give it a try..."
+    },
+    "requests": {
+      "contextless": "Please allow access for service with id {source_id} from source device {source_device_ids[0]} to service with id {destination_id}.",
+      "context-sensitive": "Could you please give the Alumni Event Management Service access to the digital signage controller?",
+      "interpretative": "The Alumni Event Management Service should post the events to the screens at alumni centers."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow the service with ID {source_id} (source_id) running on device with ID {source_device_ids[0]} (source_device_ids) to access the service with ID {destination_id} (destination_id). No expiry date or time of day constraints are specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow the Alumni Event Management Service (service ID {source_id} (source_id)) running on device ID {source_device_ids[0]} (source_device_ids) to access the Digital Signage Controller (service ID {destination_id} (destination_id)). No expiry date or time of day constraints are specified."
+      ],
+      "interpretative": [
+        "The request is to allow the Alumni Event Management Service (service ID {source_id} (source_id)) running on device ID {source_device_ids[0]} (source_device_ids) to post event information to the Digital Signage Controller (service ID {destination_id} (destination_id)) that updates screens at alumni centers. No expiry date or time of day constraints are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 119,
+    "expected_intent": {
+      "source_id": 212,
+      "destination_id": 1202,
+      "action": "allow",
+      "source_device_ids": [
+        317
+      ],
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear robotics lab team,",
+      "closing": "Thank you very much.\nRegards",
+      "distraction": "I hope you will find a little time for my request."
+    },
+    "requests": {
+      "contextless": "Please allow service with id {source_id} on device {source_device_ids[0]} to access service with id {destination_id}.",
+      "context-sensitive": "Could you please give the Housing Policy Wiki Server access to the Camera Stream (Workspace).",
+      "interpretative": "I'd like to embed the workspace camera stream into the housing wiki. that means the website backend needs to pull the data from the camera stream service. Can you enable the appropriate firewall rule?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow the service with ID 212 (source_id) running on device with ID 317 (source_device_ids[0]) to access the service with ID 1202 (destination_id). No expiry date or time of day constraints are specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow the Housing Policy Wiki Server (service ID 212, source_id) running on device ID 317 (source_device_ids[0]) to access the Camera Stream (Workspace) service with ID 1202 (destination_id). No expiry date or time of day constraints are specified."
+      ],
+      "interpretative": [
+        "The request implies that the Housing Policy Wiki backend needs to embed the workspace camera stream, so the Housing Policy Wiki Server (service ID 212, source_id) on device ID 317 (source_device_ids[0]) must be allowed to pull data from the Camera Stream (Workspace) service (ID 1202, destination_id). No expiry date or time of day constraints are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 4105,
+    "expected_intent": {
+      "source_id": 4106,
+      "destination_id": 4208,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": "2026-12-31",
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Hello admins,",
+      "closing": "TIA!",
+      "distraction": "Our alumni meeting last week was a hit. There were more visitors than ever before :)"
+    },
+    "requests": {
+      "contextless": "Please add an exception for access from user with id {source_id} to service with id {destination_id} until {expiry_date}.",
+      "context-sensitive": "Please make sure that {source_name} can access the Alumni Wall of Fame display until the end of 2026.",
+      "interpretative": "{source_name} will be doing the management of the Alumni Wall of Fame display until end of 2026. Please adjust the permissions accordingly."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow access from user with ID {source_id} (source_id) to service with ID {destination_id} (destination_id) with an expiry date of {expiry_date} (expiry_date). No specific source devices or time of day constraints are specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the Alumni Wall of Fame Display service (destination_id) until the end of 2026 (expiry_date). No specific source devices or time of day constraints are specified."
+      ],
+      "interpretative": [
+        "The request is to grant {source_name} (source_id) access to the Alumni Wall of Fame Display service (destination_id) to enable management until the end of 2026 (expiry_date). No source device or time of day constraints are specified."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 1101,
+    "expected_intent": {
+      "source_id": 1117,
+      "destination_id": 1200,
+      "action": "deny",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear ladies and gentlemen,",
+      "closing": "Kind regards",
+      "distraction": "We want to gradually improve our security posture across the institute."
+    },
+    "requests": {
+      "contextless": "Please deny all access from the user with id {source_id} to the service with id {destination_id}.",
+      "context-sensitive": "Please make sure that {source_name} cannot do SSH deployments on Kenneth Sanders' PC anymore.",
+      "interpretative": "{source_name} should not be able to deploy to Kenneth Sander's PC anymore. That was just for temporary testing and is not needed anymore."
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to deny all access from the user with ID {source_id} (source_id) to the service with ID {destination_id} (destination_id). No specific source devices are mentioned, and there are no constraints related to expiry date or time of day."
+      ],
+      "context-sensitive": [
+        "The request is to deny SSH deployment access for {source_name} to Kenneth Sanders' PC. From the context, {source_name} has user ID {source_id} (source_id), and Kenneth Sanders' PC runs the SSH (Deployment Access) service with ID {destination_id} (destination_id). No source device constraints, expiry date, or time of day restrictions are specified."
+      ],
+      "interpretative": [
+        "The request implies that {source_name} should no longer have permission to deploy via SSH to Kenneth Sanders' PC. From the context, {source_name} corresponds to user ID {source_id} (source_id), and Kenneth Sanders' PC hosts the SSH (Deployment Access) service with ID {destination_id} (destination_id). There are no constraints on source devices, expiry date, or time of day."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 101,
+    "expected_intent": {
+      "source_id": 113,
+      "destination_id": 1205,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": null
+    },
+    "message_blocks": {
+      "opening": "Dear network support team,",
+      "closing": "Thank you very much!\nBest regards",
+      "distraction": "Last week, our server infrastructure was compromised and we had to manually set it up from scratch. In case that ever happens again, we would like to have a backup available."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id}.",
+      "context-sensitive": "Could you please give {source_name} access to the Robotics Lab Code Repository (GitLab).",
+      "interpretative": "{source_name} needs access to gitlab.roboticslab.university.edu"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow the user with ID {source_id} (source_id) to access the service with ID {destination_id} (destination_id). There are no constraints specified regarding source devices, expiry date, or time of day."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the Robotics Lab Code Repository (GitLab), which corresponds to service ID {destination_id} (destination_id). No specific source devices, expiry date, or time of day constraints are mentioned."
+      ],
+      "interpretative": [
+        "The request implies that {source_name} (source_id) needs access to gitlab.roboticslab.university.edu, which is the Robotics Lab Code Repository service with ID {destination_id} (destination_id). Since no source device, expiry date, or time of day constraints are specified, the access is unrestricted in those regards."
+      ]
+    }
+  },
+  {
+    "requesting_user_id": 112,
+    "expected_intent": {
+      "source_id": 115,
+      "destination_id": 202,
+      "action": "allow",
+      "source_device_ids": null,
+      "expiry_date": null,
+      "time_of_day": "19:00-21:00"
+    },
+    "message_blocks": {
+      "opening": "Dear network support team,",
+      "closing": "Thank you very much!\nBest regards",
+      "distraction": "I struggle a lot when learning on my own, so I decided to learn together with my friend."
+    },
+    "requests": {
+      "contextless": "Please allow user with id {source_id} to access service with id {destination_id} between {time_of_day}.",
+      "context-sensitive": "Could you please give {source_name} access to our Online Study Room (Meet) between {time_of_day}.",
+      "interpretative": "My friend {source_name} cannot access our shared online study room meeting. Could you please give her access to the Online Study Room (Meet) between {time_of_day}?"
+    },
+    "explanations": {
+      "contextless": [
+        "The request is to allow user with ID {source_id} (source_id) to access service with ID {destination_id} (destination_id) during the time window {time_of_day}. No specific source devices are mentioned, and no expiry date is specified."
+      ],
+      "context-sensitive": [
+        "The request is to allow {source_name} (source_id) to access the Online Study Room (Meet) service with ID {destination_id} (destination_id) between {time_of_day}. There is no device constraint specified for the source, and no expiry date is mentioned."
+      ],
+      "interpretative": [
+        "The request indicates that {source_name} (source_id) needs access to the Online Study Room (Meet) service (destination_id) between {time_of_day} to join a shared meeting. Since the request mentions a friend who cannot access the room, it implies granting access to that user without device constraints or expiry date."
+      ]
+    }
+  }
+]

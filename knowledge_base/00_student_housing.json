@@ -1,0 +1,546 @@
+{
+  "subnet": {
+    "name": "Student Housing",
+    "description": "A subnet dedicated to student residences, offering Wi-Fi access, online resources, and community engagement platforms for residents.",
+    "administrated_by": "Jack Ross",
+    "devices": [
+      {
+        "id": 301,
+        "ip": "10.0.10.10",
+        "type": "Server",
+        "services": [
+          {
+            "id": 201,
+            "name": "Resident Project Document Storage",
+            "description": "Stores working documents and shared folders for residents' group projects.",
+            "protocol": "smb",
+            "port": 445
+          }
+        ],
+        "domains": []
+      },
+      {
+        "id": 302,
+        "ip": "10.0.10.11",
+        "type": "Server",
+        "services": [
+          {
+            "id": 202,
+            "name": "Online Study Room (Meet)",
+            "description": "Virtual meeting space for collaborative study sessions (video meeting room).",
+            "protocol": "https",
+            "port": 443
+          },
+          {
+            "id": 219,
+            "name": "Online Study Room (Whiteboard)",
+            "description": "Shared collaborative whiteboard used alongside study sessions (not a video meeting room).",
+            "protocol": "https",
+            "port": 444
+          }
+        ],
+        "domains": [
+          "studyroom.studenthousing.university.edu",
+          "whiteboard.studyroom.studenthousing.university.edu"
+        ]
+      },
+      {
+        "id": 303,
+        "ip": "10.0.10.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Norma Hawkins"
+      },
+      {
+        "id": 304,
+        "ip": "10.0.10.13",
+        "type": "Tablet",
+        "services": [],
+        "domains": [],
+        "owner": "Marian Contreras"
+      },
+      {
+        "id": 305,
+        "ip": "10.0.10.14",
+        "type": "Server",
+        "services": [
+          {
+            "id": 203,
+            "name": "Community Movie Night TV Stream",
+            "description": "Primary RTSP stream optimized for resident smart TVs (living room and common-area viewing).",
+            "protocol": "rtsp",
+            "port": 8554
+          },
+          {
+            "id": 220,
+            "name": "Community Movie Night Mobile Stream",
+            "description": "Secondary RTSP stream optimized for tablets/phones (lower bitrate, adaptive settings).",
+            "protocol": "rtsp",
+            "port": 8555
+          }
+        ],
+        "domains": [
+          "movienight.studenthousing.university.edu",
+          "mobile.movienight.studenthousing.university.edu"
+        ]
+      },
+      {
+        "id": 306,
+        "ip": "10.0.10.15",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 204,
+            "name": "Floor Heating Status API",
+            "description": "Reports and controls floor heating status.",
+            "protocol": "http",
+            "port": 8001
+          },
+          {
+            "id": 218,
+            "name": "Water Heating Status API",
+            "description": "Reports and controls hot water heating status (boiler loop) for shared facilities.",
+            "protocol": "http",
+            "port": 8002
+          }
+        ],
+        "domains": []
+      },
+      {
+        "id": 307,
+        "ip": "10.0.10.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Miriam Jensen"
+      },
+      {
+        "id": 308,
+        "ip": "10.0.10.17",
+        "type": "Server",
+        "services": [
+          {
+            "id": 205,
+            "name": "Resident Community Forum",
+            "description": "Message board and calendar for resident events and messaging (resident-facing forum).",
+            "protocol": "https",
+            "port": 443
+          },
+          {
+            "id": 217,
+            "name": "Forum Kiosk Hub",
+            "description": "Read-only kiosk portal for announcements for IoT lobby displays.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "community.studenthousing.university.edu",
+          "kiosk.community.studenthousing.university.edu"
+        ],
+        "owner": "Jacques Joseph"
+      },
+      {
+        "id": 309,
+        "ip": "10.0.10.18",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 206,
+            "name": "Community Event Reminders Voice Speaker",
+            "description": "Announces event reminders and schedules.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Kayla Neal"
+      },
+      {
+        "id": 310,
+        "ip": "10.0.10.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ursula Mccoy"
+      },
+      {
+        "id": 311,
+        "ip": "10.0.10.20",
+        "type": "Server",
+        "services": [
+          {
+            "id": 207,
+            "name": "Backup Service",
+            "description": "Automated backup for resident computers.",
+            "protocol": "ftp",
+            "port": 21
+          },
+          {
+            "id": 214,
+            "name": "Archive Backup Service",
+            "description": "Long-term archival backups for administrative and legal documents.",
+            "protocol": "ftp",
+            "port": 2121
+          }
+        ],
+        "domains": []
+      },
+      {
+        "id": 312,
+        "ip": "10.0.10.21",
+        "type": "Gaming Console",
+        "services": [
+          {
+            "id": 208,
+            "name": "Multiplayer Lobby",
+            "description": "Hosts tournaments and local multiplayer events.",
+            "protocol": "udp",
+            "port": 3074
+          }
+        ],
+        "domains": [],
+        "owner": "Joyce Wilson"
+      },
+      {
+        "id": 313,
+        "ip": "10.0.10.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Regina Gardner"
+      },
+      {
+        "id": 314,
+        "ip": "10.0.10.23",
+        "type": "Server",
+        "services": [
+          {
+            "id": 226,
+            "name": "3D Printer Job Queue Controller",
+            "description": "Receives print jobs from residents, manages the submission queue, and dispatches jobs to the student 3D printer.",
+            "protocol": "http",
+            "port": 9100
+          },
+          {
+            "id": 221,
+            "name": "3D Printer Maintenance Controller Console",
+            "description": "Maintenance and calibration console for the student 3D printer (diagnostics, leveling, temperature checks). Not intended for general job submissions.",
+            "protocol": "http",
+            "port": 9101
+          }
+        ],
+        "domains": []
+      },
+      {
+        "id": 315,
+        "ip": "10.0.10.24",
+        "type": "Server",
+        "services": [
+          {
+            "id": 210,
+            "name": "Homework Submission",
+            "description": "A web service for submitting and grading homework.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "submit.studenthousing.university.edu"
+        ],
+        "owner": "Catherine Caldwell"
+      },
+      {
+        "id": 316,
+        "ip": "10.0.10.25",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 211,
+            "name": "Hallway Lighting Scheduler",
+            "description": "Schedules and automates hallway lighting.",
+            "protocol": "http",
+            "port": 8081
+          },
+          {
+            "id": 215,
+            "name": "Study Room Lighting Scheduler",
+            "description": "Schedules and automates lighting for study rooms and small meeting spaces.",
+            "protocol": "http",
+            "port": 8082
+          }
+        ],
+        "domains": []
+      },
+      {
+        "id": 317,
+        "ip": "10.0.10.26",
+        "type": "Server",
+        "services": [
+          {
+            "id": 212,
+            "name": "Housing Policy Wiki",
+            "description": "Official wiki for housing rules, policies, tips, and FAQs.",
+            "protocol": "https",
+            "port": 4443
+          }
+        ],
+        "domains": [
+          "wiki.studenthousing.university.edu"
+        ]
+      },
+      {
+        "id": 318,
+        "ip": "10.0.10.27",
+        "type": "Server",
+        "services": [
+          {
+            "id": 216,
+            "name": "Resident Records Document Storage",
+            "description": "Stores official resident records, incident documentation, and administrative forms (restricted).",
+            "protocol": "smb",
+            "port": 445
+          }
+        ],
+        "domains": []
+      },
+      {
+        "id": 319,
+        "ip": "10.0.10.28",
+        "type": "Server",
+        "services": [
+          {
+            "id": 213,
+            "name": "Wi-Fi Authentication Service",
+            "description": "Provides authentication for residents to access Wi-Fi.",
+            "protocol": "radius",
+            "port": 1812
+          }
+        ],
+        "domains": [
+          "wifi.studenthousing.university.edu"
+        ]
+      },
+      {
+        "id": 320,
+        "ip": "10.0.10.29",
+        "type": "Server",
+        "services": [
+          {
+            "id": 225,
+            "name": "Resident Life Wiki",
+            "description": "Community-maintained wiki for resident life guides, traditions, and event playbooks (non-policy).",
+            "protocol": "https",
+            "port": 4444
+          }
+        ],
+        "domains": [
+          "life-wiki.studenthousing.university.edu"
+        ]
+      },
+      {
+        "id": 321,
+        "ip": "10.0.10.30",
+        "type": "Smart TV",
+        "owner": "Marian Contreras",
+        "domains": [],
+        "services": []
+      }
+    ],
+    "network_prefix": "10.0.10.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 101,
+      "name": "Jack Ross",
+      "roles": [
+        {
+          "name": "Student Housing Network Administrator",
+          "description": "Manages network infrastructure and oversees technology for all residents."
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "name": "Ira Daniels",
+      "roles": [
+        {
+          "name": "Resident Assistant",
+          "description": "Assists with day-to-day operations of student housing and supports resident needs."
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "name": "Lindsey Garrett",
+      "roles": [
+        {
+          "name": "Resident - Group Project Leader",
+          "description": "Coordinates group project workspaces and assists with document management."
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "name": "Florence Walker",
+      "roles": [
+        {
+          "name": "Study Session Organizer",
+          "description": "Arranges virtual and in-person study sessions for residents."
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "name": "Norma Hawkins",
+      "roles": [
+        {
+          "name": "Resident - Academic Tutor",
+          "description": "Helps other residents with tutoring in core university courses."
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "name": "Marian Contreras",
+      "roles": [
+        {
+          "name": "Resident - Mobility Specialist",
+          "description": "Assists in organizing transportation and mobility solutions for residents."
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "name": "Howard Chen",
+      "roles": [
+        {
+          "name": "Media Committee Lead",
+          "description": "Coordinates movie nights and handles streaming technology."
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "name": "Dwayne Wright",
+      "roles": [
+        {
+          "name": "Energy Efficiency Advocate",
+          "description": "Monitors and manages efficient heating and energy use."
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "name": "Miriam Jensen",
+      "roles": [
+        {
+          "name": "Resident - Quiet Floor Coordinator",
+          "description": "Ensures quiet policy enforcement and resolves study space conflicts."
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "name": "Jacques Joseph",
+      "roles": [
+        {
+          "name": "Community Event Manager",
+          "description": "Runs community discussion forums and calendars for housing residents."
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "name": "Kayla Neal",
+      "roles": [
+        {
+          "name": "Event Notification Specialist",
+          "description": "Programmes and manages voice announcements for community events."
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "name": "Ursula Mccoy",
+      "roles": [
+        {
+          "name": "Resident - Peer Mentor",
+          "description": "Mentors new residents and assists with technology onboarding."
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "name": "Gilbert Young",
+      "roles": [
+        {
+          "name": "Backup Administrator",
+          "description": "Maintains backup infrastructure for resident files."
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "name": "Joyce Wilson",
+      "roles": [
+        {
+          "name": "Resident - Game Organizer",
+          "description": "Hosts regular game tournaments for community building."
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "name": "Regina Gardner",
+      "roles": [
+        {
+          "name": "Resident - Wellness Officer",
+          "description": "Organizes wellness activities and distributes helpful information."
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "name": "Alexander Mendoza",
+      "roles": [
+        {
+          "name": "3D Print Lab Technician",
+          "description": "Operates and maintains the community's 3D printer."
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "name": "Catherine Caldwell",
+      "roles": [
+        {
+          "name": "Homework Submission Admin",
+          "description": "Oversees the digital system for submitting and grading homework assignments."
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "name": "Aldrich Black",
+      "roles": [
+        {
+          "name": "Facilities Automation Engineer",
+          "description": "Maintains IoT automation and lighting control for common areas."
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "name": "Kari Evans",
+      "roles": [
+        {
+          "name": "Resident Wiki Curator",
+          "description": "Manages content and ensures the accuracy of the Student Housing Wiki."
+        }
+      ]
+    }
+  ]
+}

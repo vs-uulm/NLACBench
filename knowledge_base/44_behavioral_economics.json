@@ -1,0 +1,467 @@
+{
+  "subnet": {
+    "name": "Behavioral Economics",
+    "description": "A subnet focused on behavioral economics research, offering access to experimental software, data visualization tools, and collaboration platforms for interdisciplinary projects.",
+    "administrated_by": "Gloria Ross",
+    "devices": [
+      {
+        "id": 44300,
+        "ip": "10.0.54.10",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ismael Keller"
+      },
+      {
+        "id": 44301,
+        "ip": "10.0.54.11",
+        "type": "Server",
+        "services": [
+          {
+            "id": 44200,
+            "name": "Behavioral Research Portal",
+            "description": "Secure portal for managing research data, experiment scheduling, and participant tracking.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "research.behavio-eco.university.edu"
+        ],
+        "owner": "Gloria Ross"
+      },
+      {
+        "id": 44302,
+        "ip": "10.0.54.12",
+        "type": "PC",
+        "services": [
+          {
+            "id": 44201,
+            "name": "Data Visualization Service",
+            "description": "Tool for visual representation and interactive analysis of behavioral studies data.",
+            "protocol": "http",
+            "port": 8082
+          }
+        ],
+        "domains": [],
+        "owner": "Gracie Shelton"
+      },
+      {
+        "id": 44303,
+        "ip": "10.0.54.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Bailey Silva"
+      },
+      {
+        "id": 44304,
+        "ip": "10.0.54.14",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Marilyn Fields"
+      },
+      {
+        "id": 44305,
+        "ip": "10.0.54.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Gregg Holland"
+      },
+      {
+        "id": 44306,
+        "ip": "10.0.54.16",
+        "type": "Server",
+        "services": [
+          {
+            "id": 44202,
+            "name": "Experimental Economics Platform",
+            "description": "Web-based interface for conducting real-time behavioral experiments.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "experiments.behavio-eco.university.edu"
+        ],
+        "owner": "Ruby Le"
+      },
+      {
+        "id": 44307,
+        "ip": "10.0.54.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Janet Pierce"
+      },
+      {
+        "id": 44308,
+        "ip": "10.0.54.18",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 44203,
+            "name": "Behavioral Data Logger",
+            "description": "Edge device collecting environmental and sensor data for behavioral context analysis.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Barnaby Jennings"
+      },
+      {
+        "id": 44309,
+        "ip": "10.0.54.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lydia Hansen"
+      },
+      {
+        "id": 44310,
+        "ip": "10.0.54.20",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 44204,
+            "name": "Real-Time Experiment Feedback Display",
+            "description": "Smart screen providing live feedback to experiment participants.",
+            "protocol": "http",
+            "port": 8081
+          }
+        ],
+        "domains": [],
+        "owner": "Jay Parker"
+      },
+      {
+        "id": 44311,
+        "ip": "10.0.54.21",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Pat Ortega"
+      },
+      {
+        "id": 44312,
+        "ip": "10.0.54.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Berry Lane"
+      },
+      {
+        "id": 44313,
+        "ip": "10.0.54.23",
+        "type": "Server",
+        "services": [
+          {
+            "id": 44205,
+            "name": "Collaboration Suite",
+            "description": "Host for interdisciplinary project management and team communication tools.",
+            "protocol": "https",
+            "port": 9443
+          }
+        ],
+        "domains": [
+          "collab.behavio-eco.university.edu"
+        ],
+        "owner": "Rudy Washington"
+      },
+      {
+        "id": 44314,
+        "ip": "10.0.54.24",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Beverley Daniels"
+      },
+      {
+        "id": 44315,
+        "ip": "10.0.54.25",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Denise Arnold"
+      },
+      {
+        "id": 44316,
+        "ip": "10.0.54.26",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lorraine Duncan"
+      },
+      {
+        "id": 44317,
+        "ip": "10.0.54.27",
+        "type": "Server",
+        "services": [
+          {
+            "id": 44206,
+            "name": "Survey and Questionnaire Engine",
+            "description": "Custom survey builder and real-time results analysis for behavioral research.",
+            "protocol": "https",
+            "port": 8444
+          }
+        ],
+        "domains": [
+          "survey.behavio-eco.university.edu"
+        ],
+        "owner": "Emma Reid"
+      },
+      {
+        "id": 44318,
+        "ip": "10.0.54.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Candace Guzman"
+      },
+      {
+        "id": 44319,
+        "ip": "10.0.54.29",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 44207,
+            "name": "Lab Environmental Monitor",
+            "description": "IoT sensor monitoring temperature, humidity, and lighting for experiment conditions.",
+            "protocol": "http",
+            "port": 8090
+          }
+        ],
+        "domains": [],
+        "owner": "Edwin Marshall"
+      },
+      {
+        "id": 44320,
+        "ip": "10.0.54.30",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ginger Cole"
+      }
+    ],
+    "network_prefix": "10.0.54.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 44100,
+      "name": "Ismael Keller",
+      "roles": [
+        {
+          "name": "Senior Data Scientist",
+          "description": "Leads analysis of behavioral economics data and advanced statistical modeling."
+        }
+      ]
+    },
+    {
+      "id": 44101,
+      "name": "Gloria Ross",
+      "roles": [
+        {
+          "name": "Network Administrator",
+          "description": "Oversees operation and security of the Behavioral Economics subnet and services."
+        },
+        {
+          "name": "Server Host",
+          "description": "Maintains the Behavioral Research Portal and core backend services."
+        }
+      ]
+    },
+    {
+      "id": 44102,
+      "name": "Gracie Shelton",
+      "roles": [
+        {
+          "name": "Visualization Specialist",
+          "description": "Designs and develops tools for interactive data visualization of research findings."
+        }
+      ]
+    },
+    {
+      "id": 44103,
+      "name": "Bailey Silva",
+      "roles": [
+        {
+          "name": "Research Assistant",
+          "description": "Supports faculty in experiment setup and literature review."
+        }
+      ]
+    },
+    {
+      "id": 44104,
+      "name": "Marilyn Fields",
+      "roles": [
+        {
+          "name": "Graduate Student",
+          "description": "Conducts behavioral experiments as part of their thesis research."
+        }
+      ]
+    },
+    {
+      "id": 44105,
+      "name": "Gregg Holland",
+      "roles": [
+        {
+          "name": "Econometrics Tutor",
+          "description": "Provides instruction in econometric techniques and data analysis for students."
+        }
+      ]
+    },
+    {
+      "id": 44106,
+      "name": "Ruby Le",
+      "roles": [
+        {
+          "name": "Lead Experiment Designer",
+          "description": "Develops and manages online experimental platforms for research studies."
+        }
+      ]
+    },
+    {
+      "id": 44107,
+      "name": "Janet Pierce",
+      "roles": [
+        {
+          "name": "Project Coordinator",
+          "description": "Coordinates collaboration between economics and psychology research teams."
+        }
+      ]
+    },
+    {
+      "id": 44108,
+      "name": "Barnaby Jennings",
+      "roles": [
+        {
+          "name": "IoT Integration Specialist",
+          "description": "Integrates data from smart sensors and devices into analysis platforms."
+        }
+      ]
+    },
+    {
+      "id": 44109,
+      "name": "Lydia Hansen",
+      "roles": [
+        {
+          "name": "Behavioral Data Curator",
+          "description": "Manages datasets and ensures data quality for experimental records."
+        }
+      ]
+    },
+    {
+      "id": 44110,
+      "name": "Jay Parker",
+      "roles": [
+        {
+          "name": "UX Researcher",
+          "description": "Designs participant interfaces and monitors live experiment feedback devices."
+        }
+      ]
+    },
+    {
+      "id": 44111,
+      "name": "Pat Ortega",
+      "roles": [
+        {
+          "name": "PhD Candidate",
+          "description": "Investigates individual decision-making through controlled laboratory experiments."
+        }
+      ]
+    },
+    {
+      "id": 44112,
+      "name": "Berry Lane",
+      "roles": [
+        {
+          "name": "Assistant Professor",
+          "description": "Teaches behavioral economics methods and supervises graduate students."
+        }
+      ]
+    },
+    {
+      "id": 44113,
+      "name": "Rudy Washington",
+      "roles": [
+        {
+          "name": "Collaboration Tools Manager",
+          "description": "Maintains platforms for remote teamwork and cross-discipline communication."
+        }
+      ]
+    },
+    {
+      "id": 44114,
+      "name": "Beverley Daniels",
+      "roles": [
+        {
+          "name": "Research Participant Recruiter",
+          "description": "Coordinates recruitment and scheduling for behavioral studies."
+        }
+      ]
+    },
+    {
+      "id": 44115,
+      "name": "Denise Arnold",
+      "roles": [
+        {
+          "name": "Statistical Consultant",
+          "description": "Provides assistance on experimental design and advanced quantitative analysis."
+        }
+      ]
+    },
+    {
+      "id": 44116,
+      "name": "Lorraine Duncan",
+      "roles": [
+        {
+          "name": "Student Lab Supervisor",
+          "description": "Supervises student-led behavioral experiments in the university lab."
+        }
+      ]
+    },
+    {
+      "id": 44117,
+      "name": "Emma Reid",
+      "roles": [
+        {
+          "name": "Survey Methodologist",
+          "description": "Designs participant questionnaires and oversees survey deployment."
+        }
+      ]
+    },
+    {
+      "id": 44118,
+      "name": "Candace Guzman",
+      "roles": [
+        {
+          "name": "Experimental Software Developer",
+          "description": "Develops and customizes behavioral experiment coding frameworks."
+        }
+      ]
+    },
+    {
+      "id": 44119,
+      "name": "Edwin Marshall",
+      "roles": [
+        {
+          "name": "Facilities Manager",
+          "description": "Monitors lab conditions and manages environmental sensors for experiments."
+        }
+      ]
+    },
+    {
+      "id": 44120,
+      "name": "Ginger Cole",
+      "roles": [
+        {
+          "name": "Undergraduate Assistant",
+          "description": "Assists with day-to-day research operations and data input."
+        }
+      ]
+    }
+  ]
+}

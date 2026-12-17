@@ -1,0 +1,451 @@
+{
+  "subnet": {
+    "name": "Art and Design Studio",
+    "description": "A subnet for art and design students, equipped with high-performance workstations, design software, and collaborative tools for creative projects.",
+    "administrated_by": "Nydia Gordon",
+    "devices": [
+      {
+        "id": 6300,
+        "ip": "10.0.16.2",
+        "type": "Server",
+        "services": [
+          {
+            "id": 6200,
+            "name": "Studio File Server",
+            "description": "Centralized storage for large creative project files and design assets.",
+            "protocol": "smb",
+            "port": 445
+          }
+        ],
+        "domains": [
+          "files.artstudio.university.com"
+        ],
+        "owner": "Nydia Gordon"
+      },
+      {
+        "id": 6301,
+        "ip": "10.0.16.3",
+        "type": "PC",
+        "services": [
+          {
+            "id": 6201,
+            "name": "Digital Illustration Suite",
+            "description": "Access point for digital painting applications and stylus calibration tools.",
+            "protocol": "tcp",
+            "port": 9001
+          }
+        ],
+        "domains": [],
+        "owner": "Zelda Turner"
+      },
+      {
+        "id": 6302,
+        "ip": "10.0.16.4",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ross Smith"
+      },
+      {
+        "id": 6303,
+        "ip": "10.0.16.5",
+        "type": "PC",
+        "services": [
+          {
+            "id": 6202,
+            "name": "3D Rendering Node",
+            "description": "Workstation for high-performance rendering of 3D graphics and visualization.",
+            "protocol": "tcp",
+            "port": 9100
+          }
+        ],
+        "domains": [],
+        "owner": "Alastair Chambers"
+      },
+      {
+        "id": 6304,
+        "ip": "10.0.16.6",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Johnny Richards"
+      },
+      {
+        "id": 6305,
+        "ip": "10.0.16.7",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Greta Parker"
+      },
+      {
+        "id": 6306,
+        "ip": "10.0.16.8",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Malcolm Pena"
+      },
+      {
+        "id": 6307,
+        "ip": "10.0.16.9",
+        "type": "Server",
+        "services": [
+          {
+            "id": 6203,
+            "name": "Portfolio Hosting",
+            "description": "Service for web hosting of student portfolios.",
+            "protocol": "http",
+            "port": 8080
+          }
+        ],
+        "domains": [
+          "portfolio.artstudio.university.com"
+        ],
+        "owner": "Greg Rojas"
+      },
+      {
+        "id": 6308,
+        "ip": "10.0.16.10",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Sara Webb"
+      },
+      {
+        "id": 6309,
+        "ip": "10.0.16.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Joan Pena"
+      },
+      {
+        "id": 6310,
+        "ip": "10.0.16.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Marilyn Valdez"
+      },
+      {
+        "id": 6311,
+        "ip": "10.0.16.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Evan Rojas"
+      },
+      {
+        "id": 6312,
+        "ip": "10.0.16.14",
+        "type": "Server",
+        "services": [
+          {
+            "id": 6204,
+            "name": "CollabArt Cloud",
+            "description": "Real-time collaborative whiteboard and sketchpad platform.",
+            "protocol": "websocket",
+            "port": 3000
+          }
+        ],
+        "domains": [
+          "collabart.artstudio.university.com"
+        ],
+        "owner": "Hilda Snyder"
+      },
+      {
+        "id": 6313,
+        "ip": "10.0.16.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Stella Morris"
+      },
+      {
+        "id": 6314,
+        "ip": "10.0.16.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lois Gomez"
+      },
+      {
+        "id": 6315,
+        "ip": "10.0.16.17",
+        "type": "Server",
+        "services": [
+          {
+            "id": 6205,
+            "name": "Photo Printing Queue",
+            "description": "Manages fine arts photo and poster print jobs.",
+            "protocol": "ipp",
+            "port": 631
+          }
+        ],
+        "domains": [
+          "printqueue.artstudio.university.com"
+        ],
+        "owner": "Gilbert Franklin"
+      },
+      {
+        "id": 6316,
+        "ip": "10.0.16.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Hope Burton"
+      },
+      {
+        "id": 6317,
+        "ip": "10.0.16.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Kirstin Ray"
+      },
+      {
+        "id": 6318,
+        "ip": "10.0.16.20",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 6206,
+            "name": "Smart Lighting Controller",
+            "description": "Automated lighting setup for optimal photo and design conditions.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Xander Barker"
+      },
+      {
+        "id": 6319,
+        "ip": "10.0.16.21",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 6207,
+            "name": "Art Wall Digital Display",
+            "description": "Curated digital canvas for rotating student exhibitions.",
+            "protocol": "http",
+            "port": 8090
+          }
+        ],
+        "domains": [
+          "digitalwall.artstudio.university.com"
+        ],
+        "owner": "Ignatius Burke"
+      }
+    ],
+    "network_prefix": "10.0.16.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 6100,
+      "name": "Alastair Chambers",
+      "roles": [
+        {
+          "name": "3D Modeling Specialist",
+          "description": "Focuses on the creation and rendering of 3D models for digital art and animation."
+        }
+      ]
+    },
+    {
+      "id": 6101,
+      "name": "Nydia Gordon",
+      "roles": [
+        {
+          "name": "Network Administrator",
+          "description": "Manages all IT infrastructure and ensures the smooth operation of the art studio's network."
+        },
+        {
+          "name": "Studio Systems Supervisor",
+          "description": "Oversees the technology resources in the studio, including servers and collaborative tools."
+        }
+      ]
+    },
+    {
+      "id": 6102,
+      "name": "Ignatius Burke",
+      "roles": [
+        {
+          "name": "Digital Exhibition Curator",
+          "description": "Manages digital art displays and curates rotating student exhibitions on studio devices."
+        }
+      ]
+    },
+    {
+      "id": 6103,
+      "name": "Hilda Snyder",
+      "roles": [
+        {
+          "name": "Collaboration Platform Manager",
+          "description": "Maintains and supports collaborative art platforms and tools used by students."
+        }
+      ]
+    },
+    {
+      "id": 6104,
+      "name": "Gilbert Franklin",
+      "roles": [
+        {
+          "name": "Printing Coordinator",
+          "description": "Supervises professional printing services and ensures quality output for art projects."
+        }
+      ]
+    },
+    {
+      "id": 6105,
+      "name": "Ross Smith",
+      "roles": [
+        {
+          "name": "Material Resource Specialist",
+          "description": "Assists students in sourcing and using digital resources for their creative work."
+        }
+      ]
+    },
+    {
+      "id": 6106,
+      "name": "Sara Webb",
+      "roles": [
+        {
+          "name": "Graduate Student - Digital Media",
+          "description": "Currently pursuing a master's in digital media and specializing in interactive design."
+        }
+      ]
+    },
+    {
+      "id": 6107,
+      "name": "Zelda Turner",
+      "roles": [
+        {
+          "name": "Illustration Lead",
+          "description": "Leads projects in digital illustration and provides expertise on drawing tools."
+        }
+      ]
+    },
+    {
+      "id": 6108,
+      "name": "Xander Barker",
+      "roles": [
+        {
+          "name": "IoT & Smart Environment Enthusiast",
+          "description": "Develops and maintains smart studio automation for lighting and device control."
+        }
+      ]
+    },
+    {
+      "id": 6109,
+      "name": "Greg Rojas",
+      "roles": [
+        {
+          "name": "Web Portfolio Developer",
+          "description": "In charge of developing and supporting web hosting for student art portfolios."
+        }
+      ]
+    },
+    {
+      "id": 6110,
+      "name": "Lois Gomez",
+      "roles": [
+        {
+          "name": "Fine Arts Undergraduate",
+          "description": "Focused on painting and traditional media, exploring digital tools for new creations."
+        }
+      ]
+    },
+    {
+      "id": 6111,
+      "name": "Stella Morris",
+      "roles": [
+        {
+          "name": "Sculpture Student",
+          "description": "Fuses technology and traditional sculpting through digital scanning and modeling."
+        }
+      ]
+    },
+    {
+      "id": 6112,
+      "name": "Marilyn Valdez",
+      "roles": [
+        {
+          "name": "Art Theory Researcher",
+          "description": "Conducts research about the intersection of theory, history, and digital arts."
+        }
+      ]
+    },
+    {
+      "id": 6113,
+      "name": "Johnny Richards",
+      "roles": [
+        {
+          "name": "Graduate Student - Animation",
+          "description": "Specializes in animated film, focusing on motion capture and character design."
+        }
+      ]
+    },
+    {
+      "id": 6114,
+      "name": "Evan Rojas",
+      "roles": [
+        {
+          "name": "Junior Designer",
+          "description": "Passionate about poster design, visual identity, and digital collage."
+        }
+      ]
+    },
+    {
+      "id": 6115,
+      "name": "Hope Burton",
+      "roles": [
+        {
+          "name": "VR/AR Project Leader",
+          "description": "Heads teams working on immersive reality applications for art and design."
+        }
+      ]
+    },
+    {
+      "id": 6116,
+      "name": "Malcolm Pena",
+      "roles": [
+        {
+          "name": "Photography Specialist",
+          "description": "Leads efforts in digital photography, lighting, and advanced photo editing."
+        }
+      ]
+    },
+    {
+      "id": 6117,
+      "name": "Joan Pena",
+      "roles": [
+        {
+          "name": "Printmaking Student",
+          "description": "Works on innovative printmaking techniques leveraging digital processes."
+        }
+      ]
+    },
+    {
+      "id": 6118,
+      "name": "Kirstin Ray",
+      "roles": [
+        {
+          "name": "Studio Assistant",
+          "description": "Supports art students across disciplines; maintains studio schedules and equipment."
+        }
+      ]
+    },
+    {
+      "id": 6119,
+      "name": "Greta Parker",
+      "roles": [
+        {
+          "name": "Concept Artist",
+          "description": "Creates concept art for multidisciplinary projects and design sprints."
+        }
+      ]
+    }
+  ]
+}

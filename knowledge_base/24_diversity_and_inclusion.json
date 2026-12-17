@@ -1,0 +1,487 @@
+{
+  "subnet": {
+    "name": "Diversity and Inclusion",
+    "description": "This subnet supports diversity and inclusion initiatives, providing resources for training, events, and community engagement.",
+    "administrated_by": "Julie Martinez",
+    "devices": [
+      {
+        "id": 24300,
+        "ip": "10.0.34.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 24200,
+            "name": "Inclusive Education Portal",
+            "description": "Platform where staff and students access resources, guides, and webinars on inclusive education strategies.",
+            "protocol": "tcp",
+            "port": 8000
+          }
+        ],
+        "domains": [
+          "inclusive-edu.di.university.com"
+        ],
+        "owner": "Chester Sanchez"
+      },
+      {
+        "id": 24301,
+        "ip": "10.0.34.11",
+        "type": "Server",
+        "services": [
+          {
+            "id": 24201,
+            "name": "Event Management Service",
+            "description": "Handles registrations and scheduling for diversity-related campus events and workshops.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "events.di.university.com"
+        ],
+        "owner": "Julie Martinez"
+      },
+      {
+        "id": 24302,
+        "ip": "10.0.34.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lori Valdez"
+      },
+      {
+        "id": 24303,
+        "ip": "10.0.34.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Kelsey Andrews"
+      },
+      {
+        "id": 24304,
+        "ip": "10.0.34.14",
+        "type": "Server",
+        "services": [
+          {
+            "id": 24202,
+            "name": "Confidential Reporting Service",
+            "description": "Allows anonymous reporting of bias, harassment, and discrimination incidents.",
+            "protocol": "https",
+            "port": 444
+          }
+        ],
+        "domains": [
+          "report.di.university.com"
+        ],
+        "owner": "Miriam Vasquez"
+      },
+      {
+        "id": 24305,
+        "ip": "10.0.34.15",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Nia Marquez"
+      },
+      {
+        "id": 24306,
+        "ip": "10.0.34.16",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 24203,
+            "name": "Accessible Door Sensor",
+            "description": "Monitors entry/exit accessibility at Diversity Resource Center.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Sadie Payne"
+      },
+      {
+        "id": 24307,
+        "ip": "10.0.34.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jeff Romero"
+      },
+      {
+        "id": 24308,
+        "ip": "10.0.34.18",
+        "type": "Server",
+        "services": [
+          {
+            "id": 24204,
+            "name": "Diversity Blog Platform",
+            "description": "Platform for sharing personal stories, research, and initiatives related to diversity and inclusion.",
+            "protocol": "http",
+            "port": 8081
+          }
+        ],
+        "domains": [
+          "blog.di.university.com"
+        ],
+        "owner": "Evelyn Matthews"
+      },
+      {
+        "id": 24309,
+        "ip": "10.0.34.19",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 24205,
+            "name": "Multilingual Kiosk Service",
+            "description": "Interactive kiosk for event check-ins and information in multiple languages.",
+            "protocol": "http",
+            "port": 8082
+          }
+        ],
+        "domains": [],
+        "owner": "Tracy Bailey"
+      },
+      {
+        "id": 24310,
+        "ip": "10.0.34.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Eric Guerrero"
+      },
+      {
+        "id": 24311,
+        "ip": "10.0.34.21",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 24206,
+            "name": "Hearing Loop Gateway",
+            "description": "Device providing audio accessibility for events in the conference room.",
+            "protocol": "udp",
+            "port": 1777
+          }
+        ],
+        "domains": [],
+        "owner": "Raymond Robinson"
+      },
+      {
+        "id": 24312,
+        "ip": "10.0.34.22",
+        "type": "Server",
+        "services": [
+          {
+            "id": 24207,
+            "name": "Pronoun Directory Service",
+            "description": "Securely stores and manages preferred pronouns for students, faculty, and staff.",
+            "protocol": "https",
+            "port": 445
+          }
+        ],
+        "domains": [
+          "pronouns.di.university.com"
+        ],
+        "owner": "Molly Salazar"
+      },
+      {
+        "id": 24313,
+        "ip": "10.0.34.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Oscar Sullivan"
+      },
+      {
+        "id": 24314,
+        "ip": "10.0.34.24",
+        "type": "Server",
+        "services": [
+          {
+            "id": 24208,
+            "name": "Training Video Streaming",
+            "description": "Streams videos for diversity and inclusion training modules.",
+            "protocol": "rtsp",
+            "port": 8554
+          }
+        ],
+        "domains": [
+          "training.di.university.com"
+        ],
+        "owner": "Juliana Reyes"
+      },
+      {
+        "id": 24315,
+        "ip": "10.0.34.25",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 24209,
+            "name": "Temperature & Comfort Sensor",
+            "description": "Monitors room comfort in quiet spaces for neurodiverse students.",
+            "protocol": "mqtt",
+            "port": 1884
+          }
+        ],
+        "domains": [],
+        "owner": "Farrah Hall"
+      },
+      {
+        "id": 24316,
+        "ip": "10.0.34.26",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Paula Duran"
+      },
+      {
+        "id": 24317,
+        "ip": "10.0.34.27",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 24210,
+            "name": "Real-Time Captioning Display",
+            "description": "Projects captions for all spoken content during events.",
+            "protocol": "ws",
+            "port": 3000
+          }
+        ],
+        "domains": [],
+        "owner": "Jennifer Rivera"
+      },
+      {
+        "id": 24318,
+        "ip": "10.0.34.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ella Holland"
+      },
+      {
+        "id": 24319,
+        "ip": "10.0.34.29",
+        "type": "PC",
+        "services": [
+          {
+            "id": 24211,
+            "name": "Diversity Metrics Dashboard",
+            "description": "Visualizes statistics on participation, feedback, and campus-wide diversity metrics.",
+            "protocol": "https",
+            "port": 446
+          }
+        ],
+        "domains": [
+          "metrics.di.university.com"
+        ],
+        "owner": "Erik Gonzales"
+      }
+    ],
+    "network_prefix": "10.0.34.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 24100,
+      "name": "Chester Sanchez",
+      "roles": [
+        {
+          "name": "Inclusive Curriculum Developer",
+          "description": "Designs and curates educational materials for inclusion-focused programs."
+        }
+      ]
+    },
+    {
+      "id": 24101,
+      "name": "Julie Martinez",
+      "roles": [
+        {
+          "name": "Subnet Administrator",
+          "description": "Oversees network management, device security, and all technical operations for Diversity & Inclusion."
+        },
+        {
+          "name": "Lead Event Coordinator",
+          "description": "Organizes workshops, training sessions, and campus-wide diversity events."
+        }
+      ]
+    },
+    {
+      "id": 24102,
+      "name": "Lori Valdez",
+      "roles": [
+        {
+          "name": "Student Advocate",
+          "description": "Represents student concerns related to diversity at university forums."
+        }
+      ]
+    },
+    {
+      "id": 24103,
+      "name": "Kelsey Andrews",
+      "roles": [
+        {
+          "name": "Community Outreach Assistant",
+          "description": "Helps with outreach initiatives and supports mentoring programs."
+        }
+      ]
+    },
+    {
+      "id": 24104,
+      "name": "Miriam Vasquez",
+      "roles": [
+        {
+          "name": "Incident Response Lead",
+          "description": "Receives and manages confidential reports of campus discrimination."
+        }
+      ]
+    },
+    {
+      "id": 24105,
+      "name": "Nia Marquez",
+      "roles": [
+        {
+          "name": "Workshop Facilitator",
+          "description": "Runs in-person and virtual training sessions on diversity and inclusion."
+        }
+      ]
+    },
+    {
+      "id": 24106,
+      "name": "Sadie Payne",
+      "roles": [
+        {
+          "name": "Accessibility Technician",
+          "description": "Ensures physical spaces and technologies meet accessibility standards."
+        }
+      ]
+    },
+    {
+      "id": 24107,
+      "name": "Jeff Romero",
+      "roles": [
+        {
+          "name": "Program Evaluation Specialist",
+          "description": "Evaluates effectiveness of inclusion programs and collects user feedback."
+        }
+      ]
+    },
+    {
+      "id": 24108,
+      "name": "Evelyn Matthews",
+      "roles": [
+        {
+          "name": "Communications Director",
+          "description": "Manages diversity blog platform and promotes campus-wide initiatives."
+        }
+      ]
+    },
+    {
+      "id": 24109,
+      "name": "Tracy Bailey",
+      "roles": [
+        {
+          "name": "Language Access Coordinator",
+          "description": "Oversees translation and language accessibility services for all events."
+        }
+      ]
+    },
+    {
+      "id": 24110,
+      "name": "Eric Guerrero",
+      "roles": [
+        {
+          "name": "Peer Mentor",
+          "description": "Supports new students and hosts weekly inclusion meetups."
+        }
+      ]
+    },
+    {
+      "id": 24111,
+      "name": "Raymond Robinson",
+      "roles": [
+        {
+          "name": "Event Accessibility Manager",
+          "description": "Ensures all events have assistive technology and accommodations."
+        }
+      ]
+    },
+    {
+      "id": 24112,
+      "name": "Molly Salazar",
+      "roles": [
+        {
+          "name": "Pronoun Advocate",
+          "description": "Maintains and advocates for correct use of pronouns across campus."
+        }
+      ]
+    },
+    {
+      "id": 24113,
+      "name": "Oscar Sullivan",
+      "roles": [
+        {
+          "name": "Allyship Program Leader",
+          "description": "Coordinates the university's ally training program."
+        }
+      ]
+    },
+    {
+      "id": 24114,
+      "name": "Juliana Reyes",
+      "roles": [
+        {
+          "name": "Education Technologist",
+          "description": "Manages the digital infrastructure for training modules and resources."
+        }
+      ]
+    },
+    {
+      "id": 24115,
+      "name": "Farrah Hall",
+      "roles": [
+        {
+          "name": "Neurodiversity Resource Coordinator",
+          "description": "Supports initiatives and provides resources for neurodiverse individuals."
+        }
+      ]
+    },
+    {
+      "id": 24116,
+      "name": "Paula Duran",
+      "roles": [
+        {
+          "name": "Diversity Data Analyst",
+          "description": "Analyzes and presents data related to diversity metrics for campus leadership."
+        }
+      ]
+    },
+    {
+      "id": 24117,
+      "name": "Jennifer Rivera",
+      "roles": [
+        {
+          "name": "Captioning Specialist",
+          "description": "Leads deployment of real-time captioning and transcription services."
+        }
+      ]
+    },
+    {
+      "id": 24118,
+      "name": "Ella Holland",
+      "roles": [
+        {
+          "name": "Student Liaison",
+          "description": "Acts as the primary contact for student input on inclusion policies."
+        }
+      ]
+    },
+    {
+      "id": 24119,
+      "name": "Erik Gonzales",
+      "roles": [
+        {
+          "name": "Diversity Data Visualization Lead",
+          "description": "Designs interactive dashboards to make diversity data accessible and actionable."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,475 @@
+{
+  "subnet": {
+    "name": "Innovation Hub",
+    "description": "This subnet supports entrepreneurship and innovation initiatives, offering access to incubators, mentorship programs, and collaboration tools.",
+    "administrated_by": "Judith Caldwell",
+    "devices": [
+      {
+        "id": 18300,
+        "ip": "10.0.28.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 18200,
+            "name": "Prototype Simulation Interface",
+            "description": "Software platform for simulating hardware/startup product prototypes.",
+            "protocol": "tcp",
+            "port": 5120
+          }
+        ],
+        "domains": [],
+        "owner": "Irvin Dunn"
+      },
+      {
+        "id": 18301,
+        "ip": "10.0.28.11",
+        "type": "Server",
+        "services": [
+          {
+            "id": 18201,
+            "name": "Startup Resource Portal",
+            "description": "Web portal hosting resources and roadmaps for student startups.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "resource.innovation.university.com"
+        ],
+        "owner": "Judith Caldwell"
+      },
+      {
+        "id": 18302,
+        "ip": "10.0.28.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Nina Harvey"
+      },
+      {
+        "id": 18303,
+        "ip": "10.0.28.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jill Hart"
+      },
+      {
+        "id": 18304,
+        "ip": "10.0.28.14",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 18202,
+            "name": "Conference Room Sensor",
+            "description": "Monitors and manages room availability for innovation workshops.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Laurence Powell"
+      },
+      {
+        "id": 18305,
+        "ip": "10.0.28.15",
+        "type": "PC",
+        "services": [
+          {
+            "id": 18203,
+            "name": "Mentor Scheduling Service",
+            "description": "Backend service for booking mentorship slots.",
+            "protocol": "http",
+            "port": 8080
+          }
+        ],
+        "domains": [],
+        "owner": "Fiona Parks"
+      },
+      {
+        "id": 18306,
+        "ip": "10.0.28.16",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 18204,
+            "name": "3D Printer Controller",
+            "description": "IoT device managing the makerspace's 3D printer queue.",
+            "protocol": "tcp",
+            "port": 9100
+          }
+        ],
+        "domains": [],
+        "owner": "Karla Obrien"
+      },
+      {
+        "id": 18307,
+        "ip": "10.0.28.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lesley Morris"
+      },
+      {
+        "id": 18308,
+        "ip": "10.0.28.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Paula Oliver"
+      },
+      {
+        "id": 18309,
+        "ip": "10.0.28.19",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 18205,
+            "name": "Idea Wall Display Control",
+            "description": "Controls the shared innovation idea digital wall.",
+            "protocol": "websocket",
+            "port": 9001
+          }
+        ],
+        "domains": [],
+        "owner": "Winston Griffin"
+      },
+      {
+        "id": 18310,
+        "ip": "10.0.28.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lucy Gray"
+      },
+      {
+        "id": 18311,
+        "ip": "10.0.28.21",
+        "type": "PC",
+        "services": [
+          {
+            "id": 18206,
+            "name": "Hackathon Event Manager",
+            "description": "Service for organizing university hackathon events.",
+            "protocol": "http",
+            "port": 8888
+          }
+        ],
+        "domains": [],
+        "owner": "Graham Murray"
+      },
+      {
+        "id": 18312,
+        "ip": "10.0.28.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Greg Leonard"
+      },
+      {
+        "id": 18313,
+        "ip": "10.0.28.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Joey Murray"
+      },
+      {
+        "id": 18314,
+        "ip": "10.0.28.24",
+        "type": "Server",
+        "services": [
+          {
+            "id": 18207,
+            "name": "Innovation Fileshare",
+            "description": "Fileshare service for beta-testing and collaboration.",
+            "protocol": "smb",
+            "port": 445
+          }
+        ],
+        "domains": [
+          "files.innovation.university.com"
+        ],
+        "owner": "Martin Alvarez"
+      },
+      {
+        "id": 18315,
+        "ip": "10.0.28.25",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 18208,
+            "name": "Smart Door Access",
+            "description": "Grants access to the Innovation Hub using NFC badges.",
+            "protocol": "http",
+            "port": 8081
+          }
+        ],
+        "domains": [],
+        "owner": "Jason Nguyen"
+      },
+      {
+        "id": 18316,
+        "ip": "10.0.28.26",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Nydia Olson"
+      },
+      {
+        "id": 18317,
+        "ip": "10.0.28.27",
+        "type": "Server",
+        "services": [
+          {
+            "id": 18209,
+            "name": "Collaboration Suite",
+            "description": "Video conferencing and team work platform.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "collabhub.university.com"
+        ],
+        "owner": "Quincy Burke"
+      },
+      {
+        "id": 18318,
+        "ip": "10.0.28.28",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 18210,
+            "name": "Startup Display Kiosk",
+            "description": "Showcases featured startups in the hub entrance.",
+            "protocol": "http",
+            "port": 9090
+          }
+        ],
+        "domains": [],
+        "owner": "Juliet Rhodes"
+      },
+      {
+        "id": 18319,
+        "ip": "10.0.28.29",
+        "type": "PC",
+        "services": [
+          {
+            "id": 18211,
+            "name": "Business Plan Analyzer",
+            "description": "App for automated feedback on business plan drafts.",
+            "protocol": "tcp",
+            "port": 9191
+          }
+        ],
+        "domains": [],
+        "owner": "Dominic Mcdonald"
+      }
+    ],
+    "network_prefix": "10.0.28.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 18100,
+      "name": "Irvin Dunn",
+      "roles": [
+        {
+          "name": "Prototype Engineer",
+          "description": "Designs and simulates hardware prototypes for startups in the Hub."
+        }
+      ]
+    },
+    {
+      "id": 18101,
+      "name": "Judith Caldwell",
+      "roles": [
+        {
+          "name": "Innovation Hub Systems Administrator",
+          "description": "Oversees the IT infrastructure and platform resources of the Innovation Hub."
+        }
+      ]
+    },
+    {
+      "id": 18102,
+      "name": "Nina Harvey",
+      "roles": [
+        {
+          "name": "Entrepreneur-in-Residence",
+          "description": "Supports and mentors student startups throughout their incubation period."
+        }
+      ]
+    },
+    {
+      "id": 18103,
+      "name": "Jill Hart",
+      "roles": [
+        {
+          "name": "Startup Co-Founder",
+          "description": "Leads a student-founded business currently incubated at the Hub."
+        }
+      ]
+    },
+    {
+      "id": 18104,
+      "name": "Laurence Powell",
+      "roles": [
+        {
+          "name": "Facility Automation Specialist",
+          "description": "Manages and programs smart systems in the Hub's meeting spaces."
+        }
+      ]
+    },
+    {
+      "id": 18105,
+      "name": "Fiona Parks",
+      "roles": [
+        {
+          "name": "Mentorship Coordinator",
+          "description": "Organizes and schedules mentorship programs for innovators."
+        }
+      ]
+    },
+    {
+      "id": 18106,
+      "name": "Karla Obrien",
+      "roles": [
+        {
+          "name": "Makerspace Manager",
+          "description": "Supervises the operation and maintenance of makerspace equipment."
+        }
+      ]
+    },
+    {
+      "id": 18107,
+      "name": "Lesley Morris",
+      "roles": [
+        {
+          "name": "Startup Accelerator Participant",
+          "description": "Part of a cohort receiving mentorship and funding opportunities."
+        }
+      ]
+    },
+    {
+      "id": 18108,
+      "name": "Paula Oliver",
+      "roles": [
+        {
+          "name": "Event Organizer",
+          "description": "Plans and manages hackathons, demo days, and network events."
+        }
+      ]
+    },
+    {
+      "id": 18109,
+      "name": "Winston Griffin",
+      "roles": [
+        {
+          "name": "Digital Communication Officer",
+          "description": "Maintains digital signage and interactive displays for ideas."
+        }
+      ]
+    },
+    {
+      "id": 18110,
+      "name": "Lucy Gray",
+      "roles": [
+        {
+          "name": "Innovation Scholar",
+          "description": "Researches new techniques and concepts in entrepreneurship."
+        }
+      ]
+    },
+    {
+      "id": 18111,
+      "name": "Graham Murray",
+      "roles": [
+        {
+          "name": "Hackathon Lead",
+          "description": "Responsible for hackathon event ideation and management."
+        }
+      ]
+    },
+    {
+      "id": 18112,
+      "name": "Greg Leonard",
+      "roles": [
+        {
+          "name": "Finance Mentor",
+          "description": "Provides financial literacy sessions and business plan advice."
+        }
+      ]
+    },
+    {
+      "id": 18113,
+      "name": "Joey Murray",
+      "roles": [
+        {
+          "name": "Startup Intern",
+          "description": "Assists multiple startups with daily operations and research."
+        }
+      ]
+    },
+    {
+      "id": 18114,
+      "name": "Martin Alvarez",
+      "roles": [
+        {
+          "name": "Collaboration Platform Admin",
+          "description": "Ensures smooth functioning of collaboration and file sharing services."
+        }
+      ]
+    },
+    {
+      "id": 18115,
+      "name": "Jason Nguyen",
+      "roles": [
+        {
+          "name": "Physical Security Specialist",
+          "description": "Implements smart access and security systems for the hub."
+        }
+      ]
+    },
+    {
+      "id": 18116,
+      "name": "Nydia Olson",
+      "roles": [
+        {
+          "name": "Research Entrepreneur",
+          "description": "Explores novel business models and interdisciplinary projects."
+        }
+      ]
+    },
+    {
+      "id": 18117,
+      "name": "Quincy Burke",
+      "roles": [
+        {
+          "name": "Collaboration Suite Developer",
+          "description": "Develops tools to foster communication and teaming among innovators."
+        }
+      ]
+    },
+    {
+      "id": 18118,
+      "name": "Juliet Rhodes",
+      "roles": [
+        {
+          "name": "Tech Showroom Curator",
+          "description": "Manages digital and physical showcases of student innovations."
+        }
+      ]
+    },
+    {
+      "id": 18119,
+      "name": "Dominic Mcdonald",
+      "roles": [
+        {
+          "name": "Business Analysis Mentor",
+          "description": "Guides teams in evaluating and improving their business strategies."
+        }
+      ]
+    }
+  ]
+}

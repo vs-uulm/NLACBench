@@ -1,0 +1,493 @@
+{
+  "subnet": {
+    "name": "Quantum Computing Lab",
+    "description": "This subnet supports the university's quantum computing research, providing access to quantum simulation software, high-performance computing resources, and collaboration platforms.",
+    "administrated_by": "Peter Yang",
+    "devices": [
+      {
+        "id": 43300,
+        "ip": "10.0.53.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 43200,
+            "name": "Quantum Development Environment",
+            "description": "A local IDE set up for quantum algorithm development and simulation.",
+            "protocol": "tcp",
+            "port": 7070
+          }
+        ],
+        "domains": [],
+        "owner": "June Navarro"
+      },
+      {
+        "id": 43301,
+        "ip": "10.0.53.11",
+        "type": "Server",
+        "services": [
+          {
+            "id": 43201,
+            "name": "Quantum Simulation Cluster Manager",
+            "description": "Handles scheduling and management of quantum circuit simulations across the cluster.",
+            "protocol": "tcp",
+            "port": 9001
+          }
+        ],
+        "domains": [
+          "cluster.quantumlab.university.edu"
+        ],
+        "owner": "Peter Yang"
+      },
+      {
+        "id": 43302,
+        "ip": "10.0.53.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ashley Weaver"
+      },
+      {
+        "id": 43303,
+        "ip": "10.0.53.13",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 43202,
+            "name": "Quantum Temperature Logger",
+            "description": "Collects and logs temperature of the quantum processing hardware in real time.",
+            "protocol": "udp",
+            "port": 5555
+          }
+        ],
+        "domains": [],
+        "owner": "Enid Watkins"
+      },
+      {
+        "id": 43304,
+        "ip": "10.0.53.14",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Wesley Ruiz"
+      },
+      {
+        "id": 43305,
+        "ip": "10.0.53.15",
+        "type": "Server",
+        "services": [
+          {
+            "id": 43203,
+            "name": "QSimCloud Interface",
+            "description": "Web interface for access to quantum hardware and simulators.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "qsim.quantumlab.university.edu"
+        ],
+        "owner": "Yasmine Miles"
+      },
+      {
+        "id": 43306,
+        "ip": "10.0.53.16",
+        "type": "PC",
+        "services": [
+          {
+            "id": 43204,
+            "name": "Remote Visualization",
+            "description": "Provides graphical visualization of quantum circuit outputs.",
+            "protocol": "tcp",
+            "port": 6060
+          }
+        ],
+        "domains": [],
+        "owner": "Kurt Watkins"
+      },
+      {
+        "id": 43307,
+        "ip": "10.0.53.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ezekiel Carrillo"
+      },
+      {
+        "id": 43308,
+        "ip": "10.0.53.18",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 43205,
+            "name": "Quantum Error Logger",
+            "description": "Monitors quantum error correction statistics on experimental hardware.",
+            "protocol": "udp",
+            "port": 5566
+          }
+        ],
+        "domains": [],
+        "owner": "Harrison Larson"
+      },
+      {
+        "id": 43309,
+        "ip": "10.0.53.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Homer Hunter"
+      },
+      {
+        "id": 43310,
+        "ip": "10.0.53.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lily Jenkins"
+      },
+      {
+        "id": 43311,
+        "ip": "10.0.53.21",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Nolan Johnson"
+      },
+      {
+        "id": 43312,
+        "ip": "10.0.53.22",
+        "type": "PC",
+        "services": [
+          {
+            "id": 43206,
+            "name": "Quantum Paper Preprint Service",
+            "description": "Internal preprint archive for lab publications and drafts.",
+            "protocol": "http",
+            "port": 8081
+          }
+        ],
+        "domains": [
+          "preprints.quantumlab.university.edu"
+        ],
+        "owner": "Rochelle George"
+      },
+      {
+        "id": 43313,
+        "ip": "10.0.53.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Esther Kelly"
+      },
+      {
+        "id": 43314,
+        "ip": "10.0.53.24",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Natalie Cruz"
+      },
+      {
+        "id": 43315,
+        "ip": "10.0.53.25",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 43207,
+            "name": "Cryo-system Controller",
+            "description": "Manages cryogenic systems for maintaining ultra-low temperature for experiments.",
+            "protocol": "tcp",
+            "port": 8787
+          }
+        ],
+        "domains": [],
+        "owner": "Nathan Andrews"
+      },
+      {
+        "id": 43316,
+        "ip": "10.0.53.26",
+        "type": "PC",
+        "services": [
+          {
+            "id": 43208,
+            "name": "SSH",
+            "description": "Secure shell for remote collaborative development.",
+            "protocol": "ssh",
+            "port": 22
+          }
+        ],
+        "domains": [],
+        "owner": "Peter Valdez"
+      },
+      {
+        "id": 43317,
+        "ip": "10.0.53.27",
+        "type": "Server",
+        "services": [
+          {
+            "id": 43209,
+            "name": "Quantum Lab Fileshare",
+            "description": "Central network storage for quantum computing datasets and results.",
+            "protocol": "nfs",
+            "port": 2049
+          }
+        ],
+        "domains": [
+          "files.quantumlab.university.edu"
+        ],
+        "owner": "Duncan Fields"
+      },
+      {
+        "id": 43318,
+        "ip": "10.0.53.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Dwayne Palmer"
+      },
+      {
+        "id": 43319,
+        "ip": "10.0.53.29",
+        "type": "Server",
+        "services": [
+          {
+            "id": 43210,
+            "name": "Quantum Collaboration Suite",
+            "description": "Internal chat and conferencing platform for lab members.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "collab.quantumlab.university.edu"
+        ],
+        "owner": "Lawrence Hicks"
+      },
+      {
+        "id": 43320,
+        "ip": "10.0.53.30",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Stanley Cunningham"
+      }
+    ],
+    "network_prefix": "10.0.53.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 43100,
+      "name": "June Navarro",
+      "roles": [
+        {
+          "name": "Quantum Computing Postdoc",
+          "description": "Leads the quantum algorithm verification team; responsible for testing new algorithms in simulation."
+        }
+      ]
+    },
+    {
+      "id": 43101,
+      "name": "Peter Yang",
+      "roles": [
+        {
+          "name": "Lab IT Administrator",
+          "description": "Administers the quantum computing subnet, maintains servers and ensures secure access."
+        },
+        {
+          "name": "Research Computing Support",
+          "description": "Provides technical support for all users accessing quantum simulations and HPC resources."
+        }
+      ]
+    },
+    {
+      "id": 43102,
+      "name": "Ashley Weaver",
+      "roles": [
+        {
+          "name": "Quantum Software Engineer",
+          "description": "Develops and maintains quantum circuit software for the research lab."
+        }
+      ]
+    },
+    {
+      "id": 43103,
+      "name": "Enid Watkins",
+      "roles": [
+        {
+          "name": "Lab Technician: Hardware Monitoring",
+          "description": "Maintains IoT hardware for physical experiment monitoring in the quantum lab."
+        }
+      ]
+    },
+    {
+      "id": 43104,
+      "name": "Wesley Ruiz",
+      "roles": [
+        {
+          "name": "Graduate Researcher",
+          "description": "Conducts simulation-based quantum information research, focusing on new error correction protocols."
+        }
+      ]
+    },
+    {
+      "id": 43105,
+      "name": "Yasmine Miles",
+      "roles": [
+        {
+          "name": "Quantum Systems Engineer",
+          "description": "Develops and manages the web interface to quantum hardware and simulators."
+        }
+      ]
+    },
+    {
+      "id": 43106,
+      "name": "Kurt Watkins",
+      "roles": [
+        {
+          "name": "Visualization Specialist",
+          "description": "Responsible for analytic and graphical outputs of quantum simulations and experiments."
+        }
+      ]
+    },
+    {
+      "id": 43107,
+      "name": "Ezekiel Carrillo",
+      "roles": [
+        {
+          "name": "Junior Quantum Researcher",
+          "description": "Assists with coding and running experiments on the quantum cluster."
+        }
+      ]
+    },
+    {
+      "id": 43108,
+      "name": "Harrison Larson",
+      "roles": [
+        {
+          "name": "Experimental Physicist",
+          "description": "Oversees monitoring systems for physical quantum hardware error rates."
+        }
+      ]
+    },
+    {
+      "id": 43109,
+      "name": "Homer Hunter",
+      "roles": [
+        {
+          "name": "Quantum Hardware Engineer",
+          "description": "Builds, maintains, and troubleshoots physical quantum computing devices."
+        }
+      ]
+    },
+    {
+      "id": 43110,
+      "name": "Lily Jenkins",
+      "roles": [
+        {
+          "name": "Senior Graduate Student",
+          "description": "Leads student teams on quantum circuit benchmarking and data analysis."
+        }
+      ]
+    },
+    {
+      "id": 43111,
+      "name": "Nolan Johnson",
+      "roles": [
+        {
+          "name": "Visiting Researcher",
+          "description": "Collaborates on quantum algorithms and applies tools from the quantum computing lab to external research."
+        }
+      ]
+    },
+    {
+      "id": 43112,
+      "name": "Rochelle George",
+      "roles": [
+        {
+          "name": "Scientific Publication Coordinator",
+          "description": "Manages publication workflow for the laboratory\u2019s preprint archive."
+        }
+      ]
+    },
+    {
+      "id": 43113,
+      "name": "Esther Kelly",
+      "roles": [
+        {
+          "name": "Data Analyst",
+          "description": "Visualizes and interprets results from quantum simulations for research reports."
+        }
+      ]
+    },
+    {
+      "id": 43114,
+      "name": "Natalie Cruz",
+      "roles": [
+        {
+          "name": "Outreach & Education Officer",
+          "description": "Develops training materials and educational initiatives for students and external visitors."
+        }
+      ]
+    },
+    {
+      "id": 43115,
+      "name": "Nathan Andrews",
+      "roles": [
+        {
+          "name": "Cryogenics Specialist",
+          "description": "Operates and maintains cryogenic equipment essential for quantum computing experiments."
+        }
+      ]
+    },
+    {
+      "id": 43116,
+      "name": "Peter Valdez",
+      "roles": [
+        {
+          "name": "Systems Security Analyst",
+          "description": "Ensures secure remote access and audits network security for the lab infrastructure."
+        }
+      ]
+    },
+    {
+      "id": 43117,
+      "name": "Duncan Fields",
+      "roles": [
+        {
+          "name": "Storage and Data Manager",
+          "description": "Maintains central file servers for safe and reliable collaborative research data storage."
+        }
+      ]
+    },
+    {
+      "id": 43118,
+      "name": "Dwayne Palmer",
+      "roles": [
+        {
+          "name": "Quantum Theory Student",
+          "description": "Runs student-directed projects on theoretical quantum computing."
+        }
+      ]
+    },
+    {
+      "id": 43119,
+      "name": "Lawrence Hicks",
+      "roles": [
+        {
+          "name": "Lab Collaboration Coordinator",
+          "description": "Supervises the internal communication and collaboration platform for lab members."
+        }
+      ]
+    },
+    {
+      "id": 43120,
+      "name": "Stanley Cunningham",
+      "roles": [
+        {
+          "name": "Senior Quantum Postdoc",
+          "description": "Mentors graduate students and organizes collaborative research activities."
+        }
+      ]
+    }
+  ]
+}

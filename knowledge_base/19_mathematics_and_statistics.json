@@ -1,0 +1,497 @@
+{
+  "subnet": {
+    "name": "Mathematics and Statistics",
+    "description": "This subnet supports mathematics and statistics departments, providing access to specialized software, collaborative tools, and research resources.",
+    "administrated_by": "Cassandra Yang",
+    "devices": [
+      {
+        "id": 19300,
+        "ip": "10.0.29.4",
+        "type": "PC",
+        "services": [
+          {
+            "id": 19200,
+            "name": "SageMath Notebook",
+            "description": "Web-accessible interface for mathematical computation and visualization.",
+            "protocol": "https",
+            "port": 8888
+          }
+        ],
+        "domains": [
+          "sage.kyle.mathstats.university.edu"
+        ],
+        "owner": "Kyle Russell"
+      },
+      {
+        "id": 19301,
+        "ip": "10.0.29.5",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ernest Montgomery"
+      },
+      {
+        "id": 19302,
+        "ip": "10.0.29.6",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Whitney Molina"
+      },
+      {
+        "id": 19303,
+        "ip": "10.0.29.7",
+        "type": "PC",
+        "services": [
+          {
+            "id": 19201,
+            "name": "RStudio Server",
+            "description": "Remote IDE for statistics and data analysis using R.",
+            "protocol": "https",
+            "port": 8787
+          }
+        ],
+        "domains": [
+          "rserver.faith.mathstats.university.edu"
+        ],
+        "owner": "Faith Newman"
+      },
+      {
+        "id": 19304,
+        "ip": "10.0.29.8",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Gus Alexander"
+      },
+      {
+        "id": 19305,
+        "ip": "10.0.29.9",
+        "type": "Server",
+        "services": [
+          {
+            "id": 19202,
+            "name": "Mathematics File Server",
+            "description": "Centralized file storage for research papers and data sets.",
+            "protocol": "smb",
+            "port": 445
+          }
+        ],
+        "domains": [
+          "files.mathstats.university.edu"
+        ],
+        "owner": "Cassandra Yang"
+      },
+      {
+        "id": 19306,
+        "ip": "10.0.29.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 19203,
+            "name": "Jupyter Lab",
+            "description": "Interactive notebook for collaborative research.",
+            "protocol": "https",
+            "port": 8889
+          }
+        ],
+        "domains": [
+          "notebooks.flora.mathstats.university.edu"
+        ],
+        "owner": "Flora White"
+      },
+      {
+        "id": 19307,
+        "ip": "10.0.29.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Fred Kelley"
+      },
+      {
+        "id": 19308,
+        "ip": "10.0.29.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lee Snyder"
+      },
+      {
+        "id": 19309,
+        "ip": "10.0.29.13",
+        "type": "PC",
+        "services": [
+          {
+            "id": 19204,
+            "name": "Matplotlib Visualization Service",
+            "description": "Web service for exploring visualizations with Matplotlib.",
+            "protocol": "https",
+            "port": 8900
+          }
+        ],
+        "domains": [
+          "viz.drew.mathstats.university.edu"
+        ],
+        "owner": "Drew Brown"
+      },
+      {
+        "id": 19310,
+        "ip": "10.0.29.14",
+        "type": "Server",
+        "services": [
+          {
+            "id": 19205,
+            "name": "LaTeX Compilation Server",
+            "description": "Automated LaTeX report compilation service.",
+            "protocol": "http",
+            "port": 8081
+          }
+        ],
+        "domains": [
+          "latex.mathstats.university.edu"
+        ],
+        "owner": "Keith Gilbert"
+      },
+      {
+        "id": 19311,
+        "ip": "10.0.29.15",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 19206,
+            "name": "Math Department Digital Signage",
+            "description": "Displays schedules and seminar announcements.",
+            "protocol": "http",
+            "port": 80
+          }
+        ],
+        "domains": [
+          "signage.mathstats.university.edu"
+        ],
+        "owner": "Kerry Rhodes"
+      },
+      {
+        "id": 19312,
+        "ip": "10.0.29.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Susan Lewis"
+      },
+      {
+        "id": 19313,
+        "ip": "10.0.29.17",
+        "type": "PC",
+        "services": [
+          {
+            "id": 19207,
+            "name": "GeoGebra Server",
+            "description": "Provides dynamic geometry and calculus tools for classes.",
+            "protocol": "https",
+            "port": 8050
+          }
+        ],
+        "domains": [
+          "geogebra.neil.mathstats.university.edu"
+        ],
+        "owner": "Neil Ray"
+      },
+      {
+        "id": 19314,
+        "ip": "10.0.29.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jean Reynolds"
+      },
+      {
+        "id": 19315,
+        "ip": "10.0.29.19",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 19208,
+            "name": "Classroom Occupancy Sensor",
+            "description": "IoT sensor tracking classroom utilization statistics.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Ivan Hanson"
+      },
+      {
+        "id": 19316,
+        "ip": "10.0.29.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ursula Wheeler"
+      },
+      {
+        "id": 19317,
+        "ip": "10.0.29.21",
+        "type": "Server",
+        "services": [
+          {
+            "id": 19209,
+            "name": "Statistics Compute Node",
+            "description": "High-powered server for running statistical simulations and heavy data analysis.",
+            "protocol": "ssh",
+            "port": 22
+          }
+        ],
+        "domains": [
+          "compute.emanuel.mathstats.university.edu"
+        ],
+        "owner": "Emanuel Schwartz"
+      },
+      {
+        "id": 19318,
+        "ip": "10.0.29.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Gregg Austin"
+      },
+      {
+        "id": 19319,
+        "ip": "10.0.29.23",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 19210,
+            "name": "Mathematical Puzzles Kiosk",
+            "description": "Interactive touchscreen in lobby for engaging mathematical puzzles.",
+            "protocol": "http",
+            "port": 8000
+          }
+        ],
+        "domains": [
+          "kiosk.mathstats.university.edu"
+        ],
+        "owner": "Spencer Patterson"
+      }
+    ],
+    "network_prefix": "10.0.29.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 19100,
+      "name": "Kyle Russell",
+      "roles": [
+        {
+          "name": "Applied Mathematics Researcher",
+          "description": "Focuses on mathematical modeling and computational simulation."
+        },
+        {
+          "name": "SageMath Power User",
+          "description": "Develops advanced SageMath notebooks for research projects."
+        }
+      ]
+    },
+    {
+      "id": 19101,
+      "name": "Ernest Montgomery",
+      "roles": [
+        {
+          "name": "Mathematics PhD Student",
+          "description": "Performs research in algebraic structures."
+        }
+      ]
+    },
+    {
+      "id": 19102,
+      "name": "Whitney Molina",
+      "roles": [
+        {
+          "name": "Statistics Instructor",
+          "description": "Teaches introductory and advanced statistics courses."
+        }
+      ]
+    },
+    {
+      "id": 19103,
+      "name": "Faith Newman",
+      "roles": [
+        {
+          "name": "Statistical Data Analyst",
+          "description": "Leads the analysis of large data sets for the department."
+        },
+        {
+          "name": "RStudio Lead Maintainer",
+          "description": "Maintains the RStudio Server for student and staff use."
+        }
+      ]
+    },
+    {
+      "id": 19104,
+      "name": "Gus Alexander",
+      "roles": [
+        {
+          "name": "Mathematics Undergraduate Student",
+          "description": "Involved in problem-solving workshops and competitions."
+        }
+      ]
+    },
+    {
+      "id": 19105,
+      "name": "Cassandra Yang",
+      "roles": [
+        {
+          "name": "Department IT Administrator",
+          "description": "Manages network infrastructure and device security."
+        },
+        {
+          "name": "Research Data Archivist",
+          "description": "Oversees centralized file server."
+        }
+      ]
+    },
+    {
+      "id": 19106,
+      "name": "Flora White",
+      "roles": [
+        {
+          "name": "Mathematical Computing Specialist",
+          "description": "Develops and manages collaborative Jupyter Lab instances."
+        }
+      ]
+    },
+    {
+      "id": 19107,
+      "name": "Fred Kelley",
+      "roles": [
+        {
+          "name": "Assistant Statistician",
+          "description": "Supports faculty with statistical data computations."
+        }
+      ]
+    },
+    {
+      "id": 19108,
+      "name": "Lee Snyder",
+      "roles": [
+        {
+          "name": "Combinatorics Researcher",
+          "description": "Investigates graph theory and discrete math topics."
+        }
+      ]
+    },
+    {
+      "id": 19109,
+      "name": "Drew Brown",
+      "roles": [
+        {
+          "name": "Visualization Specialist",
+          "description": "Creates mathematical visualizations for lectures."
+        }
+      ]
+    },
+    {
+      "id": 19110,
+      "name": "Keith Gilbert",
+      "roles": [
+        {
+          "name": "LaTeX System Administrator",
+          "description": "Runs the LaTeX compilation server for research papers."
+        },
+        {
+          "name": "Department Lecturer",
+          "description": "Presents advanced topics in theoretical mathematics."
+        }
+      ]
+    },
+    {
+      "id": 19111,
+      "name": "Kerry Rhodes",
+      "roles": [
+        {
+          "name": "Communications Coordinator",
+          "description": "Manages the digital signage and event announcements."
+        }
+      ]
+    },
+    {
+      "id": 19112,
+      "name": "Susan Lewis",
+      "roles": [
+        {
+          "name": "Graduate Student",
+          "description": "Assists in research groups in both mathematics and statistics."
+        }
+      ]
+    },
+    {
+      "id": 19113,
+      "name": "Neil Ray",
+      "roles": [
+        {
+          "name": "Educational Technology Lead",
+          "description": "Operates the GeoGebra server for dynamic math education."
+        }
+      ]
+    },
+    {
+      "id": 19114,
+      "name": "Jean Reynolds",
+      "roles": [
+        {
+          "name": "Probability Theory Professor",
+          "description": "Lectures on stochastic processes and their applications."
+        }
+      ]
+    },
+    {
+      "id": 19115,
+      "name": "Ivan Hanson",
+      "roles": [
+        {
+          "name": "IoT Integration Specialist",
+          "description": "Manages deployment of IoT devices for departmental analytics."
+        }
+      ]
+    },
+    {
+      "id": 19116,
+      "name": "Ursula Wheeler",
+      "roles": [
+        {
+          "name": "Mathematical Modelling Researcher",
+          "description": "Works on cross-disciplinary mathematical models."
+        }
+      ]
+    },
+    {
+      "id": 19117,
+      "name": "Emanuel Schwartz",
+      "roles": [
+        {
+          "name": "High Performance Computing Specialist",
+          "description": "Operates and optimizes the statistics compute node."
+        }
+      ]
+    },
+    {
+      "id": 19118,
+      "name": "Gregg Austin",
+      "roles": [
+        {
+          "name": "Postdoctoral Fellow",
+          "description": "Assists with departmental research and project development."
+        }
+      ]
+    },
+    {
+      "id": 19119,
+      "name": "Spencer Patterson",
+      "roles": [
+        {
+          "name": "Outreach Coordinator",
+          "description": "Organizes mathematical engagement through lobby kiosk puzzles."
+        }
+      ]
+    }
+  ]
+}

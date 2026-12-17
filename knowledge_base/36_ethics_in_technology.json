@@ -1,0 +1,529 @@
+{
+  "subnet": {
+    "name": "Ethics in Technology",
+    "description": "This subnet focuses on the ethical implications of technology, providing resources for research, discussion forums, and collaboration tools.",
+    "administrated_by": "Eva Long",
+    "devices": [
+      {
+        "id": 36300,
+        "ip": "10.0.46.4",
+        "type": "PC",
+        "services": [
+          {
+            "id": 36200,
+            "name": "Literature Review Tool",
+            "description": "Aggregates and annotates academic papers on technology ethics.",
+            "protocol": "tcp",
+            "port": 8081
+          }
+        ],
+        "domains": [],
+        "owner": "Douglas Herrera"
+      },
+      {
+        "id": 36301,
+        "ip": "10.0.46.5",
+        "type": "Server",
+        "services": [
+          {
+            "id": 36201,
+            "name": "Ethics Discussion Forum",
+            "description": "A web-based forum dedicated to student and faculty discussion about ethics in technology.",
+            "protocol": "http",
+            "port": 80
+          }
+        ],
+        "domains": [
+          "forum.ethics.university.edu"
+        ],
+        "owner": "Eva Long"
+      },
+      {
+        "id": 36302,
+        "ip": "10.0.46.6",
+        "type": "PC",
+        "services": [
+          {
+            "id": 36202,
+            "name": "Data Annotation Service",
+            "description": "Crowdsourced platform for annotating ethically sensitive datasets.",
+            "protocol": "tcp",
+            "port": 8090
+          }
+        ],
+        "domains": [],
+        "owner": "Leonardo Harrison"
+      },
+      {
+        "id": 36303,
+        "ip": "10.0.46.7",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 36203,
+            "name": "AI Bias Monitoring Sensor",
+            "description": "Monitors networked AI systems for signs of bias.",
+            "protocol": "udp",
+            "port": 41000
+          }
+        ],
+        "domains": [],
+        "owner": "Deborah Morgan"
+      },
+      {
+        "id": 36304,
+        "ip": "10.0.46.8",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Luis Warren"
+      },
+      {
+        "id": 36305,
+        "ip": "10.0.46.9",
+        "type": "PC",
+        "services": [
+          {
+            "id": 36204,
+            "name": "Digital Ethics Blog Platform",
+            "description": "Hosts collaborative blogs on current ethical issues in tech.",
+            "protocol": "http",
+            "port": 8082
+          }
+        ],
+        "domains": [
+          "blogs.ethics.university.edu"
+        ],
+        "owner": "Tristan Day"
+      },
+      {
+        "id": 36306,
+        "ip": "10.0.46.10",
+        "type": "Server",
+        "services": [
+          {
+            "id": 36205,
+            "name": "Course Material Repository",
+            "description": "Provides access to resources and reading materials for ethics courses.",
+            "protocol": "tcp",
+            "port": 3000
+          }
+        ],
+        "domains": [
+          "resources.ethics.university.edu"
+        ],
+        "owner": "Angela Miller"
+      },
+      {
+        "id": 36307,
+        "ip": "10.0.46.11",
+        "type": "PC",
+        "services": [
+          {
+            "id": 36206,
+            "name": "Video Conference Scheduler",
+            "description": "Schedules and hosts remote debates on technology ethics.",
+            "protocol": "tcp",
+            "port": 443
+          }
+        ],
+        "domains": [],
+        "owner": "Raymond Holland"
+      },
+      {
+        "id": 36308,
+        "ip": "10.0.46.12",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 36207,
+            "name": "Room Occupancy Sensor",
+            "description": "Monitors seminar rooms for occupancy for fair access and inclusivity.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Joanne Gutierrez"
+      },
+      {
+        "id": 36309,
+        "ip": "10.0.46.13",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Stephanie Wade"
+      },
+      {
+        "id": 36310,
+        "ip": "10.0.46.14",
+        "type": "Server",
+        "services": [
+          {
+            "id": 36208,
+            "name": "Ethics Survey Platform",
+            "description": "Collects survey responses about ethical challenges in technology.",
+            "protocol": "http",
+            "port": 8083
+          }
+        ],
+        "domains": [
+          "survey.ethics.university.edu"
+        ],
+        "owner": "Louise Curtis"
+      },
+      {
+        "id": 36311,
+        "ip": "10.0.46.15",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 36209,
+            "name": "Environmental Data Logger",
+            "description": "Monitors lab environmental conditions and data for ethical impact experiments.",
+            "protocol": "udp",
+            "port": 41001
+          }
+        ],
+        "domains": [],
+        "owner": "Fritz Aguilar"
+      },
+      {
+        "id": 36312,
+        "ip": "10.0.46.16",
+        "type": "PC",
+        "services": [
+          {
+            "id": 36210,
+            "name": "Academic Citation Tool",
+            "description": "Automates citation tracking for ethics research papers.",
+            "protocol": "tcp",
+            "port": 8092
+          }
+        ],
+        "domains": [],
+        "owner": "Ella Ramos"
+      },
+      {
+        "id": 36313,
+        "ip": "10.0.46.17",
+        "type": "PC",
+        "services": [
+          {
+            "id": 36211,
+            "name": "Remote Desktop",
+            "description": "Enables remote access to the ethics research environment.",
+            "protocol": "rdp",
+            "port": 3389
+          }
+        ],
+        "domains": [],
+        "owner": "Jay Bryant"
+      },
+      {
+        "id": 36314,
+        "ip": "10.0.46.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lorraine Carrillo"
+      },
+      {
+        "id": 36315,
+        "ip": "10.0.46.19",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 36212,
+            "name": "Interactive Ethics Polling Device",
+            "description": "Collects instant feedback during lectures about ethical dilemmas.",
+            "protocol": "http",
+            "port": 8084
+          }
+        ],
+        "domains": [],
+        "owner": "Bryan Schultz"
+      },
+      {
+        "id": 36316,
+        "ip": "10.0.46.20",
+        "type": "Server",
+        "services": [
+          {
+            "id": 36213,
+            "name": "Collaboration Tool",
+            "description": "Manages group projects and document sharing securely.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "collab.ethics.university.edu"
+        ],
+        "owner": "Hubert Butler"
+      },
+      {
+        "id": 36317,
+        "ip": "10.0.46.21",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Janice Johnston"
+      },
+      {
+        "id": 36318,
+        "ip": "10.0.46.22",
+        "type": "PC",
+        "services": [
+          {
+            "id": 36214,
+            "name": "Ethics Case Studies Viewer",
+            "description": "Hosts interactive case studies for in-class discussion.",
+            "protocol": "http",
+            "port": 8093
+          }
+        ],
+        "domains": [],
+        "owner": "Nellie Ferguson"
+      },
+      {
+        "id": 36319,
+        "ip": "10.0.46.23",
+        "type": "Server",
+        "services": [
+          {
+            "id": 36215,
+            "name": "Secure File Vault",
+            "description": "Safely stores confidential ethics research files.",
+            "protocol": "sftp",
+            "port": 22
+          }
+        ],
+        "domains": [
+          "files.ethics.university.edu"
+        ],
+        "owner": "Karen Ramos"
+      },
+      {
+        "id": 36320,
+        "ip": "10.0.46.24",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Angela Miller"
+      }
+    ],
+    "network_prefix": "10.0.46.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 36100,
+      "name": "Douglas Herrera",
+      "roles": [
+        {
+          "name": "Graduate Researcher",
+          "description": "Conducts studies on algorithmic transparency and maintains literature databases."
+        }
+      ]
+    },
+    {
+      "id": 36101,
+      "name": "Eva Long",
+      "roles": [
+        {
+          "name": "Network Administrator",
+          "description": "Oversees the subnet, manages user accounts, and ensures security compliance."
+        },
+        {
+          "name": "Ethics Forum Moderator",
+          "description": "Facilitates discussions and curates community-driven content."
+        }
+      ]
+    },
+    {
+      "id": 36102,
+      "name": "Leonardo Harrison",
+      "roles": [
+        {
+          "name": "Postdoctoral Fellow",
+          "description": "Leads data ethics research and annotates sensitive datasets."
+        }
+      ]
+    },
+    {
+      "id": 36103,
+      "name": "Deborah Morgan",
+      "roles": [
+        {
+          "name": "AI Ethics Lab Supervisor",
+          "description": "Responsible for monitoring AI systems for ethical compliance."
+        }
+      ]
+    },
+    {
+      "id": 36104,
+      "name": "Luis Warren",
+      "roles": [
+        {
+          "name": "Student Representative",
+          "description": "Acts as liaison between students and faculty on issues of ethics in technology."
+        }
+      ]
+    },
+    {
+      "id": 36105,
+      "name": "Tristan Day",
+      "roles": [
+        {
+          "name": "Digital Media Editor",
+          "description": "Publishes and edits blog posts on current events in technology ethics."
+        }
+      ]
+    },
+    {
+      "id": 36106,
+      "name": "Angela Miller",
+      "roles": [
+        {
+          "name": "Course Coordinator",
+          "description": "Maintains the repository for course materials and resources."
+        },
+        {
+          "name": "Collaborative Projects Assistant",
+          "description": "Supports students and faculty in collaborative coursework."
+        }
+      ]
+    },
+    {
+      "id": 36107,
+      "name": "Raymond Holland",
+      "roles": [
+        {
+          "name": "Debate Club Chair",
+          "description": "Organizes and moderates debate sessions on difficult ethical questions."
+        }
+      ]
+    },
+    {
+      "id": 36108,
+      "name": "Joanne Gutierrez",
+      "roles": [
+        {
+          "name": "Sustainability Officer",
+          "description": "Monitors resource usage and ensures equitable access."
+        }
+      ]
+    },
+    {
+      "id": 36109,
+      "name": "Stephanie Wade",
+      "roles": [
+        {
+          "name": "Undergraduate Student",
+          "description": "Participates in ethics classes and research projects."
+        }
+      ]
+    },
+    {
+      "id": 36110,
+      "name": "Louise Curtis",
+      "roles": [
+        {
+          "name": "Survey Manager",
+          "description": "Designs and distributes surveys on ethical issues."
+        }
+      ]
+    },
+    {
+      "id": 36111,
+      "name": "Fritz Aguilar",
+      "roles": [
+        {
+          "name": "Environmental Data Analyst",
+          "description": "Collects and interprets data from IoT devices used in ethics experiments."
+        }
+      ]
+    },
+    {
+      "id": 36112,
+      "name": "Ella Ramos",
+      "roles": [
+        {
+          "name": "Research Assistant",
+          "description": "Supports faculty with literature reviews and maintains citation tools."
+        }
+      ]
+    },
+    {
+      "id": 36113,
+      "name": "Jay Bryant",
+      "roles": [
+        {
+          "name": "Remote Learning Facilitator",
+          "description": "Assists with the setup and operation of remote ethics coursework."
+        }
+      ]
+    },
+    {
+      "id": 36114,
+      "name": "Lorraine Carrillo",
+      "roles": [
+        {
+          "name": "Seminar Leader",
+          "description": "Organizes ethics seminars and coordinates group discussions."
+        }
+      ]
+    },
+    {
+      "id": 36115,
+      "name": "Bryan Schultz",
+      "roles": [
+        {
+          "name": "Lecture Support Technician",
+          "description": "Supports use of interactive polling and live feedback in lectures."
+        }
+      ]
+    },
+    {
+      "id": 36116,
+      "name": "Hubert Butler",
+      "roles": [
+        {
+          "name": "Collaboration Platform Manager",
+          "description": "Administers platforms used for ethics group work and document sharing."
+        }
+      ]
+    },
+    {
+      "id": 36117,
+      "name": "Janice Johnston",
+      "roles": [
+        {
+          "name": "Administrative Assistant",
+          "description": "Handles documentation and schedules related to ethics in technology."
+        }
+      ]
+    },
+    {
+      "id": 36118,
+      "name": "Nellie Ferguson",
+      "roles": [
+        {
+          "name": "Case Study Curator",
+          "description": "Prepares ethics case studies for use in classes and workshops."
+        }
+      ]
+    },
+    {
+      "id": 36119,
+      "name": "Karen Ramos",
+      "roles": [
+        {
+          "name": "Confidential Data Custodian",
+          "description": "Manages secure storage of sensitive ethics research data."
+        }
+      ]
+    }
+  ]
+}

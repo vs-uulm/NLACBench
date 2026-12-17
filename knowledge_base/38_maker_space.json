@@ -1,0 +1,493 @@
+{
+  "subnet": {
+    "name": "Maker Space",
+    "description": "A subnet dedicated to the university's maker space, offering access to 3D printers, CNC machines, electronics workbenches, and collaboration tools for hands-on projects and prototyping.",
+    "administrated_by": "Erica Ross",
+    "devices": [
+      {
+        "id": 38300,
+        "ip": "10.0.48.4",
+        "type": "PC",
+        "services": [
+          {
+            "id": 38200,
+            "name": "Space Management Dashboard",
+            "description": "Web interface for booking equipment and monitoring space usage.",
+            "protocol": "https",
+            "port": 8443
+          }
+        ],
+        "domains": [
+          "dashboard.makerspace.university.com"
+        ],
+        "owner": "Erica Ross"
+      },
+      {
+        "id": 38301,
+        "ip": "10.0.48.5",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Joanne Marshall"
+      },
+      {
+        "id": 38302,
+        "ip": "10.0.48.6",
+        "type": "3D Printer",
+        "services": [
+          {
+            "id": 38201,
+            "name": "OctoPrint",
+            "description": "Remote 3D print monitoring and management.",
+            "protocol": "http",
+            "port": 5000
+          }
+        ],
+        "domains": [],
+        "owner": "Carlos Steele"
+      },
+      {
+        "id": 38303,
+        "ip": "10.0.48.7",
+        "type": "Electronics Workbench",
+        "services": [
+          {
+            "id": 38202,
+            "name": "Logic Analyzer Service",
+            "description": "Network-accessible logic analyzer data stream.",
+            "protocol": "tcp",
+            "port": 7000
+          }
+        ],
+        "domains": [],
+        "owner": "Lily Thompson"
+      },
+      {
+        "id": 38304,
+        "ip": "10.0.48.8",
+        "type": "IoT Environmental Sensor",
+        "services": [
+          {
+            "id": 38203,
+            "name": "Makerspace Room Climate API",
+            "description": "Provides temperature, humidity, air quality data.",
+            "protocol": "https",
+            "port": 9000
+          }
+        ],
+        "domains": [],
+        "owner": "Doris Campos"
+      },
+      {
+        "id": 38305,
+        "ip": "10.0.48.9",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Yvonne Hamilton"
+      },
+      {
+        "id": 38306,
+        "ip": "10.0.48.10",
+        "type": "CNC Machine",
+        "services": [
+          {
+            "id": 38204,
+            "name": "GCode Job Queue",
+            "description": "Receives and manages CNC job files.",
+            "protocol": "http",
+            "port": 4010
+          }
+        ],
+        "domains": [],
+        "owner": "Sylvia Porter"
+      },
+      {
+        "id": 38307,
+        "ip": "10.0.48.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lloyd Owens"
+      },
+      {
+        "id": 38308,
+        "ip": "10.0.48.12",
+        "type": "Server",
+        "services": [
+          {
+            "id": 38205,
+            "name": "Maker Collaboration Wiki",
+            "description": "Team documentation and project notes.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "wiki.makerspace.university.com"
+        ],
+        "owner": "Marsha White"
+      },
+      {
+        "id": 38309,
+        "ip": "10.0.48.13",
+        "type": "Laser Cutter",
+        "services": [
+          {
+            "id": 38206,
+            "name": "LaserCut Job Submission",
+            "description": "Sends vector and raster cutting jobs.",
+            "protocol": "http",
+            "port": 4020
+          }
+        ],
+        "domains": [],
+        "owner": "Elijah Curtis"
+      },
+      {
+        "id": 38310,
+        "ip": "10.0.48.14",
+        "type": "PC",
+        "services": [
+          {
+            "id": 38207,
+            "name": "CAD Cloud Sync",
+            "description": "Synchronization of CAD files for team projects.",
+            "protocol": "https",
+            "port": 9443
+          }
+        ],
+        "domains": [],
+        "owner": "James Dunn"
+      },
+      {
+        "id": 38311,
+        "ip": "10.0.48.15",
+        "type": "IoT Inventory Scanner",
+        "services": [
+          {
+            "id": 38208,
+            "name": "Supply Inventory API",
+            "description": "Real-time inventory for consumables and parts.",
+            "protocol": "https",
+            "port": 9300
+          }
+        ],
+        "domains": [],
+        "owner": "Joe Perez"
+      },
+      {
+        "id": 38312,
+        "ip": "10.0.48.16",
+        "type": "Server",
+        "services": [
+          {
+            "id": 38209,
+            "name": "Version Control (Git)",
+            "description": "Source code repository for student projects.",
+            "protocol": "ssh",
+            "port": 22
+          }
+        ],
+        "domains": [
+          "git.makerspace.university.com"
+        ],
+        "owner": "Yvette Smith"
+      },
+      {
+        "id": 38313,
+        "ip": "10.0.48.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ira Tran"
+      },
+      {
+        "id": 38314,
+        "ip": "10.0.48.18",
+        "type": "IoT Project Table Controller",
+        "services": [
+          {
+            "id": 38210,
+            "name": "Smart Table API",
+            "description": "Controls table height, lighting, locked storage.",
+            "protocol": "http",
+            "port": 9100
+          }
+        ],
+        "domains": [],
+        "owner": "Harold Patel"
+      },
+      {
+        "id": 38315,
+        "ip": "10.0.48.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lily Leon"
+      },
+      {
+        "id": 38316,
+        "ip": "10.0.48.20",
+        "type": "Electronics Soldering Station",
+        "services": [
+          {
+            "id": 38211,
+            "name": "Remote Hot Air Control",
+            "description": "API for monitoring and controlling temps for safety.",
+            "protocol": "http",
+            "port": 4070
+          }
+        ],
+        "domains": [],
+        "owner": "Joey White"
+      },
+      {
+        "id": 38317,
+        "ip": "10.0.48.21",
+        "type": "Server",
+        "services": [
+          {
+            "id": 38212,
+            "name": "Maker Events Calendar",
+            "description": "Schedules and tracks workshops and events.",
+            "protocol": "https",
+            "port": 8085
+          }
+        ],
+        "domains": [
+          "events.makerspace.university.com"
+        ],
+        "owner": "Gilbert Keller"
+      },
+      {
+        "id": 38318,
+        "ip": "10.0.48.22",
+        "type": "Vinyl Cutter",
+        "services": [
+          {
+            "id": 38213,
+            "name": "VinylCut Job Server",
+            "description": "Receives and manages vinyl cutting jobs.",
+            "protocol": "http",
+            "port": 4090
+          }
+        ],
+        "domains": [],
+        "owner": "Jane Lawrence"
+      },
+      {
+        "id": 38319,
+        "ip": "10.0.48.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Rob Greene"
+      }
+    ],
+    "network_prefix": "10.0.48.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 38100,
+      "name": "Erica Ross",
+      "roles": [
+        {
+          "name": "Maker Space Administrator",
+          "description": "Manages operations, member onboarding, and networked infrastructure for the space."
+        }
+      ]
+    },
+    {
+      "id": 38101,
+      "name": "Joanne Marshall",
+      "roles": [
+        {
+          "name": "3D Printing Specialist",
+          "description": "Expert in 3D CAD modeling and printer maintenance; assists members with prototyping."
+        }
+      ]
+    },
+    {
+      "id": 38102,
+      "name": "Carlos Steele",
+      "roles": [
+        {
+          "name": "Additive Manufacturing Assistant",
+          "description": "Operates and maintains 3D printing devices, supports filament inventory."
+        }
+      ]
+    },
+    {
+      "id": 38103,
+      "name": "Lily Thompson",
+      "roles": [
+        {
+          "name": "Electronics Lab Lead",
+          "description": "Manages electronics tools, organizes hands-on circuit-building workshops."
+        }
+      ]
+    },
+    {
+      "id": 38104,
+      "name": "Doris Campos",
+      "roles": [
+        {
+          "name": "Environment & Safety Coordinator",
+          "description": "Monitors safety protocols and indoor climate for equipment longevity."
+        }
+      ]
+    },
+    {
+      "id": 38105,
+      "name": "Yvonne Hamilton",
+      "roles": [
+        {
+          "name": "IoT Project Mentor",
+          "description": "Guides students on embedded systems and IoT hardware/software integration."
+        }
+      ]
+    },
+    {
+      "id": 38106,
+      "name": "Sylvia Porter",
+      "roles": [
+        {
+          "name": "CNC Machining Specialist",
+          "description": "Provides training and support for CNC routing, maintains tool library."
+        }
+      ]
+    },
+    {
+      "id": 38107,
+      "name": "Lloyd Owens",
+      "roles": [
+        {
+          "name": "Graduate Researcher",
+          "description": "Uses the maker space for advanced prototyping within robotics research."
+        }
+      ]
+    },
+    {
+      "id": 38108,
+      "name": "Marsha White",
+      "roles": [
+        {
+          "name": "Maker Community Facilitator",
+          "description": "Leads the makerspace wiki, documents projects, and helps new members collaborate."
+        }
+      ]
+    },
+    {
+      "id": 38109,
+      "name": "Elijah Curtis",
+      "roles": [
+        {
+          "name": "Laser Fabrication Technician",
+          "description": "Operates laser cutter and maintains safety training schedule."
+        }
+      ]
+    },
+    {
+      "id": 38110,
+      "name": "James Dunn",
+      "roles": [
+        {
+          "name": "CAD Design Mentor",
+          "description": "Teaches CAD skills and manages cloud-based design resources."
+        }
+      ]
+    },
+    {
+      "id": 38111,
+      "name": "Joe Perez",
+      "roles": [
+        {
+          "name": "Logistics & Inventory Officer",
+          "description": "Manages supply inventories and ordering of consumables."
+        }
+      ]
+    },
+    {
+      "id": 38112,
+      "name": "Yvette Smith",
+      "roles": [
+        {
+          "name": "Open Source Advocate",
+          "description": "Maintains version control server and promotes collaborative coding projects."
+        }
+      ]
+    },
+    {
+      "id": 38113,
+      "name": "Ira Tran",
+      "roles": [
+        {
+          "name": "Student Maker",
+          "description": "Active participant in hands-on projects, interested in robotics and design."
+        }
+      ]
+    },
+    {
+      "id": 38114,
+      "name": "Harold Patel",
+      "roles": [
+        {
+          "name": "Hardware/IoT Developer",
+          "description": "Designs prototypes using smart controllers and automation sensors."
+        }
+      ]
+    },
+    {
+      "id": 38115,
+      "name": "Lily Leon",
+      "roles": [
+        {
+          "name": "Industrial Design Student",
+          "description": "Specializes in physical prototyping of product concepts."
+        }
+      ]
+    },
+    {
+      "id": 38116,
+      "name": "Joey White",
+      "roles": [
+        {
+          "name": "Electronics Technician",
+          "description": "Supervises soldering equipment and teaches safe electronics assembly."
+        }
+      ]
+    },
+    {
+      "id": 38117,
+      "name": "Gilbert Keller",
+      "roles": [
+        {
+          "name": "Workshop Organizer",
+          "description": "Schedules events and workshops, manages event calendar."
+        }
+      ]
+    },
+    {
+      "id": 38118,
+      "name": "Jane Lawrence",
+      "roles": [
+        {
+          "name": "Media Arts Student",
+          "description": "Uses vinyl cutter and laser machines for creative art projects."
+        }
+      ]
+    },
+    {
+      "id": 38119,
+      "name": "Rob Greene",
+      "roles": [
+        {
+          "name": "Student Member",
+          "description": "General maker space user, participates in peer learning and interdisciplinary projects."
+        }
+      ]
+    }
+  ]
+}

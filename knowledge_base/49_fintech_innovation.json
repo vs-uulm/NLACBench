@@ -1,0 +1,527 @@
+{
+  "subnet": {
+    "name": "Fintech Innovation",
+    "description": "This subnet supports fintech innovation, providing access to financial modeling software, data analysis tools, and collaboration platforms for developing financial technology solutions.",
+    "administrated_by": "Lucian Davis",
+    "devices": [
+      {
+        "id": 49300,
+        "ip": "10.0.59.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 49200,
+            "name": "Market Data Terminal",
+            "description": "Terminal software for real-time financial market data.",
+            "protocol": "tcp",
+            "port": 7000
+          }
+        ],
+        "domains": [],
+        "owner": "Vincent Bishop"
+      },
+      {
+        "id": 49301,
+        "ip": "10.0.59.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Floyd Pierce"
+      },
+      {
+        "id": 49302,
+        "ip": "10.0.59.12",
+        "type": "PC",
+        "services": [
+          {
+            "id": 49201,
+            "name": "Algorithmic Trading Sandbox",
+            "description": "Local sandbox for algorithmic strategy simulation.",
+            "protocol": "tcp",
+            "port": 8787
+          }
+        ],
+        "domains": [],
+        "owner": "Gregg Howard"
+      },
+      {
+        "id": 49303,
+        "ip": "10.0.59.13",
+        "type": "Server",
+        "services": [
+          {
+            "id": 49202,
+            "name": "Quantitative Analytics Server",
+            "description": "Centralized server for financial modeling and analytics.",
+            "protocol": "tcp",
+            "port": 9000
+          }
+        ],
+        "domains": [
+          "quant.analytics.fintech.university.edu"
+        ],
+        "owner": "Floyd Wheeler"
+      },
+      {
+        "id": 49304,
+        "ip": "10.0.59.14",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Keith Williams"
+      },
+      {
+        "id": 49305,
+        "ip": "10.0.59.15",
+        "type": "PC",
+        "services": [
+          {
+            "id": 49203,
+            "name": "Data Visualization Tool",
+            "description": "App for interactive visualization of financial datasets.",
+            "protocol": "tcp",
+            "port": 8500
+          }
+        ],
+        "domains": [],
+        "owner": "Norris Baker"
+      },
+      {
+        "id": 49306,
+        "ip": "10.0.59.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Heidi Moore"
+      },
+      {
+        "id": 49307,
+        "ip": "10.0.59.17",
+        "type": "Server",
+        "services": [
+          {
+            "id": 49204,
+            "name": "Secure Payment Gateway",
+            "description": "Sandbox for prototyping secure digital payment solutions.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "gateway.fintech.university.edu"
+        ],
+        "owner": "Elisabeth Holt"
+      },
+      {
+        "id": 49308,
+        "ip": "10.0.59.18",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 49205,
+            "name": "Smart Card Reader API",
+            "description": "Collects NFC-based student payment transactions for experiments.",
+            "protocol": "http",
+            "port": 8082
+          }
+        ],
+        "domains": [],
+        "owner": "Kayla Soto"
+      },
+      {
+        "id": 49309,
+        "ip": "10.0.59.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Annabell Burke"
+      },
+      {
+        "id": 49310,
+        "ip": "10.0.59.20",
+        "type": "PC",
+        "services": [
+          {
+            "id": 49206,
+            "name": "Blockchain Node (Testnet)",
+            "description": "Runs a local node for academic blockchain experiments.",
+            "protocol": "tcp",
+            "port": 30303
+          }
+        ],
+        "domains": [],
+        "owner": "David Long"
+      },
+      {
+        "id": 49311,
+        "ip": "10.0.59.21",
+        "type": "Server",
+        "services": [
+          {
+            "id": 49207,
+            "name": "AI Risk Assessment Engine",
+            "description": "Service for analyzing financial risks using AI models.",
+            "protocol": "tcp",
+            "port": 9500
+          }
+        ],
+        "domains": [
+          "ai.risk.fintech.university.edu"
+        ],
+        "owner": "Dustin Dunn"
+      },
+      {
+        "id": 49312,
+        "ip": "10.0.59.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Whitney Reed"
+      },
+      {
+        "id": 49313,
+        "ip": "10.0.59.23",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 49208,
+            "name": "Real-time Stock Ticker Display",
+            "description": "IoT screen streaming up-to-date stock data for lab.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Gabriella Morris"
+      },
+      {
+        "id": 49314,
+        "ip": "10.0.59.24",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "David Reid"
+      },
+      {
+        "id": 49315,
+        "ip": "10.0.59.25",
+        "type": "Server",
+        "services": [
+          {
+            "id": 49209,
+            "name": "Collaboration Suite",
+            "description": "Teamwork and document sharing for fintech project teams.",
+            "protocol": "tcp",
+            "port": 8040
+          }
+        ],
+        "domains": [
+          "collab.fintech.university.edu"
+        ],
+        "owner": "Xander Fields"
+      },
+      {
+        "id": 49316,
+        "ip": "10.0.59.26",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Elijah Mccoy"
+      },
+      {
+        "id": 49317,
+        "ip": "10.0.59.27",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Evan Chen"
+      },
+      {
+        "id": 49318,
+        "ip": "10.0.59.28",
+        "type": "PC",
+        "services": [
+          {
+            "id": 49210,
+            "name": "Personal API Development Environment",
+            "description": "Local environment for API prototyping.",
+            "protocol": "tcp",
+            "port": 5000
+          }
+        ],
+        "domains": [],
+        "owner": "Elise Gilbert"
+      },
+      {
+        "id": 49319,
+        "ip": "10.0.59.29",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ishmael Weaver"
+      },
+      {
+        "id": 49320,
+        "ip": "10.0.59.30",
+        "type": "Server",
+        "services": [
+          {
+            "id": 49211,
+            "name": "Historical Market Data Archive",
+            "description": "Hosts large datasets for backtesting trading strategies.",
+            "protocol": "tcp",
+            "port": 9200
+          }
+        ],
+        "domains": [
+          "archive.fintech.university.edu"
+        ],
+        "owner": "Leslie Clark"
+      },
+      {
+        "id": 49321,
+        "ip": "10.0.59.31",
+        "type": "PC",
+        "services": [
+          {
+            "id": 49212,
+            "name": "Subnet Management Dashboard",
+            "description": "UI for monitoring and managing subnet devices.",
+            "protocol": "tcp",
+            "port": 8888
+          }
+        ],
+        "domains": [],
+        "owner": "Lucian Davis"
+      }
+    ],
+    "network_prefix": "10.0.59.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 49100,
+      "name": "Lucian Davis",
+      "roles": [
+        {
+          "name": "Subnet Administrator",
+          "description": "Leads the Fintech Innovation subnet and oversees all network operations."
+        },
+        {
+          "name": "Tech Infrastructure Lead",
+          "description": "Responsible for managing critical IT infrastructure and security."
+        }
+      ]
+    },
+    {
+      "id": 49101,
+      "name": "Vincent Bishop",
+      "roles": [
+        {
+          "name": "Financial Data Analyst",
+          "description": "Specializes in analyzing real-time market data for research projects."
+        }
+      ]
+    },
+    {
+      "id": 49102,
+      "name": "Floyd Pierce",
+      "roles": [
+        {
+          "name": "Research Associate",
+          "description": "Supports various fintech research initiatives with empirical studies."
+        }
+      ]
+    },
+    {
+      "id": 49103,
+      "name": "Gregg Howard",
+      "roles": [
+        {
+          "name": "Algorithm Developer",
+          "description": "Designs and tests algorithmic trading strategies in the sandbox."
+        }
+      ]
+    },
+    {
+      "id": 49104,
+      "name": "Floyd Wheeler",
+      "roles": [
+        {
+          "name": "Quantitative Analyst",
+          "description": "Manages financial modeling and analytics server resources."
+        }
+      ]
+    },
+    {
+      "id": 49105,
+      "name": "Keith Williams",
+      "roles": [
+        {
+          "name": "Postgraduate Student",
+          "description": "Engaged in application development projects for digital finance."
+        }
+      ]
+    },
+    {
+      "id": 49106,
+      "name": "Norris Baker",
+      "roles": [
+        {
+          "name": "Data Visualization Specialist",
+          "description": "Creates dashboards and reports to visualize fintech datasets."
+        }
+      ]
+    },
+    {
+      "id": 49107,
+      "name": "Heidi Moore",
+      "roles": [
+        {
+          "name": "Fintech Project Manager",
+          "description": "Coordinates research projects and manages collaboration."
+        }
+      ]
+    },
+    {
+      "id": 49108,
+      "name": "Elisabeth Holt",
+      "roles": [
+        {
+          "name": "Cybersecurity Analyst",
+          "description": "Ensures secure design for payment services and protocols."
+        }
+      ]
+    },
+    {
+      "id": 49109,
+      "name": "Kayla Soto",
+      "roles": [
+        {
+          "name": "IoT Prototyping Lead",
+          "description": "Designs and tests IoT payment and transaction devices."
+        }
+      ]
+    },
+    {
+      "id": 49110,
+      "name": "Annabell Burke",
+      "roles": [
+        {
+          "name": "Junior Developer",
+          "description": "Contributes to UI/UX for fintech platforms."
+        }
+      ]
+    },
+    {
+      "id": 49111,
+      "name": "David Long",
+      "roles": [
+        {
+          "name": "Blockchain Researcher",
+          "description": "Experiments with blockchain and distributed ledger systems."
+        }
+      ]
+    },
+    {
+      "id": 49112,
+      "name": "Dustin Dunn",
+      "roles": [
+        {
+          "name": "AI/ML Engineer",
+          "description": "Builds and maintains AI-based risk assessment tools."
+        }
+      ]
+    },
+    {
+      "id": 49113,
+      "name": "Whitney Reed",
+      "roles": [
+        {
+          "name": "Finance Student",
+          "description": "Studies fintech innovation, focusing on digital finance solutions."
+        }
+      ]
+    },
+    {
+      "id": 49114,
+      "name": "Gabriella Morris",
+      "roles": [
+        {
+          "name": "IoT Device Manager",
+          "description": "Oversees IoT devices streaming real-time market data."
+        }
+      ]
+    },
+    {
+      "id": 49115,
+      "name": "David Reid",
+      "roles": [
+        {
+          "name": "Data Integrity Officer",
+          "description": "Verifies market data and blockchain testnet activity."
+        }
+      ]
+    },
+    {
+      "id": 49116,
+      "name": "Xander Fields",
+      "roles": [
+        {
+          "name": "Team Collaboration Coordinator",
+          "description": "Administers project management and teamwork platforms."
+        }
+      ]
+    },
+    {
+      "id": 49117,
+      "name": "Elijah Mccoy",
+      "roles": [
+        {
+          "name": "Sandbox Environment Tester",
+          "description": "Tests and validates API integrations within the subnet."
+        }
+      ]
+    },
+    {
+      "id": 49118,
+      "name": "Evan Chen",
+      "roles": [
+        {
+          "name": "Financial Software Engineer",
+          "description": "Develops software components for fintech experimentation."
+        }
+      ]
+    },
+    {
+      "id": 49119,
+      "name": "Elise Gilbert",
+      "roles": [
+        {
+          "name": "API Developer",
+          "description": "Prototypes financial APIs and microservices."
+        }
+      ]
+    },
+    {
+      "id": 49120,
+      "name": "Ishmael Weaver",
+      "roles": [
+        {
+          "name": "Quality Assurance Specialist",
+          "description": "Ensures reliability and accuracy of fintech tools."
+        }
+      ]
+    },
+    {
+      "id": 49121,
+      "name": "Leslie Clark",
+      "roles": [
+        {
+          "name": "Data Archivist",
+          "description": "Maintains the historical market data archive for research."
+        }
+      ]
+    }
+  ]
+}

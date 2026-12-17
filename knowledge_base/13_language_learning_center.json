@@ -1,0 +1,465 @@
+{
+  "subnet": {
+    "name": "Language Learning Center",
+    "description": "A subnet dedicated to language learning, providing access to language software, online courses, and virtual conversation partners.",
+    "administrated_by": "Kathy Murray",
+    "devices": [
+      {
+        "id": 13300,
+        "ip": "10.0.23.10",
+        "type": "Server",
+        "services": [
+          {
+            "id": 13200,
+            "name": "LanguageLab Directory",
+            "description": "Central authentication, user management, and scheduling platform for language sessions.",
+            "protocol": "tcp",
+            "port": 389
+          }
+        ],
+        "domains": [
+          "directory.languagecenter.university.com"
+        ],
+        "owner": "Kathy Murray"
+      },
+      {
+        "id": 13301,
+        "ip": "10.0.23.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Hattie Leon"
+      },
+      {
+        "id": 13302,
+        "ip": "10.0.23.12",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Gretchen Keller"
+      },
+      {
+        "id": 13303,
+        "ip": "10.0.23.13",
+        "type": "PC",
+        "services": [
+          {
+            "id": 13201,
+            "name": "Pronunciation Trainer",
+            "description": "Speech recognition for pronunciation feedback.",
+            "protocol": "tcp",
+            "port": 5002
+          }
+        ],
+        "domains": [],
+        "owner": "Gertrude Sanchez"
+      },
+      {
+        "id": 13304,
+        "ip": "10.0.23.14",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Lara Barrett"
+      },
+      {
+        "id": 13305,
+        "ip": "10.0.23.15",
+        "type": "Server",
+        "services": [
+          {
+            "id": 13202,
+            "name": "Course Materials Server",
+            "description": "Hosts multimedia course content and interactive exercises.",
+            "protocol": "http",
+            "port": 8080
+          }
+        ],
+        "domains": [
+          "materials.languagecenter.university.com"
+        ],
+        "owner": "Bridget Lucas"
+      },
+      {
+        "id": 13306,
+        "ip": "10.0.23.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Zelda Riley"
+      },
+      {
+        "id": 13307,
+        "ip": "10.0.23.17",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 13203,
+            "name": "Smart Whiteboard",
+            "description": "Interactive board for real-time vocabulary games and exercises.",
+            "protocol": "ws",
+            "port": 9001
+          }
+        ],
+        "domains": [
+          "whiteboard.languagecenter.university.com"
+        ],
+        "owner": "Gavin Gregory"
+      },
+      {
+        "id": 13308,
+        "ip": "10.0.23.18",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Spencer Curtis"
+      },
+      {
+        "id": 13309,
+        "ip": "10.0.23.19",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Ronald Lawrence"
+      },
+      {
+        "id": 13310,
+        "ip": "10.0.23.20",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 13204,
+            "name": "Virtual Conversation Booth",
+            "description": "Connects users to AI conversational partners for language practice.",
+            "protocol": "udp",
+            "port": 5050
+          }
+        ],
+        "domains": [
+          "booth1.languagecenter.university.com"
+        ],
+        "owner": "Gail Gardner"
+      },
+      {
+        "id": 13311,
+        "ip": "10.0.23.21",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 13205,
+            "name": "Language Exam Camera",
+            "description": "Monitors students during online language proficiency assessments.",
+            "protocol": "rtsp",
+            "port": 554
+          }
+        ],
+        "domains": [],
+        "owner": "Laurel Mitchell"
+      },
+      {
+        "id": 13312,
+        "ip": "10.0.23.22",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Jennifer Davidson"
+      },
+      {
+        "id": 13313,
+        "ip": "10.0.23.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Luke Mejia"
+      },
+      {
+        "id": 13314,
+        "ip": "10.0.23.24",
+        "type": "Server",
+        "services": [
+          {
+            "id": 13206,
+            "name": "Translation Memory Server",
+            "description": "Collaborative translation resources and glossaries for students.",
+            "protocol": "tcp",
+            "port": 7474
+          }
+        ],
+        "domains": [
+          "memory.languagecenter.university.com"
+        ],
+        "owner": "Leslie Ward"
+      },
+      {
+        "id": 13315,
+        "ip": "10.0.23.25",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 13207,
+            "name": "Digital Language Signage",
+            "description": "Digital display for multilingual announcements and events.",
+            "protocol": "http",
+            "port": 8081
+          }
+        ],
+        "domains": [],
+        "owner": "Karina Snyder"
+      },
+      {
+        "id": 13316,
+        "ip": "10.0.23.26",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Melanie Jenkins"
+      },
+      {
+        "id": 13317,
+        "ip": "10.0.23.27",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 13208,
+            "name": "Pronunciation Pod",
+            "description": "Private sound-insulated pod for pronunciation assessments.",
+            "protocol": "tcp",
+            "port": 5110
+          }
+        ],
+        "domains": [],
+        "owner": "Kevin Kelley"
+      },
+      {
+        "id": 13318,
+        "ip": "10.0.23.28",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Agnes Guzman"
+      },
+      {
+        "id": 13319,
+        "ip": "10.0.23.29",
+        "type": "Server",
+        "services": [
+          {
+            "id": 13209,
+            "name": "Conversation Scheduler",
+            "description": "Web service for matching students with virtual or human conversation partners.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "scheduler.languagecenter.university.com"
+        ],
+        "owner": "Garry Kennedy"
+      }
+    ],
+    "network_prefix": "10.0.23.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 13100,
+      "name": "Hattie Leon",
+      "roles": [
+        {
+          "name": "Student - Beginner French",
+          "description": "First-year student focusing on basic French language skills and interactive exercises."
+        }
+      ]
+    },
+    {
+      "id": 13101,
+      "name": "Gretchen Keller",
+      "roles": [
+        {
+          "name": "Student - Intermediate Spanish",
+          "description": "Learning conversational Spanish using online modules and conversation booths."
+        }
+      ]
+    },
+    {
+      "id": 13102,
+      "name": "Gertrude Sanchez",
+      "roles": [
+        {
+          "name": "Student - Pronunciation Specialist",
+          "description": "Assists with beta-testing new pronunciation tools and software in the lab."
+        }
+      ]
+    },
+    {
+      "id": 13103,
+      "name": "Lara Barrett",
+      "roles": [
+        {
+          "name": "Student - German Language",
+          "description": "Engages with German course materials, vocabulary apps and tests in the language center."
+        }
+      ]
+    },
+    {
+      "id": 13104,
+      "name": "Kathy Murray",
+      "roles": [
+        {
+          "name": "Network Administrator",
+          "description": "Manages the subnet and ensures availability of all technical services for language learning."
+        }
+      ]
+    },
+    {
+      "id": 13105,
+      "name": "Bridget Lucas",
+      "roles": [
+        {
+          "name": "Content Library Manager",
+          "description": "Oversees digital storage and quality of multilingual course content."
+        }
+      ]
+    },
+    {
+      "id": 13106,
+      "name": "Zelda Riley",
+      "roles": [
+        {
+          "name": "Student - Mandarin Program",
+          "description": "Participates in Mandarin language classes and cultural exchange sessions."
+        }
+      ]
+    },
+    {
+      "id": 13107,
+      "name": "Gavin Gregory",
+      "roles": [
+        {
+          "name": "Lab Technician",
+          "description": "Maintains IoT devices such as smart whiteboards and provides tech support."
+        }
+      ]
+    },
+    {
+      "id": 13108,
+      "name": "Spencer Curtis",
+      "roles": [
+        {
+          "name": "Student - Russian Enthusiast",
+          "description": "Practices Russian language skills with virtual partners and conversation scheduling."
+        }
+      ]
+    },
+    {
+      "id": 13109,
+      "name": "Ronald Lawrence",
+      "roles": [
+        {
+          "name": "Visiting Scholar",
+          "description": "Conducts research on language acquisition, advises on using technology in language learning."
+        }
+      ]
+    },
+    {
+      "id": 13110,
+      "name": "Gail Gardner",
+      "roles": [
+        {
+          "name": "AI Conversation Designer",
+          "description": "Designs and improves virtual conversation partner algorithms for language learners."
+        }
+      ]
+    },
+    {
+      "id": 13111,
+      "name": "Laurel Mitchell",
+      "roles": [
+        {
+          "name": "Proctor - Language Exams",
+          "description": "Supervises online and in-person language proficiency assessments."
+        }
+      ]
+    },
+    {
+      "id": 13112,
+      "name": "Jennifer Davidson",
+      "roles": [
+        {
+          "name": "Student - Italian Program",
+          "description": "Attends digital Italian classes and uses interactive platforms."
+        }
+      ]
+    },
+    {
+      "id": 13113,
+      "name": "Luke Mejia",
+      "roles": [
+        {
+          "name": "Technical Assistant",
+          "description": "Assists students and staff with setting up software and troubleshooting PC issues."
+        }
+      ]
+    },
+    {
+      "id": 13114,
+      "name": "Leslie Ward",
+      "roles": [
+        {
+          "name": "Translation Memory Administrator",
+          "description": "Manages collaborative translation resources and supports digital glossary creation."
+        }
+      ]
+    },
+    {
+      "id": 13115,
+      "name": "Karina Snyder",
+      "roles": [
+        {
+          "name": "Communications Officer",
+          "description": "Updates digital signage with multilingual news and announcements in the center."
+        }
+      ]
+    },
+    {
+      "id": 13116,
+      "name": "Melanie Jenkins",
+      "roles": [
+        {
+          "name": "Tutor - Arabic",
+          "description": "Supports Arabic language learners and runs practice sessions in lab."
+        }
+      ]
+    },
+    {
+      "id": 13117,
+      "name": "Kevin Kelley",
+      "roles": [
+        {
+          "name": "Speech Assessment Supervisor",
+          "description": "Oversees pronunciation pods and provides feedback for oral performance."
+        }
+      ]
+    },
+    {
+      "id": 13118,
+      "name": "Agnes Guzman",
+      "roles": [
+        {
+          "name": "Student - Japanese",
+          "description": "Uses PC and network services to access Japanese language resources."
+        }
+      ]
+    },
+    {
+      "id": 13119,
+      "name": "Garry Kennedy",
+      "roles": [
+        {
+          "name": "Conversation Scheduler Service Admin",
+          "description": "Manages student-to-partner matchmaking and monitors platform reliability."
+        }
+      ]
+    }
+  ]
+}

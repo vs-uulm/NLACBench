@@ -1,0 +1,489 @@
+{
+  "subnet": {
+    "name": "Athletics Network",
+    "description": "This subnet supports the university's athletic programs, providing resources for training, scheduling, and performance analytics for teams and coaches.",
+    "administrated_by": "Karen Yang",
+    "devices": [
+      {
+        "id": 12300,
+        "ip": "10.0.22.10",
+        "type": "PC",
+        "services": [
+          {
+            "id": 12200,
+            "name": "Athlete Performance Dashboard",
+            "description": "Displays personalized analytics for athlete performance and feedback.",
+            "protocol": "tcp",
+            "port": 8090
+          }
+        ],
+        "domains": [],
+        "owner": "Jon Miranda"
+      },
+      {
+        "id": 12301,
+        "ip": "10.0.22.11",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Augustine Barker"
+      },
+      {
+        "id": 12302,
+        "ip": "10.0.22.12",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 12201,
+            "name": "Gym Equipment Monitor",
+            "description": "Monitors utilization and status of gym machines.",
+            "protocol": "mqtt",
+            "port": 1883
+          }
+        ],
+        "domains": [],
+        "owner": "Karl Kim"
+      },
+      {
+        "id": 12303,
+        "ip": "10.0.22.13",
+        "type": "PC",
+        "services": [
+          {
+            "id": 12202,
+            "name": "Athletics Scheduling Client",
+            "description": "Client app for interfacing with the central scheduling system.",
+            "protocol": "http",
+            "port": 8888
+          }
+        ],
+        "domains": [],
+        "owner": "Gerard Lynch"
+      },
+      {
+        "id": 12304,
+        "ip": "10.0.22.14",
+        "type": "Server",
+        "services": [
+          {
+            "id": 12203,
+            "name": "Athletics Scheduling Server",
+            "description": "Handles scheduling of training facilities and matches.",
+            "protocol": "https",
+            "port": 443
+          }
+        ],
+        "domains": [
+          "schedule.athletics.university.edu"
+        ],
+        "owner": "Karen Yang"
+      },
+      {
+        "id": 12305,
+        "ip": "10.0.22.15",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 12204,
+            "name": "Smart Locker Controller",
+            "description": "Controls electronic lockers in the athlete\u2019s area.",
+            "protocol": "http",
+            "port": 5001
+          }
+        ],
+        "domains": [],
+        "owner": "Ferdinand Li"
+      },
+      {
+        "id": 12306,
+        "ip": "10.0.22.16",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Myra Lewis"
+      },
+      {
+        "id": 12307,
+        "ip": "10.0.22.17",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Marilyn Meyer"
+      },
+      {
+        "id": 12308,
+        "ip": "10.0.22.18",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 12205,
+            "name": "Training Area Environment Sensor",
+            "description": "Monitors air quality and temperature in indoor training zones.",
+            "protocol": "mqtt",
+            "port": 1884
+          }
+        ],
+        "domains": [],
+        "owner": "Marsha Alvarez"
+      },
+      {
+        "id": 12309,
+        "ip": "10.0.22.19",
+        "type": "Server",
+        "services": [
+          {
+            "id": 12206,
+            "name": "Athlete Database Service",
+            "description": "Stores athlete profiles, records, health data, and analytics.",
+            "protocol": "tcp",
+            "port": 3306
+          }
+        ],
+        "domains": [
+          "db.athletics.university.edu"
+        ],
+        "owner": "Ximena Marquez"
+      },
+      {
+        "id": 12310,
+        "ip": "10.0.22.20",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Max Ferguson"
+      },
+      {
+        "id": 12311,
+        "ip": "10.0.22.21",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 12207,
+            "name": "RFID Access Reader",
+            "description": "Controls secure door access for authorized team members.",
+            "protocol": "https",
+            "port": 3970
+          }
+        ],
+        "domains": [],
+        "owner": "Evelyn Morris"
+      },
+      {
+        "id": 12312,
+        "ip": "10.0.22.22",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 12208,
+            "name": "Smart Field Lighting Controller",
+            "description": "Schedules and controls stadium and field lighting.",
+            "protocol": "http",
+            "port": 8585
+          }
+        ],
+        "domains": [],
+        "owner": "Jean Reed"
+      },
+      {
+        "id": 12313,
+        "ip": "10.0.22.23",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Judith Fisher"
+      },
+      {
+        "id": 12314,
+        "ip": "10.0.22.24",
+        "type": "Server",
+        "services": [
+          {
+            "id": 12209,
+            "name": "Video Analysis Server",
+            "description": "Stores and processes training videos for performance review.",
+            "protocol": "tcp",
+            "port": 2345
+          }
+        ],
+        "domains": [
+          "video.athletics.university.edu"
+        ],
+        "owner": "Thomas Barker"
+      },
+      {
+        "id": 12315,
+        "ip": "10.0.22.25",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "Gertrude Hall"
+      },
+      {
+        "id": 12316,
+        "ip": "10.0.22.26",
+        "type": "IoT Device",
+        "services": [
+          {
+            "id": 12210,
+            "name": "Hydration Station Controller",
+            "description": "Monitors and dispenses water at training areas.",
+            "protocol": "http",
+            "port": 6002
+          }
+        ],
+        "domains": [],
+        "owner": "Paige Weaver"
+      },
+      {
+        "id": 12317,
+        "ip": "10.0.22.27",
+        "type": "PC",
+        "services": [],
+        "domains": [],
+        "owner": "James Duran"
+      },
+      {
+        "id": 12318,
+        "ip": "10.0.22.28",
+        "type": "PC",
+        "services": [
+          {
+            "id": 12211,
+            "name": "Team Messaging Client",
+            "description": "Tool for secure team communications and announcements.",
+            "protocol": "tcp",
+            "port": 5222
+          }
+        ],
+        "domains": [],
+        "owner": "Kim Hart"
+      },
+      {
+        "id": 12319,
+        "ip": "10.0.22.29",
+        "type": "Server",
+        "services": [
+          {
+            "id": 12212,
+            "name": "Athletics Messaging Server",
+            "description": "Secure messaging platform for athletes and coaches.",
+            "protocol": "tcp",
+            "port": 5223
+          }
+        ],
+        "domains": [
+          "msg.athletics.university.edu"
+        ],
+        "owner": "Byron Walker"
+      }
+    ],
+    "network_prefix": "10.0.22.0",
+    "prefix_length": 24
+  },
+  "users": [
+    {
+      "id": 12100,
+      "name": "Jon Miranda",
+      "roles": [
+        {
+          "name": "Track Team Captain",
+          "description": "Leads the university track team and manages athlete rosters."
+        }
+      ]
+    },
+    {
+      "id": 12101,
+      "name": "Augustine Barker",
+      "roles": [
+        {
+          "name": "Athlete - Soccer",
+          "description": "Member of the university soccer team and participates in training analytics."
+        }
+      ]
+    },
+    {
+      "id": 12102,
+      "name": "Karl Kim",
+      "roles": [
+        {
+          "name": "Gym Facilities Technician",
+          "description": "Maintains and monitors equipment across all training facilities."
+        }
+      ]
+    },
+    {
+      "id": 12103,
+      "name": "Gerard Lynch",
+      "roles": [
+        {
+          "name": "Athletic Scheduler",
+          "description": "Coordinates scheduling of training sessions and facility bookings."
+        }
+      ]
+    },
+    {
+      "id": 12104,
+      "name": "Karen Yang",
+      "roles": [
+        {
+          "name": "Athletics Network Administrator",
+          "description": "Administers the Athletics Network, ensures cybersecurity, and manages IT resources."
+        },
+        {
+          "name": "IT Support for Athletics",
+          "description": "Provides tech support to Athletics Department staff and students."
+        }
+      ]
+    },
+    {
+      "id": 12105,
+      "name": "Ferdinand Li",
+      "roles": [
+        {
+          "name": "Locker Room Supervisor",
+          "description": "Supervises athlete locker areas and manages smart infrastructure."
+        }
+      ]
+    },
+    {
+      "id": 12106,
+      "name": "Myra Lewis",
+      "roles": [
+        {
+          "name": "Assistant Coach - Swimming",
+          "description": "Assists in coaching responsibilities, reviews performance metrics."
+        }
+      ]
+    },
+    {
+      "id": 12107,
+      "name": "Marilyn Meyer",
+      "roles": [
+        {
+          "name": "Athlete - Basketball",
+          "description": "Member of the basketball team; uses analytics to track stats."
+        }
+      ]
+    },
+    {
+      "id": 12108,
+      "name": "Marsha Alvarez",
+      "roles": [
+        {
+          "name": "Training Area Environment Manager",
+          "description": "Ensures optimal environmental conditions at indoor training areas."
+        }
+      ]
+    },
+    {
+      "id": 12109,
+      "name": "Ximena Marquez",
+      "roles": [
+        {
+          "name": "Athletics Data Analyst",
+          "description": "Maintains athletic records and analytics databases."
+        }
+      ]
+    },
+    {
+      "id": 12110,
+      "name": "Max Ferguson",
+      "roles": [
+        {
+          "name": "Strength & Conditioning Coach",
+          "description": "Provides strength and conditioning training for all athletic teams."
+        }
+      ]
+    },
+    {
+      "id": 12111,
+      "name": "Evelyn Morris",
+      "roles": [
+        {
+          "name": "Security & Access Coordinator",
+          "description": "Manages digital and physical access to restricted athletic facilities."
+        }
+      ]
+    },
+    {
+      "id": 12112,
+      "name": "Jean Reed",
+      "roles": [
+        {
+          "name": "Facilities Operations Manager",
+          "description": "Responsible for facilities infrastructure, including field lighting."
+        }
+      ]
+    },
+    {
+      "id": 12113,
+      "name": "Judith Fisher",
+      "roles": [
+        {
+          "name": "Athletics Department Secretary",
+          "description": "Assists in administrative duties, scheduling, and communications."
+        }
+      ]
+    },
+    {
+      "id": 12114,
+      "name": "Thomas Barker",
+      "roles": [
+        {
+          "name": "Media & Performance Review Technician",
+          "description": "Manages video analytics server and assists coaches with reviews."
+        }
+      ]
+    },
+    {
+      "id": 12115,
+      "name": "Gertrude Hall",
+      "roles": [
+        {
+          "name": "Nutritionist",
+          "description": "Supports athlete health and oversees nutrition tracking."
+        }
+      ]
+    },
+    {
+      "id": 12116,
+      "name": "Paige Weaver",
+      "roles": [
+        {
+          "name": "Hydration & Wellness Assistant",
+          "description": "Monitors hydration stations and promotes athlete wellness programs."
+        }
+      ]
+    },
+    {
+      "id": 12117,
+      "name": "James Duran",
+      "roles": [
+        {
+          "name": "Athlete - Tennis",
+          "description": "University tennis team member, tracks training data on PC."
+        }
+      ]
+    },
+    {
+      "id": 12118,
+      "name": "Kim Hart",
+      "roles": [
+        {
+          "name": "Team Communications Coordinator",
+          "description": "Coordinates communications between team members and staff."
+        }
+      ]
+    },
+    {
+      "id": 12119,
+      "name": "Byron Walker",
+      "roles": [
+        {
+          "name": "Athletics Messaging System Admin",
+          "description": "Maintains and manages the secure messaging server for all athletic teams."
+        }
+      ]
+    }
+  ]
+}
